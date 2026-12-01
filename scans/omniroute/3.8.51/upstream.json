@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-11-30T09:29:05.477Z",
+  "scannedAt": "2026-12-01T17:04:10.556Z",
   "system": {
-    "total": 261,
+    "total": 263,
     "cves": [
       {
         "id": "CVE-2026-109518",
@@ -300,6 +300,22 @@
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion"
       },
       {
+        "id": "CVE-2026-121758",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Converting crafted ISO-2022-CN-EXT input in the GNU C Library version  ..."
+      },
+      {
+        "id": "CVE-2026-124024",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ..."
+      },
+      {
         "id": "CVE-2026-18374",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u4",
@@ -490,22 +506,6 @@
         "fixedVersion": "2.41-12+deb13u5",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in strncasecmp"
-      },
-      {
-        "id": "CVE-2026-121758",
-        "pkg": "libc-bin",
-        "installedVersion": "2.41-12+deb13u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Converting crafted ISO-2022-CN-EXT input in the GNU C Library version  ..."
-      },
-      {
-        "id": "CVE-2026-124024",
-        "pkg": "libc-bin",
-        "installedVersion": "2.41-12+deb13u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ..."
       },
       {
         "id": "CVE-2026-115819",
@@ -524,6 +524,22 @@
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion"
       },
       {
+        "id": "CVE-2026-121758",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Converting crafted ISO-2022-CN-EXT input in the GNU C Library version  ..."
+      },
+      {
+        "id": "CVE-2026-124024",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ..."
+      },
+      {
         "id": "CVE-2026-18374",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u4",
@@ -714,22 +730,6 @@
         "fixedVersion": "2.41-12+deb13u5",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in strncasecmp"
-      },
-      {
-        "id": "CVE-2026-121758",
-        "pkg": "libc6",
-        "installedVersion": "2.41-12+deb13u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Converting crafted ISO-2022-CN-EXT input in the GNU C Library version  ..."
-      },
-      {
-        "id": "CVE-2026-124024",
-        "pkg": "libc6",
-        "installedVersion": "2.41-12+deb13u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ..."
       },
       {
         "id": "CVE-2026-102010",
@@ -802,6 +802,22 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "libgcrypt: vulnerable to Marvin Attack"
+      },
+      {
+        "id": "CVE-2026-140063",
+        "pkg": "libglib2.0-0t64",
+        "installedVersion": "2.84.4-3~deb13u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "glib2: Authenticated DoS via pre-emptive 128MiB read-buffer allocation in GDBusWorker"
+      },
+      {
+        "id": "CVE-2026-140124",
+        "pkg": "libglib2.0-0t64",
+        "installedVersion": "2.84.4-3~deb13u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "glib2: Unbounded authentication line read in GDBus client enables memory exhaustion denial of service"
       },
       {
         "id": "CVE-2026-86469",
@@ -1212,14 +1228,6 @@
         "title": "openssl: OpenSSL: Denial of Service via unbounded QUIC connection identifier backlog"
       },
       {
-        "id": "CVE-2026-84785",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: A QUIC peer that sends many small out-of-order STREAM f ..."
-      },
-      {
         "id": "CVE-2026-84786",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
@@ -1282,6 +1290,14 @@
         "fixedVersion": "3.5.7-1~deb13u3",
         "severity": "LOW",
         "title": "openssl: openssl: Traffic amplification Denial of Service via QUIC packet over-accounting"
+      },
+      {
+        "id": "CVE-2026-84785",
+        "pkg": "libssl3t64",
+        "installedVersion": "3.5.7-1~deb13u2",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
       },
       {
         "id": "CVE-2026-88822",
@@ -1660,14 +1676,6 @@
         "title": "openssl: OpenSSL: Denial of Service via unbounded QUIC connection identifier backlog"
       },
       {
-        "id": "CVE-2026-84785",
-        "pkg": "openssl",
-        "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: A QUIC peer that sends many small out-of-order STREAM f ..."
-      },
-      {
         "id": "CVE-2026-84786",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
@@ -1730,6 +1738,14 @@
         "fixedVersion": "3.5.7-1~deb13u3",
         "severity": "LOW",
         "title": "openssl: openssl: Traffic amplification Denial of Service via QUIC packet over-accounting"
+      },
+      {
+        "id": "CVE-2026-84785",
+        "pkg": "openssl",
+        "installedVersion": "3.5.7-1~deb13u2",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
       },
       {
         "id": "CVE-2026-88822",
@@ -1860,14 +1876,6 @@
         "title": "openssl: OpenSSL: Denial of Service via unbounded QUIC connection identifier backlog"
       },
       {
-        "id": "CVE-2026-84785",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: A QUIC peer that sends many small out-of-order STREAM f ..."
-      },
-      {
         "id": "CVE-2026-84786",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
@@ -1930,6 +1938,14 @@
         "fixedVersion": "3.5.7-1~deb13u3",
         "severity": "LOW",
         "title": "openssl: openssl: Traffic amplification Denial of Service via QUIC packet over-accounting"
+      },
+      {
+        "id": "CVE-2026-84785",
+        "pkg": "openssl-provider-legacy",
+        "installedVersion": "3.5.7-1~deb13u2",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
       },
       {
         "id": "CVE-2026-88822",
@@ -2009,7 +2025,7 @@
         "installedVersion": "5.40.1-6+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-40558"
+        "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
       },
       {
         "id": "TEMP-0517018-A83CE6",
@@ -2094,7 +2110,7 @@
     ]
   },
   "app": {
-    "total": 58,
+    "total": 59,
     "cves": [
       {
         "id": "CVE-2026-104850",
@@ -2196,9 +2212,17 @@
         "id": "CVE-2026-118773",
         "pkg": "glob",
         "installedVersion": "13.0.6",
-        "fixedVersion": "14.0.2",
+        "fixedVersion": "14.0.2, 13.0.7",
         "severity": "MEDIUM",
         "title": "glob: glob: Denial of Service (DoS) via incomplete traversal cancellation"
+      },
+      {
+        "id": "CVE-2026-137196",
+        "pkg": "glob",
+        "installedVersion": "13.0.6",
+        "fixedVersion": "14.0.6",
+        "severity": "MEDIUM",
+        "title": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`"
       },
       {
         "id": "CVE-2026-101910",
