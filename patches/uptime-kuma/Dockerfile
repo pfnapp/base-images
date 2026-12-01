@@ -10,8 +10,8 @@ FROM upstream
 COPY --from=healthcheck-builder /src/healthcheck /app/extra/healthcheck
 RUN apt-get update && \
     apt-get dist-upgrade -y --no-install-recommends && \
+    apt-get purge -y --auto-remove gawk && \
     apt-get install -y --no-install-recommends --only-upgrade cloudflared && \
-    apt-get autoremove -y && \
     rm -rf /var/lib/apt/lists/* && \
     cd /app && \
     node -e 'const fs=require("fs"); const pkg=JSON.parse(fs.readFileSync("package.json")); \
@@ -31,6 +31,8 @@ RUN apt-get update && \
         "@grpc/grpc-js":"^1.14.5", \
         "axios":"^1.20.0", \
         "body-parser":"^1.20.9", \
+        "cross-spawn":"^7.1.0", \
+        "engine.io":"^6.6.12", \
         "follow-redirects":"^1.16.2", \
         "glob":"^10.5.0", \
         "jsonata":"^2.2.1", \
