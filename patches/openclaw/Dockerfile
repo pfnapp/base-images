@@ -29,6 +29,13 @@ RUN apt-get update && \
         rm -rf "$dir"/* && cp -r /tmp/undici/package/* "$dir"/ && rm -rf /tmp/undici; \
       fi; \
     done && \
+    for dir in /app/node_modules/.pnpm/node_modules/cross-spawn /app/node_modules/.pnpm/*/node_modules/cross-spawn; do \
+      if [ -d "$dir" ] && grep -q '"version": "7\.0\.6"' "$dir/package.json" 2>/dev/null; then \
+        mkdir -p /tmp/cross-spawn && npm pack cross-spawn@7.1.0 --pack-destination /tmp/cross-spawn && \
+        tar -xzf /tmp/cross-spawn/cross-spawn-*.tgz -C /tmp/cross-spawn && \
+        rm -rf "$dir"/* && cp -r /tmp/cross-spawn/package/* "$dir"/ && rm -rf /tmp/cross-spawn; \
+      fi; \
+    done && \
     chown -R node:node /app/node_modules 2>/dev/null || true && \
     rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx /root/.npm
 
