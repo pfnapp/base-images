@@ -1,6 +1,3 @@
-# PFNApp hardened image for PocketBase 0.40.5
-# Recompiles with patched golang.org/x/net to address CVE-2026-78661.
-
 FROM golang:1.27-alpine AS builder
 RUN apk add --no-cache git
 WORKDIR /src
