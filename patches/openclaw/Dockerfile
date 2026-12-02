@@ -29,6 +29,20 @@ RUN apt-get update && \
         rm -rf "$dir"/* && cp -r /tmp/undici/package/* "$dir"/ && rm -rf /tmp/undici; \
       fi; \
     done && \
+    for dir in /app/node_modules/.pnpm/cross-spawn@7.0.6/node_modules/cross-spawn; do \
+      if [ -d "$dir" ] && grep -q '"version": "7\.0\.6"' "$dir/package.json"; then \
+        mkdir -p /tmp/cross-spawn && npm pack cross-spawn@7.1.0 --pack-destination /tmp/cross-spawn && \
+        tar -xzf /tmp/cross-spawn/cross-spawn-*.tgz -C /tmp/cross-spawn && \
+        rm -rf "$dir"/* && cp -r /tmp/cross-spawn/package/* "$dir"/ && rm -rf /tmp/cross-spawn; \
+      fi; \
+    done && \
+    for dir in /app/node_modules/.pnpm/tar@7.5.22/node_modules/tar; do \
+      if [ -d "$dir" ] && grep -q '"version": "7\.5\.22"' "$dir/package.json"; then \
+        mkdir -p /tmp/tar && npm pack tar@8.0.0 --pack-destination /tmp/tar && \
+        tar -xzf /tmp/tar/tar-*.tgz -C /tmp/tar && \
+        rm -rf "$dir"/* && cp -r /tmp/tar/package/* "$dir"/ && rm -rf /tmp/tar; \
+      fi; \
+    done && \
     chown -R node:node /app/node_modules 2>/dev/null || true && \
     rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx /root/.npm
 
