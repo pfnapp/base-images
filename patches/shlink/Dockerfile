@@ -1,8 +1,3 @@
-# syntax=docker/dockerfile:1
-# PFNApp hardened image for Shlink 5.1.9
-# Remediates CVE-2026-63209 (compress), CVE-2026-78661 (x/net), CVE-2026-86144 (libxml2)
-
-# Stage 1: Build hardened RoadRunner binary
 FROM golang:1.27-alpine AS rr-builder
 RUN apk add --no-cache git ca-certificates
 WORKDIR /src
@@ -17,7 +12,6 @@ RUN git clone --depth 1 --branch v2025.1.15 https://github.com/roadrunner-server
       -ldflags='-s -w -X github.com/roadrunner-server/roadrunner/v2025/internal/meta.version=2025.1.15' \
       -o /out/rr ./cmd/rr
 
-# Stage 2: Hardened Shlink runtime
 FROM docker.io/shlinkio/shlink:5.1.9
 USER root
 RUN apk update && \
