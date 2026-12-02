@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-01T17:06:27.675Z",
+  "scannedAt": "2026-12-02T22:27:34.421Z",
   "system": {
-    "total": 2402,
+    "total": 2407,
     "cves": [
       {
         "id": "CVE-2011-3374",
@@ -9940,6 +9940,14 @@
         "title": "cJSON: cJSON: Data destruction due to non-atomic JSON Patch application"
       },
       {
+        "id": "CVE-2026-34990",
+        "pkg": "libcups2t64",
+        "installedVersion": "2.4.10-3+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "cups: OpenPrinting CUPS: Privilege escalation via arbitrary file overwrite due to coerced authentication"
+      },
+      {
         "id": "CVE-2025-58436",
         "pkg": "libcups2t64",
         "installedVersion": "2.4.10-3+deb13u2",
@@ -10018,14 +10026,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "cups: OpenPrinting CUPS: Denial of Service via heap-based buffer overflow in job attribute processing"
-      },
-      {
-        "id": "CVE-2026-34990",
-        "pkg": "libcups2t64",
-        "installedVersion": "2.4.10-3+deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "cups: OpenPrinting CUPS: Privilege escalation via arbitrary file overwrite due to coerced authentication"
       },
       {
         "id": "CVE-2026-39314",
@@ -10828,6 +10828,14 @@
         "title": "elfutils: GNU elfutils eu-strip strip.c gelf_getsymshndx denial of service"
       },
       {
+        "id": "CVE-2026-137992",
+        "pkg": "libexpat1",
+        "installedVersion": "2.9.0-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "expat: expat: Denial of Service via duplicate XML attribute declarations"
+      },
+      {
         "id": "CVE-2025-66382",
         "pkg": "libexpat1",
         "installedVersion": "2.9.0-1~deb13u1",
@@ -10860,14 +10868,6 @@
         "title": "libexpat through 2.10.0 contains an improper Unicode handling vulnerab ..."
       },
       {
-        "id": "CVE-2026-137992",
-        "pkg": "libexpat1",
-        "installedVersion": "2.9.0-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "libexpat through 2.11.0 contains a denial of service vulnerability in  ..."
-      },
-      {
         "id": "CVE-2026-137951",
         "pkg": "libexpat1",
         "installedVersion": "2.9.0-1~deb13u1",
@@ -10882,6 +10882,22 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "libexpat 2.2.3 through 2.11.0 contains an insufficient entropy vulnera ..."
+      },
+      {
+        "id": "CVE-2026-141595",
+        "pkg": "libexpat1",
+        "installedVersion": "2.9.0-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "libexpat through 2.11.0 contains a denial of service vulnerability in  ..."
+      },
+      {
+        "id": "CVE-2026-141596",
+        "pkg": "libexpat1",
+        "installedVersion": "2.9.0-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "libexpat through 2.11.0 contains a NULL pointer dereference vulnerabil ..."
       },
       {
         "id": "CVE-2026-132199",
@@ -14202,6 +14218,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "libssl3t64",
+        "installedVersion": "3.5.9-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Issue summary: An application that passes additional authenticated dat ..."
       },
       {
         "id": "CVE-2026-121482",
@@ -17684,6 +17708,30 @@
         "title": "libxml2 through 2.15.4 contains a heap use-after-free vulnerability th ..."
       },
       {
+        "id": "CVE-2026-137069",
+        "pkg": "libxml2",
+        "installedVersion": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "libxml2 2.13.0 through 2.15.4 contains a denial of service vulnerabili ..."
+      },
+      {
+        "id": "CVE-2026-137072",
+        "pkg": "libxml2",
+        "installedVersion": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "GNOME libxml2 2.9.10 through 2.15.4 contains a use-after-free vulnerab ..."
+      },
+      {
+        "id": "CVE-2026-137073",
+        "pkg": "libxml2",
+        "installedVersion": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "GNOME libxml2 through 2.15.4 contains a double free vulnerability in x ..."
+      },
+      {
         "id": "CVE-2026-76781",
         "pkg": "libxml2",
         "installedVersion": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
@@ -17706,30 +17754,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "libxml2: libxml2: Denial of Service due to NULL pointer dereference in xmlRegNewParserCtxt"
-      },
-      {
-        "id": "CVE-2026-137069",
-        "pkg": "libxml2",
-        "installedVersion": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "libxml2 2.13.0 through 2.15.4 contains a denial of service vulnerabili ..."
-      },
-      {
-        "id": "CVE-2026-137072",
-        "pkg": "libxml2",
-        "installedVersion": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "GNOME libxml2 2.9.10 through 2.15.4 contains a use-after-free vulnerab ..."
-      },
-      {
-        "id": "CVE-2026-137073",
-        "pkg": "libxml2",
-        "installedVersion": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "GNOME libxml2 through 2.15.4 contains a double free vulnerability in x ..."
       },
       {
         "id": "CVE-2026-137074",
@@ -18084,6 +18108,14 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
+        "id": "CVE-2026-120666",
+        "pkg": "openssl",
+        "installedVersion": "3.5.9-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Issue summary: An application that passes additional authenticated dat ..."
+      },
+      {
         "id": "CVE-2026-121482",
         "pkg": "openssl",
         "installedVersion": "3.5.9-1~deb13u1",
@@ -18178,6 +18210,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "openssl-provider-legacy",
+        "installedVersion": "3.5.9-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Issue summary: An application that passes additional authenticated dat ..."
       },
       {
         "id": "CVE-2026-121482",
@@ -19222,7 +19262,7 @@
     ]
   },
   "app": {
-    "total": 7,
+    "total": 11,
     "cves": [
       {
         "id": "CVE-2026-139995",
@@ -19238,7 +19278,15 @@
         "installedVersion": "8.3.0",
         "fixedVersion": "7.18.5, 8.5.1",
         "severity": "HIGH",
-        "title": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer"
+        "title": "react-router: react-router: Application disruption via prototype pollution during data deserialization"
+      },
+      {
+        "id": "CVE-2026-139998",
+        "pkg": "react-router",
+        "installedVersion": "8.3.0",
+        "fixedVersion": "7.18.3, 8.3.1",
+        "severity": "HIGH",
+        "title": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling"
       },
       {
         "id": "CVE-2026-139994",
@@ -19246,7 +19294,23 @@
         "installedVersion": "8.3.0",
         "fixedVersion": "8.4.0, 7.18.4",
         "severity": "MEDIUM",
-        "title": "React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes"
+        "title": "react-router: react-router: Cross-site scripting via improper escaping of redirect destinations"
+      },
+      {
+        "id": "CVE-2026-139997",
+        "pkg": "react-router",
+        "installedVersion": "8.3.0",
+        "fixedVersion": "7.18.3, 8.3.1",
+        "severity": "MEDIUM",
+        "title": "React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization"
+      },
+      {
+        "id": "CVE-2026-139999",
+        "pkg": "react-router",
+        "installedVersion": "8.3.0",
+        "fixedVersion": "7.18.3, 8.3.1",
+        "severity": "MEDIUM",
+        "title": "React Router: Cross-scheme CSRF bypass in Origin validation"
       },
       {
         "id": "CVE-2026-113654",
@@ -19271,6 +19335,14 @@
         "fixedVersion": "2.18.0",
         "severity": "LOW",
         "title": "sanitize-html: sanitize-html: arbitrary script execution via namespace-prefixed SVG animation elements"
+      },
+      {
+        "id": "CVE-2026-140009",
+        "pkg": "ws",
+        "installedVersion": "8.21.1",
+        "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
+        "severity": "HIGH",
+        "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
       },
       {
         "id": "GHSA-xmj3-9gf7-h52w",

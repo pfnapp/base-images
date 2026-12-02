@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-01T17:05:47.804Z",
+  "scannedAt": "2026-12-02T22:27:05.231Z",
   "system": {
-    "total": 22,
+    "total": 30,
     "cves": [
       {
         "id": "CVE-2026-107496",
@@ -10,6 +10,30 @@
         "fixedVersion": "3.5.9-r1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "libcrypto3",
+        "installedVersion": "3.5.9-r0",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "MEDIUM",
+        "title": "Issue summary: An application that passes additional authenticated dat ..."
+      },
+      {
+        "id": "CVE-2026-121482",
+        "pkg": "libcrypto3",
+        "installedVersion": "3.5.9-r0",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "MEDIUM",
+        "title": "openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message"
+      },
+      {
+        "id": "CVE-2026-84786",
+        "pkg": "libcrypto3",
+        "installedVersion": "3.5.9-r0",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "MEDIUM",
+        "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
       },
       {
         "id": "CVE-2026-95691",
@@ -34,6 +58,14 @@
         "fixedVersion": "3.5.9-r2",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-84785",
+        "pkg": "libcrypto3",
+        "installedVersion": "3.5.9-r0",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "LOW",
+        "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
       },
       {
         "id": "CVE-2026-88822",
@@ -84,6 +116,30 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
+        "id": "CVE-2026-120666",
+        "pkg": "libssl3",
+        "installedVersion": "3.5.9-r0",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "MEDIUM",
+        "title": "Issue summary: An application that passes additional authenticated dat ..."
+      },
+      {
+        "id": "CVE-2026-121482",
+        "pkg": "libssl3",
+        "installedVersion": "3.5.9-r0",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "MEDIUM",
+        "title": "openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message"
+      },
+      {
+        "id": "CVE-2026-84786",
+        "pkg": "libssl3",
+        "installedVersion": "3.5.9-r0",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "MEDIUM",
+        "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
+      },
+      {
         "id": "CVE-2026-95691",
         "pkg": "libssl3",
         "installedVersion": "3.5.9-r0",
@@ -106,6 +162,14 @@
         "fixedVersion": "3.5.9-r2",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-84785",
+        "pkg": "libssl3",
+        "installedVersion": "3.5.9-r0",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "LOW",
+        "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
       },
       {
         "id": "CVE-2026-88822",
@@ -182,7 +246,7 @@
     ]
   },
   "app": {
-    "total": 46,
+    "total": 85,
     "cves": [
       {
         "id": "CVE-2026-118663",
@@ -222,7 +286,7 @@
         "installedVersion": "7.0.6",
         "fixedVersion": "7.1.0, 6.0.7",
         "severity": "CRITICAL",
-        "title": "cross-spawn: Command injection on Windows when spawning batch files"
+        "title": "cross-spawn: cross-spawn: Command injection on Windows when spawning batch files"
       },
       {
         "id": "CVE-2025-57665",
@@ -231,6 +295,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "Element Plus Link component (el-link) implements insufficient input validation for the href attribute"
+      },
+      {
+        "id": "CVE-2026-141469",
+        "pkg": "fast-xml-parser",
+        "installedVersion": "5.7.2",
+        "fixedVersion": "5.12.1",
+        "severity": "MEDIUM",
+        "title": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options"
       },
       {
         "id": "CVE-2026-126066",
@@ -329,6 +401,22 @@
         "title": "hono: hono: Cross-site scripting via improper tag sanitization in CSS helper"
       },
       {
+        "id": "CVE-2026-140102",
+        "pkg": "http-proxy-middleware",
+        "installedVersion": "3.0.7",
+        "fixedVersion": "2.0.12, 3.0.11, 4.2.2",
+        "severity": "HIGH",
+        "title": "http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)"
+      },
+      {
+        "id": "CVE-2026-140103",
+        "pkg": "http-proxy-middleware",
+        "installedVersion": "3.0.7",
+        "fixedVersion": "4.2.1, 3.0.10, 2.0.11",
+        "severity": "MEDIUM",
+        "title": "http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival"
+      },
+      {
         "id": "CVE-2026-101910",
         "pkg": "ip-address",
         "installedVersion": "10.5.0",
@@ -425,6 +513,14 @@
         "title": "minimatch: minimatch: Denial of Service via crafted glob pattern expansion"
       },
       {
+        "id": "CVE-2026-140006",
+        "pkg": "minimatch",
+        "installedVersion": "10.2.3",
+        "fixedVersion": "11.0.8",
+        "severity": "MEDIUM",
+        "title": "minimatch is a minimal matching utility for converting glob expression ..."
+      },
+      {
         "id": "CVE-2026-118764",
         "pkg": "minimatch",
         "installedVersion": "10.2.5",
@@ -433,12 +529,28 @@
         "title": "minimatch: minimatch: Denial of Service via crafted glob pattern expansion"
       },
       {
+        "id": "CVE-2026-140006",
+        "pkg": "minimatch",
+        "installedVersion": "10.2.5",
+        "fixedVersion": "11.0.8",
+        "severity": "MEDIUM",
+        "title": "minimatch is a minimal matching utility for converting glob expression ..."
+      },
+      {
         "id": "CVE-2026-118764",
         "pkg": "minimatch",
         "installedVersion": "9.0.9",
         "fixedVersion": "11.0.1",
         "severity": "MEDIUM",
         "title": "minimatch: minimatch: Denial of Service via crafted glob pattern expansion"
+      },
+      {
+        "id": "CVE-2026-140006",
+        "pkg": "minimatch",
+        "installedVersion": "9.0.9",
+        "fixedVersion": "11.0.8",
+        "severity": "MEDIUM",
+        "title": "minimatch is a minimal matching utility for converting glob expression ..."
       },
       {
         "id": "CVE-2026-17495",
@@ -521,6 +633,262 @@
         "title": "stream-json: stream-json: Denial of Service due to inefficient processing of deeply nested JSON"
       },
       {
+        "id": "CVE-2026-140234",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140235",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ..."
+      },
+      {
+        "id": "CVE-2026-140236",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140238",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140239",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140240",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.2",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140242",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "7.5.24",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+      },
+      {
+        "id": "CVE-2026-140244",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140245",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+      },
+      {
+        "id": "CVE-2026-140246",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140247",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140249",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+      },
+      {
+        "id": "CVE-2026-140250",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+      },
+      {
+        "id": "CVE-2026-140237",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+      },
+      {
+        "id": "CVE-2026-140234",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140235",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ..."
+      },
+      {
+        "id": "CVE-2026-140236",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140238",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140239",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140240",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.2",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140241",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+      },
+      {
+        "id": "CVE-2026-140242",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "7.5.24",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+      },
+      {
+        "id": "CVE-2026-140244",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140245",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+      },
+      {
+        "id": "CVE-2026-140246",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140247",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140248",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+      },
+      {
+        "id": "CVE-2026-140249",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+      },
+      {
+        "id": "CVE-2026-140250",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+      },
+      {
+        "id": "CVE-2026-140251",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+      },
+      {
+        "id": "CVE-2026-140252",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+      },
+      {
+        "id": "CVE-2026-140237",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+      },
+      {
         "id": "CVE-2026-109924",
         "pkg": "undici",
         "installedVersion": "6.28.0",
@@ -551,6 +919,14 @@
         "fixedVersion": "6.28.1, 7.29.1, 8.10.2",
         "severity": "LOW",
         "title": "undici: undici: HTTP response splitting via retry interceptor"
+      },
+      {
+        "id": "CVE-2026-140009",
+        "pkg": "ws",
+        "installedVersion": "8.21.1",
+        "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
+        "severity": "HIGH",
+        "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
       }
     ]
   }

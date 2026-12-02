@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-01T17:04:11.843Z",
+  "scannedAt": "2026-12-02T22:25:47.594Z",
   "system": {
-    "total": 298,
+    "total": 301,
     "cves": [
       {
         "id": "CVE-2026-109518",
@@ -1300,6 +1300,14 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
+        "id": "CVE-2026-120666",
+        "pkg": "libssl3t64",
+        "installedVersion": "3.5.7-1~deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Issue summary: An application that passes additional authenticated dat ..."
+      },
+      {
         "id": "CVE-2026-121482",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
@@ -1684,20 +1692,20 @@
         "title": "shadow-utils: Default subordinate ID configuration in /etc/login.defs could lead to compromise"
       },
       {
+        "id": "CVE-2026-135901",
+        "pkg": "login.defs",
+        "installedVersion": "1:4.17.4-2",
+        "fixedVersion": "1:4.17.4-2+deb13u1",
+        "severity": "LOW",
+        "title": "shadow-utils: shadow-utils: newgidmap and newuidmap improperly validate file descriptor location, allowing local file corruption via bind mount"
+      },
+      {
         "id": "TEMP-0628843-DBAD28",
         "pkg": "login.defs",
         "installedVersion": "1:4.17.4-2",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "[more related to CVE-2005-4890]"
-      },
-      {
-        "id": "CVE-2026-135901",
-        "pkg": "login.defs",
-        "installedVersion": "1:4.17.4-2",
-        "fixedVersion": "1:4.17.4-2+deb13u1",
-        "severity": "UNKNOWN",
-        "title": "[shadow: Security fix for newgidmap]"
       },
       {
         "id": "CVE-2026-3184",
@@ -1746,6 +1754,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "openssl",
+        "installedVersion": "3.5.7-1~deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Issue summary: An application that passes additional authenticated dat ..."
       },
       {
         "id": "CVE-2026-121482",
@@ -1946,6 +1962,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "openssl-provider-legacy",
+        "installedVersion": "3.5.7-1~deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Issue summary: An application that passes additional authenticated dat ..."
       },
       {
         "id": "CVE-2026-121482",
@@ -2148,20 +2172,20 @@
         "title": "shadow-utils: Default subordinate ID configuration in /etc/login.defs could lead to compromise"
       },
       {
+        "id": "CVE-2026-135901",
+        "pkg": "passwd",
+        "installedVersion": "1:4.17.4-2",
+        "fixedVersion": "1:4.17.4-2+deb13u1",
+        "severity": "LOW",
+        "title": "shadow-utils: shadow-utils: newgidmap and newuidmap improperly validate file descriptor location, allowing local file corruption via bind mount"
+      },
+      {
         "id": "TEMP-0628843-DBAD28",
         "pkg": "passwd",
         "installedVersion": "1:4.17.4-2",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "[more related to CVE-2005-4890]"
-      },
-      {
-        "id": "CVE-2026-135901",
-        "pkg": "passwd",
-        "installedVersion": "1:4.17.4-2",
-        "fixedVersion": "1:4.17.4-2+deb13u1",
-        "severity": "UNKNOWN",
-        "title": "[shadow: Security fix for newgidmap]"
       },
       {
         "id": "CVE-2026-13221",
@@ -2390,7 +2414,7 @@
     ]
   },
   "app": {
-    "total": 89,
+    "total": 110,
     "cves": [
       {
         "id": "CVE-2026-102282",
@@ -2519,6 +2543,14 @@
         "fixedVersion": "11.0.1",
         "severity": "MEDIUM",
         "title": "minimatch: minimatch: Denial of Service via crafted glob pattern expansion"
+      },
+      {
+        "id": "CVE-2026-140006",
+        "pkg": "minimatch",
+        "installedVersion": "10.2.5",
+        "fixedVersion": "11.0.8",
+        "severity": "MEDIUM",
+        "title": "minimatch is a minimal matching utility for converting glob expression ..."
       },
       {
         "id": "CVE-2026-75604",
@@ -2727,6 +2759,150 @@
         "fixedVersion": "1.2.2",
         "severity": "HIGH",
         "title": "source-map-js: source-map-js: Denial of Service via malformed indexed source maps"
+      },
+      {
+        "id": "CVE-2026-140234",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140235",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ..."
+      },
+      {
+        "id": "CVE-2026-140236",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140238",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140239",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140240",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.2",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140241",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+      },
+      {
+        "id": "CVE-2026-140242",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "7.5.24",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+      },
+      {
+        "id": "CVE-2026-140244",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140245",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+      },
+      {
+        "id": "CVE-2026-140246",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140247",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140248",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+      },
+      {
+        "id": "CVE-2026-140249",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+      },
+      {
+        "id": "CVE-2026-140250",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+      },
+      {
+        "id": "CVE-2026-140251",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+      },
+      {
+        "id": "CVE-2026-140252",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+      },
+      {
+        "id": "CVE-2026-140237",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
       },
       {
         "id": "CVE-2026-109924",
@@ -3103,6 +3279,22 @@
         "fixedVersion": "7.29.1, 8.10.2",
         "severity": "LOW",
         "title": "undici: undici: Integrity failure due to caching of unsafe HTTP method responses"
+      },
+      {
+        "id": "CVE-2026-140009",
+        "pkg": "ws",
+        "installedVersion": "8.21.3",
+        "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
+        "severity": "HIGH",
+        "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
+      },
+      {
+        "id": "CVE-2026-140009",
+        "pkg": "ws",
+        "installedVersion": "8.21.3",
+        "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
+        "severity": "HIGH",
+        "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
       }
     ]
   }
