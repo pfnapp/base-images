@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-02T22:25:57.452Z",
+  "scannedAt": "2026-12-04T01:47:45.884Z",
   "system": {
-    "total": 482,
+    "total": 485,
     "cves": [
       {
         "id": "CVE-2026-54370",
@@ -625,7 +625,7 @@
         "installedVersion": "2.41-12+deb13u5",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Converting crafted ISO-2022-CN-EXT input in the GNU C Library version  ..."
+        "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
       {
         "id": "CVE-2026-124024",
@@ -737,7 +737,7 @@
         "installedVersion": "2.41-12+deb13u5",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Converting crafted ISO-2022-CN-EXT input in the GNU C Library version  ..."
+        "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
       {
         "id": "CVE-2026-124024",
@@ -1892,6 +1892,30 @@
         "title": "OpenLDAP: OpenLDAP LMDB: Denial of Service and Information Disclosure via Heap Buffer Underflow"
       },
       {
+        "id": "TEMP-0000000-071C74",
+        "pkg": "liblzma5",
+        "installedVersion": "5.8.1-1+deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-vhhh-g38j-pr8q: LZMA2 encoder data corruption]"
+      },
+      {
+        "id": "TEMP-0000000-6EAC3E",
+        "pkg": "liblzma5",
+        "installedVersion": "5.8.1-1+deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-6237-3fq8-r2hg: x86 filter deadlock and data corruption]"
+      },
+      {
+        "id": "TEMP-0000000-BA0480",
+        "pkg": "liblzma5",
+        "installedVersion": "5.8.1-1+deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-jvh7-x64f-69mg: Threaded encoder reinitialization bugs]"
+      },
+      {
         "id": "CVE-2026-3184",
         "pkg": "libmount1",
         "installedVersion": "2.41.5-0+deb13u1",
@@ -2564,14 +2588,6 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
-        "id": "CVE-2026-120666",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: An application that passes additional authenticated dat ..."
-      },
-      {
         "id": "CVE-2026-121482",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.9-1~deb13u1",
@@ -2626,6 +2642,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "libssl3t64",
+        "installedVersion": "3.5.9-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
       },
       {
         "id": "CVE-2026-121481",
@@ -3140,14 +3164,6 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
-        "id": "CVE-2026-120666",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: An application that passes additional authenticated dat ..."
-      },
-      {
         "id": "CVE-2026-121482",
         "pkg": "openssl",
         "installedVersion": "3.5.9-1~deb13u1",
@@ -3202,6 +3218,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "openssl",
+        "installedVersion": "3.5.9-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
       },
       {
         "id": "CVE-2026-121481",
@@ -3244,14 +3268,6 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
-        "id": "CVE-2026-120666",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: An application that passes additional authenticated dat ..."
-      },
-      {
         "id": "CVE-2026-121482",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.9-1~deb13u1",
@@ -3306,6 +3322,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "openssl-provider-legacy",
+        "installedVersion": "3.5.9-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
       },
       {
         "id": "CVE-2026-121481",
@@ -3862,7 +3886,7 @@
     ]
   },
   "app": {
-    "total": 82,
+    "total": 90,
     "cves": [
       {
         "id": "CVE-2026-126210",
@@ -3889,12 +3913,28 @@
         "title": "cross-spawn: cross-spawn: Command injection on Windows when spawning batch files"
       },
       {
+        "id": "CVE-2026-144292",
+        "pkg": "dompurify",
+        "installedVersion": "3.4.17",
+        "fixedVersion": "3.5.0",
+        "severity": "HIGH",
+        "title": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed"
+      },
+      {
+        "id": "CVE-2026-140391",
+        "pkg": "dompurify",
+        "installedVersion": "3.4.17",
+        "fixedVersion": "3.4.18",
+        "severity": "MEDIUM",
+        "title": "DOMPurify before 3.4.18 contains a SAFE_FOR_TEMPLATES bypass that allo ..."
+      },
+      {
         "id": "CVE-2026-141469",
         "pkg": "fast-xml-parser",
         "installedVersion": "5.11.2",
         "fixedVersion": "5.12.1",
         "severity": "MEDIUM",
-        "title": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options"
+        "title": "fast-xml-parser allows users to process XML from JS object without C/C ..."
       },
       {
         "id": "CVE-2026-126066",
@@ -3918,7 +3958,7 @@
         "installedVersion": "13.0.6",
         "fixedVersion": "14.0.6",
         "severity": "MEDIUM",
-        "title": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`"
+        "title": "Glob matches files using patterns the shell uses. From 13.0.5 until 14 ..."
       },
       {
         "id": "CVE-2026-137196",
@@ -3926,7 +3966,7 @@
         "installedVersion": "13.0.7",
         "fixedVersion": "14.0.6",
         "severity": "MEDIUM",
-        "title": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`"
+        "title": "Glob matches files using patterns the shell uses. From 13.0.5 until 14 ..."
       },
       {
         "id": "CVE-2026-126355",
@@ -4033,6 +4073,38 @@
         "title": "minimatch is a minimal matching utility for converting glob expression ..."
       },
       {
+        "id": "CVE-2026-140230",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140230",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140231",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140231",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
         "id": "CVE-2026-140234",
         "pkg": "tar",
         "installedVersion": "7.5.22",
@@ -4319,6 +4391,22 @@
         "fixedVersion": "8.0.0",
         "severity": "MEDIUM",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+      },
+      {
+        "id": "CVE-2026-140230",
+        "pkg": "tar",
+        "installedVersion": "7.5.24",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140231",
+        "pkg": "tar",
+        "installedVersion": "7.5.24",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
       },
       {
         "id": "CVE-2026-140234",
@@ -4518,7 +4606,7 @@
         "installedVersion": "8.22.0",
         "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
         "severity": "HIGH",
-        "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
+        "title": "ws is an open source WebSocket client and server for Node.js. Prior to ..."
       }
     ]
   }

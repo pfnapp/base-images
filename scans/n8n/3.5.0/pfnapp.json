@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-02T22:26:56.013Z",
+  "scannedAt": "2026-12-04T01:48:49.489Z",
   "system": {
     "total": 30,
     "cves": [
@@ -10,14 +10,6 @@
         "fixedVersion": "3.5.9-r1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
-      },
-      {
-        "id": "CVE-2026-120666",
-        "pkg": "libcrypto3",
-        "installedVersion": "3.5.9-r0",
-        "fixedVersion": "3.5.10-r0",
-        "severity": "MEDIUM",
-        "title": "Issue summary: An application that passes additional authenticated dat ..."
       },
       {
         "id": "CVE-2026-121482",
@@ -58,6 +50,14 @@
         "fixedVersion": "3.5.9-r2",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "libcrypto3",
+        "installedVersion": "3.5.9-r0",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "LOW",
+        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
       },
       {
         "id": "CVE-2026-84785",
@@ -116,14 +116,6 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
-        "id": "CVE-2026-120666",
-        "pkg": "libssl3",
-        "installedVersion": "3.5.9-r0",
-        "fixedVersion": "3.5.10-r0",
-        "severity": "MEDIUM",
-        "title": "Issue summary: An application that passes additional authenticated dat ..."
-      },
-      {
         "id": "CVE-2026-121482",
         "pkg": "libssl3",
         "installedVersion": "3.5.9-r0",
@@ -162,6 +154,14 @@
         "fixedVersion": "3.5.9-r2",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "libssl3",
+        "installedVersion": "3.5.9-r0",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "LOW",
+        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
       },
       {
         "id": "CVE-2026-84785",
@@ -246,7 +246,7 @@
     ]
   },
   "app": {
-    "total": 80,
+    "total": 84,
     "cves": [
       {
         "id": "CVE-2026-118663",
@@ -302,7 +302,7 @@
         "installedVersion": "5.7.2",
         "fixedVersion": "5.12.1",
         "severity": "MEDIUM",
-        "title": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options"
+        "title": "fast-xml-parser allows users to process XML from JS object without C/C ..."
       },
       {
         "id": "CVE-2026-126066",
@@ -350,7 +350,7 @@
         "installedVersion": "13.0.6",
         "fixedVersion": "14.0.6",
         "severity": "MEDIUM",
-        "title": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`"
+        "title": "Glob matches files using patterns the shell uses. From 13.0.5 until 14 ..."
       },
       {
         "id": "CVE-2026-137196",
@@ -358,7 +358,7 @@
         "installedVersion": "13.0.6",
         "fixedVersion": "14.0.6",
         "severity": "MEDIUM",
-        "title": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`"
+        "title": "Glob matches files using patterns the shell uses. From 13.0.5 until 14 ..."
       },
       {
         "id": "CVE-2026-126355",
@@ -593,6 +593,22 @@
         "title": "stream-json: stream-json: Denial of Service due to inefficient processing of deeply nested JSON"
       },
       {
+        "id": "CVE-2026-140230",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140231",
+        "pkg": "tar",
+        "installedVersion": "7.5.21",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
         "id": "CVE-2026-140234",
         "pkg": "tar",
         "installedVersion": "7.5.21",
@@ -703,6 +719,22 @@
         "fixedVersion": "8.0.0",
         "severity": "MEDIUM",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+      },
+      {
+        "id": "CVE-2026-140230",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140231",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
       },
       {
         "id": "CVE-2026-140234",
@@ -886,7 +918,7 @@
         "installedVersion": "8.21.1",
         "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
         "severity": "HIGH",
-        "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
+        "title": "ws is an open source WebSocket client and server for Node.js. Prior to ..."
       }
     ]
   }

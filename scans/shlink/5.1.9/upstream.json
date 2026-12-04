@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-02T22:29:41.570Z",
+  "scannedAt": "2026-12-04T01:52:15.366Z",
   "system": {
     "total": 25,
     "cves": [
@@ -20,14 +20,6 @@
         "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
       },
       {
-        "id": "CVE-2026-120666",
-        "pkg": "libcrypto3",
-        "installedVersion": "3.5.9-r1",
-        "fixedVersion": "3.5.10-r0",
-        "severity": "MEDIUM",
-        "title": "Issue summary: An application that passes additional authenticated dat ..."
-      },
-      {
         "id": "CVE-2026-121482",
         "pkg": "libcrypto3",
         "installedVersion": "3.5.9-r1",
@@ -50,6 +42,14 @@
         "fixedVersion": "3.5.9-r2",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "libcrypto3",
+        "installedVersion": "3.5.9-r1",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "LOW",
+        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
       },
       {
         "id": "CVE-2026-84785",
@@ -60,14 +60,6 @@
         "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
       },
       {
-        "id": "CVE-2026-120666",
-        "pkg": "libssl3",
-        "installedVersion": "3.5.9-r1",
-        "fixedVersion": "3.5.10-r0",
-        "severity": "MEDIUM",
-        "title": "Issue summary: An application that passes additional authenticated dat ..."
-      },
-      {
         "id": "CVE-2026-121482",
         "pkg": "libssl3",
         "installedVersion": "3.5.9-r1",
@@ -90,6 +82,14 @@
         "fixedVersion": "3.5.9-r2",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "libssl3",
+        "installedVersion": "3.5.9-r1",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "LOW",
+        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
       },
       {
         "id": "CVE-2026-84785",
@@ -156,14 +156,6 @@
         "title": "libxml2: libxml2: Denial of Service due to NULL pointer dereference in xmlRegNewParserCtxt"
       },
       {
-        "id": "CVE-2026-120666",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-r1",
-        "fixedVersion": "3.5.10-r0",
-        "severity": "MEDIUM",
-        "title": "Issue summary: An application that passes additional authenticated dat ..."
-      },
-      {
         "id": "CVE-2026-121482",
         "pkg": "openssl",
         "installedVersion": "3.5.9-r1",
@@ -186,6 +178,14 @@
         "fixedVersion": "3.5.9-r2",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "openssl",
+        "installedVersion": "3.5.9-r1",
+        "fixedVersion": "3.5.10-r0",
+        "severity": "LOW",
+        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
       },
       {
         "id": "CVE-2026-84785",
@@ -244,7 +244,7 @@
         "id": "CVE-2026-133750",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.11",
-        "fixedVersion": "8.1.0, 8.1.12, 7.4.24",
+        "fixedVersion": "7.4.24, 8.1.0, 8.1.12",
         "severity": "UNKNOWN",
         "title": "Since Symfony 7.4, CachingHttpClient can cache the responses of HTTP c ..."
       },
@@ -252,7 +252,7 @@
         "id": "CVE-2026-133757",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.11",
-        "fixedVersion": "7.2.0, 7.3.0, 7.4.0, 7.4.24, 8.1.0, 8.1.12, 5.4.57, 6.4.51",
+        "fixedVersion": "6.4.51, 7.2.0, 7.3.0, 7.4.0, 7.4.24, 8.1.0, 8.1.12, 5.4.57",
         "severity": "UNKNOWN",
         "title": "Since Symfony 5.4.48, 6.4.16, 7.1.9 and 7.2.0, NoPrivateNetworkHttpCli ..."
       },
@@ -260,7 +260,7 @@
         "id": "CVE-2026-133758",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.11",
-        "fixedVersion": "8.1.0, 8.1.12, 5.4.57, 6.4.51, 7.2.0, 7.3.0, 7.4.0, 7.4.24",
+        "fixedVersion": "7.4.24, 8.1.0, 8.1.12, 5.4.57, 6.4.51, 7.2.0, 7.3.0, 7.4.0",
         "severity": "UNKNOWN",
         "title": "Since Symfony 5.4.48, 6.4.16, 7.1.9 and 7.2.0, NoPrivateNetworkHttpCli ..."
       },
@@ -268,7 +268,7 @@
         "id": "CVE-2026-134792",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.11",
-        "fixedVersion": "6.3.0, 7.1.0, 7.2.0, 5.4.0, 6.4.51, 7.3.0, 7.4.0, 8.1.0, 5.0.0, 5.4.57, 6.4.0, 7.4.24, 8.1.12, 5.1.0, 5.2.0, 5.3.0, 6.1.0, 6.2.0",
+        "fixedVersion": "8.1.0, 5.1.0, 5.4.57, 6.2.0, 6.4.51, 7.1.0, 7.3.0, 7.4.24, 7.2.0, 8.1.12, 5.4.0, 6.3.0, 7.4.0, 5.0.0, 5.2.0, 5.3.0, 6.1.0, 6.4.0",
         "severity": "UNKNOWN",
         "title": "When the proxy option isn't set, HttpClient takes the proxy from envir ..."
       }

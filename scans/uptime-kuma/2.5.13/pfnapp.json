@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-02T22:24:06.788Z",
+  "scannedAt": "2026-12-04T01:45:08.656Z",
   "system": {
-    "total": 1176,
+    "total": 1258,
     "cves": [
       {
         "id": "CVE-2026-59180",
@@ -3537,7 +3537,7 @@
         "installedVersion": "2.36-9+deb12u14",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Converting crafted ISO-2022-CN-EXT input in the GNU C Library version  ..."
+        "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
       {
         "id": "CVE-2026-124024",
@@ -3777,7 +3777,7 @@
         "installedVersion": "2.36-9+deb12u14",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Converting crafted ISO-2022-CN-EXT input in the GNU C Library version  ..."
+        "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
       {
         "id": "CVE-2026-124024",
@@ -4098,6 +4098,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "cups: OpenPrinting CUPS: Remaining case-insensitive username matching in scheduler side paths (CVE-2026-27447 follow-up)"
+      },
+      {
+        "id": "DLA-4952-2",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u10",
+        "fixedVersion": "2.4.2-3+deb12u11",
+        "severity": "UNKNOWN",
+        "title": "cups - regression update"
       },
       {
         "id": "TEMP-0000000-3F659E",
@@ -4652,6 +4660,14 @@
         "title": "flac: flac: stack buffer overflow in the flac CLI via crafted metadata blocks and --picture options"
       },
       {
+        "id": "CVE-2026-137081",
+        "pkg": "libflac12",
+        "installedVersion": "1.4.2+ds-2",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "Xiph.Org libFLAC 1.5.0 contains a memory leak in FLAC__stream_encoder_ ..."
+      },
+      {
         "id": "CVE-2026-95512",
         "pkg": "libfreetype6",
         "installedVersion": "2.12.1+dfsg-5+deb12u4",
@@ -4938,6 +4954,14 @@
         "fixedVersion": "None",
         "severity": "HIGH",
         "title": "glib: path traversal in glib/gio/gdbusauthmechanismsha1.c via keyring_lookup_entry and mechanism_client_data_receive"
+      },
+      {
+        "id": "CVE-2026-139844",
+        "pkg": "libglib2.0-0",
+        "installedVersion": "2.74.6-2+deb12u9",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "glib2: glib2: Denial of Service via file descriptor exhaustion in GDBus"
       },
       {
         "id": "CVE-2026-140063",
@@ -6020,6 +6044,134 @@
         "title": "clang: CMSE secure state may leak from stack to floating-point registers"
       },
       {
+        "id": "TEMP-0000000-071C74",
+        "pkg": "liblzma5",
+        "installedVersion": "5.4.1-1+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-vhhh-g38j-pr8q: LZMA2 encoder data corruption]"
+      },
+      {
+        "id": "TEMP-0000000-6EAC3E",
+        "pkg": "liblzma5",
+        "installedVersion": "5.4.1-1+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-6237-3fq8-r2hg: x86 filter deadlock and data corruption]"
+      },
+      {
+        "id": "TEMP-0000000-BA0480",
+        "pkg": "liblzma5",
+        "installedVersion": "5.4.1-1+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-jvh7-x64f-69mg: Threaded encoder reinitialization bugs]"
+      },
+      {
+        "id": "CVE-2026-101679",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: Denial of Service via multiple protocols"
+      },
+      {
+        "id": "CVE-2026-101775",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: unauthorized data modification via replication component"
+      },
+      {
+        "id": "CVE-2026-101796",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: Complete server takeover via replication component"
+      },
+      {
+        "id": "CVE-2026-101608",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via Server Optimizer component"
+      },
+      {
+        "id": "CVE-2026-101614",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB component"
+      },
+      {
+        "id": "CVE-2026-101615",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101617",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101618",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101619",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101725",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via the C API component"
+      },
+      {
+        "id": "CVE-2026-101747",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101794",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via XML component flaw"
+      },
+      {
+        "id": "CVE-2026-101802",
+        "pkg": "libmariadb3",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via the Server Parser"
+      },
+      {
         "id": "CVE-2026-44169",
         "pkg": "libmariadb3",
         "installedVersion": "1:10.11.19-0+deb12u1",
@@ -7100,14 +7252,6 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
-        "id": "CVE-2026-120666",
-        "pkg": "libssl3",
-        "installedVersion": "3.0.22-1~deb12u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: An application that passes additional authenticated dat ..."
-      },
-      {
         "id": "CVE-2026-84786",
         "pkg": "libssl3",
         "installedVersion": "3.0.22-1~deb12u2",
@@ -7138,6 +7282,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120666",
+        "pkg": "libssl3",
+        "installedVersion": "3.0.22-1~deb12u2",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
       },
       {
         "id": "CVE-2026-121481",
@@ -7884,20 +8036,116 @@
         "title": "shadow-utils: Default subordinate ID configuration in /etc/login.defs could lead to compromise"
       },
       {
-        "id": "CVE-2026-135901",
-        "pkg": "login",
-        "installedVersion": "1:4.13+dfsg1-1+deb12u2",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "shadow-utils: shadow-utils: newgidmap and newuidmap improperly validate file descriptor location, allowing local file corruption via bind mount"
-      },
-      {
         "id": "TEMP-0628843-DBAD28",
         "pkg": "login",
         "installedVersion": "1:4.13+dfsg1-1+deb12u2",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "[more related to CVE-2005-4890]"
+      },
+      {
+        "id": "CVE-2026-101679",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: Denial of Service via multiple protocols"
+      },
+      {
+        "id": "CVE-2026-101775",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: unauthorized data modification via replication component"
+      },
+      {
+        "id": "CVE-2026-101796",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: Complete server takeover via replication component"
+      },
+      {
+        "id": "CVE-2026-101608",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via Server Optimizer component"
+      },
+      {
+        "id": "CVE-2026-101614",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB component"
+      },
+      {
+        "id": "CVE-2026-101615",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101617",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101618",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101619",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101725",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via the C API component"
+      },
+      {
+        "id": "CVE-2026-101747",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101794",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via XML component flaw"
+      },
+      {
+        "id": "CVE-2026-101802",
+        "pkg": "mariadb-client",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via the Server Parser"
       },
       {
         "id": "CVE-2026-44169",
@@ -7908,12 +8156,220 @@
         "title": "mariadb: MariaDB server: Information disclosure of stored routine definitions due to insufficient privilege check"
       },
       {
+        "id": "CVE-2026-101679",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: Denial of Service via multiple protocols"
+      },
+      {
+        "id": "CVE-2026-101775",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: unauthorized data modification via replication component"
+      },
+      {
+        "id": "CVE-2026-101796",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: Complete server takeover via replication component"
+      },
+      {
+        "id": "CVE-2026-101608",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via Server Optimizer component"
+      },
+      {
+        "id": "CVE-2026-101614",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB component"
+      },
+      {
+        "id": "CVE-2026-101615",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101617",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101618",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101619",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101725",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via the C API component"
+      },
+      {
+        "id": "CVE-2026-101747",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101794",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via XML component flaw"
+      },
+      {
+        "id": "CVE-2026-101802",
+        "pkg": "mariadb-client-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via the Server Parser"
+      },
+      {
         "id": "CVE-2026-44169",
         "pkg": "mariadb-client-core",
         "installedVersion": "1:10.11.19-0+deb12u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "mariadb: MariaDB server: Information disclosure of stored routine definitions due to insufficient privilege check"
+      },
+      {
+        "id": "CVE-2026-101679",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: Denial of Service via multiple protocols"
+      },
+      {
+        "id": "CVE-2026-101775",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: unauthorized data modification via replication component"
+      },
+      {
+        "id": "CVE-2026-101796",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: Complete server takeover via replication component"
+      },
+      {
+        "id": "CVE-2026-101608",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via Server Optimizer component"
+      },
+      {
+        "id": "CVE-2026-101614",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB component"
+      },
+      {
+        "id": "CVE-2026-101615",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101617",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101618",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101619",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101725",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via the C API component"
+      },
+      {
+        "id": "CVE-2026-101747",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101794",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via XML component flaw"
+      },
+      {
+        "id": "CVE-2026-101802",
+        "pkg": "mariadb-common",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via the Server Parser"
       },
       {
         "id": "CVE-2026-44169",
@@ -7924,12 +8380,220 @@
         "title": "mariadb: MariaDB server: Information disclosure of stored routine definitions due to insufficient privilege check"
       },
       {
+        "id": "CVE-2026-101679",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: Denial of Service via multiple protocols"
+      },
+      {
+        "id": "CVE-2026-101775",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: unauthorized data modification via replication component"
+      },
+      {
+        "id": "CVE-2026-101796",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: Complete server takeover via replication component"
+      },
+      {
+        "id": "CVE-2026-101608",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via Server Optimizer component"
+      },
+      {
+        "id": "CVE-2026-101614",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB component"
+      },
+      {
+        "id": "CVE-2026-101615",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101617",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101618",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101619",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101725",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via the C API component"
+      },
+      {
+        "id": "CVE-2026-101747",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101794",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via XML component flaw"
+      },
+      {
+        "id": "CVE-2026-101802",
+        "pkg": "mariadb-server",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via the Server Parser"
+      },
+      {
         "id": "CVE-2026-44169",
         "pkg": "mariadb-server",
         "installedVersion": "1:10.11.19-0+deb12u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "mariadb: MariaDB server: Information disclosure of stored routine definitions due to insufficient privilege check"
+      },
+      {
+        "id": "CVE-2026-101679",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: Denial of Service via multiple protocols"
+      },
+      {
+        "id": "CVE-2026-101775",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: unauthorized data modification via replication component"
+      },
+      {
+        "id": "CVE-2026-101796",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "mysql: mysql: Complete server takeover via replication component"
+      },
+      {
+        "id": "CVE-2026-101608",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via Server Optimizer component"
+      },
+      {
+        "id": "CVE-2026-101614",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB component"
+      },
+      {
+        "id": "CVE-2026-101615",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101617",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101618",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101619",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101725",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via the C API component"
+      },
+      {
+        "id": "CVE-2026-101747",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service in InnoDB"
+      },
+      {
+        "id": "CVE-2026-101794",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via XML component flaw"
+      },
+      {
+        "id": "CVE-2026-101802",
+        "pkg": "mariadb-server-core",
+        "installedVersion": "1:10.11.19-0+deb12u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mysql: mysql: Denial of Service via the Server Parser"
       },
       {
         "id": "CVE-2026-44169",
@@ -8033,7 +8697,7 @@
         "installedVersion": "2.36-9+deb12u14",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Converting crafted ISO-2022-CN-EXT input in the GNU C Library version  ..."
+        "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
       {
         "id": "CVE-2026-124024",
@@ -8260,14 +8924,6 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
-        "id": "CVE-2026-120666",
-        "pkg": "openssl",
-        "installedVersion": "3.0.22-1~deb12u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: An application that passes additional authenticated dat ..."
-      },
-      {
         "id": "CVE-2026-84786",
         "pkg": "openssl",
         "installedVersion": "3.0.22-1~deb12u2",
@@ -8300,6 +8956,14 @@
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
       },
       {
+        "id": "CVE-2026-120666",
+        "pkg": "openssl",
+        "installedVersion": "3.0.22-1~deb12u2",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
+      },
+      {
         "id": "CVE-2026-121481",
         "pkg": "openssl",
         "installedVersion": "3.0.22-1~deb12u2",
@@ -8322,14 +8986,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "shadow-utils: Default subordinate ID configuration in /etc/login.defs could lead to compromise"
-      },
-      {
-        "id": "CVE-2026-135901",
-        "pkg": "passwd",
-        "installedVersion": "1:4.13+dfsg1-1+deb12u2",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "shadow-utils: shadow-utils: newgidmap and newuidmap improperly validate file descriptor location, allowing local file corruption via bind mount"
       },
       {
         "id": "TEMP-0628843-DBAD28",
@@ -9414,7 +10070,7 @@
     ]
   },
   "app": {
-    "total": 32,
+    "total": 34,
     "cves": [
       {
         "id": "CVE-2026-3449",
@@ -9446,7 +10102,7 @@
         "installedVersion": "5.8.0",
         "fixedVersion": "5.12.1",
         "severity": "MEDIUM",
-        "title": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options"
+        "title": "fast-xml-parser allows users to process XML from JS object without C/C ..."
       },
       {
         "id": "CVE-2026-126066",
@@ -9511,6 +10167,22 @@
         "fixedVersion": "6.15.2",
         "severity": "MEDIUM",
         "title": "qs: qs: Denial of Service due to improper handling of null/undefined array elements"
+      },
+      {
+        "id": "CVE-2026-140230",
+        "pkg": "tar",
+        "installedVersion": "7.5.24",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140231",
+        "pkg": "tar",
+        "installedVersion": "7.5.24",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
       },
       {
         "id": "CVE-2026-140234",
@@ -9654,7 +10326,7 @@
         "installedVersion": "8.21.3",
         "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
         "severity": "HIGH",
-        "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
+        "title": "ws is an open source WebSocket client and server for Node.js. Prior to ..."
       },
       {
         "id": "CVE-2026-140009",
@@ -9662,7 +10334,7 @@
         "installedVersion": "8.21.3",
         "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
         "severity": "HIGH",
-        "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
+        "title": "ws is an open source WebSocket client and server for Node.js. Prior to ..."
       },
       {
         "id": "CVE-2026-140009",
@@ -9670,7 +10342,7 @@
         "installedVersion": "8.21.3",
         "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
         "severity": "HIGH",
-        "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
+        "title": "ws is an open source WebSocket client and server for Node.js. Prior to ..."
       }
     ]
   }
