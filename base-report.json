@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-04T01:52:46.161Z",
+  "generatedAt": "2026-12-05T08:58:58.611Z",
   "scanner": "Aqua Trivy",
   "summary": {
     "totalImages": 10,
     "totalVersions": 42,
     "criticalCount": 4,
-    "highCount": 399,
+    "highCount": 403,
     "cleanCount": 20
   },
   "baseImages": [
@@ -96,7 +96,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -186,7 +186,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2028-04-30",
             "isEol": false,
@@ -276,7 +276,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2029-04-30",
             "isEol": false,
@@ -310,11 +310,11 @@
             },
             "app": {
               "critical": 1,
-              "high": 19,
+              "high": 20,
               "medium": 14,
               "low": 1,
-              "fixable": 35,
-              "total": 35
+              "fixable": 36,
+              "total": 36
             }
           },
           "topCves": [
@@ -325,6 +325,15 @@
               "fixedVersion": "7.1.0, 6.0.7",
               "severity": "CRITICAL",
               "title": "cross-spawn: cross-spawn: Command injection on Windows when spawning batch files",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-137198",
+              "pkg": "cross-spawn",
+              "installedVersion": "7.0.6",
+              "fixedVersion": "7.1.0, 6.0.7",
+              "severity": "HIGH",
+              "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
               "layer": "app"
             },
             {
@@ -353,20 +362,11 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140235",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ...",
-              "layer": "app"
             }
           ],
           "posture": "CRITICAL RISK",
           "postureBadge": "🔴",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2025-04-30",
             "isEol": false,
@@ -456,7 +456,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -509,7 +509,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2026-12-31",
             "isEol": false,
@@ -553,7 +553,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2027-12-31",
             "isEol": false,
@@ -597,7 +597,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2028-12-31",
             "isEol": false,
@@ -641,7 +641,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2029-12-31",
             "isEol": false,
@@ -685,7 +685,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2022-11-28",
             "isEol": true,
@@ -729,7 +729,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2025-12-31",
             "isEol": true,
@@ -782,7 +782,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": null,
             "isEol": false,
@@ -826,7 +826,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": null,
             "isEol": false,
@@ -925,7 +925,7 @@
           ],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2027-10-31",
             "isEol": false,
@@ -1015,7 +1015,7 @@
           ],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2028-10-31",
             "isEol": false,
@@ -1068,7 +1068,7 @@
           "topCves": [],
           "posture": "MEDIUM RISK",
           "postureBadge": "🟡",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2026-08-19",
             "isEol": true,
@@ -1112,7 +1112,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": null,
             "isEol": false,
@@ -1156,7 +1156,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": null,
             "isEol": false,
@@ -1209,7 +1209,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2029-01-31",
             "isEol": false,
@@ -1253,7 +1253,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2031-09-30",
             "isEol": false,
@@ -1353,7 +1353,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -1443,7 +1443,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -1533,7 +1533,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2028-04-30",
             "isEol": false,
@@ -1567,11 +1567,11 @@
             },
             "app": {
               "critical": 1,
-              "high": 19,
+              "high": 20,
               "medium": 14,
               "low": 1,
-              "fixable": 35,
-              "total": 35
+              "fixable": 36,
+              "total": 36
             }
           },
           "topCves": [
@@ -1582,6 +1582,15 @@
               "fixedVersion": "7.1.0, 6.0.7",
               "severity": "CRITICAL",
               "title": "cross-spawn: cross-spawn: Command injection on Windows when spawning batch files",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-137198",
+              "pkg": "cross-spawn",
+              "installedVersion": "7.0.6",
+              "fixedVersion": "7.1.0, 6.0.7",
+              "severity": "HIGH",
+              "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
               "layer": "app"
             },
             {
@@ -1610,20 +1619,11 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140235",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ...",
-              "layer": "app"
             }
           ],
           "posture": "CRITICAL RISK",
           "postureBadge": "🔴",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2025-04-30",
             "isEol": false,
@@ -1713,7 +1713,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -1803,7 +1803,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -1837,11 +1837,11 @@
             },
             "app": {
               "critical": 1,
-              "high": 19,
+              "high": 20,
               "medium": 14,
               "low": 1,
-              "fixable": 35,
-              "total": 35
+              "fixable": 36,
+              "total": 36
             }
           },
           "topCves": [
@@ -1852,6 +1852,15 @@
               "fixedVersion": "7.1.0, 6.0.7",
               "severity": "CRITICAL",
               "title": "cross-spawn: cross-spawn: Command injection on Windows when spawning batch files",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-137198",
+              "pkg": "cross-spawn",
+              "installedVersion": "7.0.6",
+              "fixedVersion": "7.1.0, 6.0.7",
+              "severity": "HIGH",
+              "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
               "layer": "app"
             },
             {
@@ -1880,20 +1889,11 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140235",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ...",
-              "layer": "app"
             }
           ],
           "posture": "CRITICAL RISK",
           "postureBadge": "🔴",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2025-04-30",
             "isEol": false,
@@ -1983,7 +1983,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -2062,7 +2062,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2025-12-31",
             "isEol": true,
@@ -2106,7 +2106,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2026-12-31",
             "isEol": false,
@@ -2150,7 +2150,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2027-12-31",
             "isEol": false,
@@ -2194,7 +2194,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2028-12-31",
             "isEol": false,
@@ -2238,7 +2238,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2029-12-31",
             "isEol": false,
@@ -2373,7 +2373,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -2463,7 +2463,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -2553,7 +2553,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2028-04-30",
             "isEol": false,
@@ -2643,7 +2643,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -2733,7 +2733,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -2767,11 +2767,11 @@
             },
             "app": {
               "critical": 1,
-              "high": 19,
+              "high": 20,
               "medium": 14,
               "low": 1,
-              "fixable": 35,
-              "total": 35
+              "fixable": 36,
+              "total": 36
             }
           },
           "topCves": [
@@ -2782,6 +2782,15 @@
               "fixedVersion": "7.1.0, 6.0.7",
               "severity": "CRITICAL",
               "title": "cross-spawn: cross-spawn: Command injection on Windows when spawning batch files",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-137198",
+              "pkg": "cross-spawn",
+              "installedVersion": "7.0.6",
+              "fixedVersion": "7.1.0, 6.0.7",
+              "severity": "HIGH",
+              "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
               "layer": "app"
             },
             {
@@ -2810,20 +2819,11 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140235",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ...",
-              "layer": "app"
             }
           ],
           "posture": "CRITICAL RISK",
           "postureBadge": "🔴",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2025-04-30",
             "isEol": false,
@@ -2913,7 +2913,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -3003,7 +3003,7 @@
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -3082,7 +3082,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-04T01:52:46.161Z",
+          "scannedAt": "2026-12-05T08:58:58.611Z",
           "eol": {
             "date": null,
             "isEol": false,

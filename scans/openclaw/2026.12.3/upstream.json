@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-04T01:48:16.338Z",
+  "scannedAt": "2026-12-05T08:49:39.255Z",
   "system": {
-    "total": 487,
+    "total": 452,
     "cves": [
       {
         "id": "CVE-2026-54370",
@@ -1449,7 +1449,7 @@
         "installedVersion": "2.9.0-1~deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "The xmlwf tool in libexpat through 2.10.0 contains a symlink following ..."
+        "title": "expat: libexpat xmlwf through 2.10.0 Symlink Following via -d Output Directory"
       },
       {
         "id": "CVE-2026-134703",
@@ -2052,6 +2052,14 @@
         "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
       },
       {
+        "id": "CVE-2026-115791",
+        "pkg": "libpython3.13-minimal",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
+      },
+      {
         "id": "CVE-2025-12781",
         "pkg": "libpython3.13-minimal",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -2090,14 +2098,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "python: python: Arbitrary file write via tarfile extraction filter bypass"
-      },
-      {
-        "id": "CVE-2026-115791",
-        "pkg": "libpython3.13-minimal",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
       },
       {
         "id": "CVE-2026-116566",
@@ -2220,6 +2220,14 @@
         "title": "python: Python pkgutil.get_data(): Path Traversal via improper resource argument validation"
       },
       {
+        "id": "CVE-2026-115791",
+        "pkg": "libpython3.13-stdlib",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
+      },
+      {
         "id": "CVE-2025-12781",
         "pkg": "libpython3.13-stdlib",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -2258,14 +2266,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "python: python: Arbitrary file write via tarfile extraction filter bypass"
-      },
-      {
-        "id": "CVE-2026-115791",
-        "pkg": "libpython3.13-stdlib",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
       },
       {
         "id": "CVE-2026-116566",
@@ -2580,108 +2580,20 @@
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
       },
       {
-        "id": "CVE-2026-107496",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
-      },
-      {
-        "id": "CVE-2026-121482",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message"
-      },
-      {
-        "id": "CVE-2026-35190",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: openssl: Denial of Service via out-of-bounds read during TLS key-share processing"
-      },
-      {
-        "id": "CVE-2026-84786",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
-      },
-      {
         "id": "CVE-2026-95690",
         "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
+        "installedVersion": "3.5.10-1~deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of service via crafted out-of-sequence DTLS handshake fragments"
       },
       {
-        "id": "CVE-2026-95691",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing"
-      },
-      {
-        "id": "CVE-2026-95692",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV"
-      },
-      {
-        "id": "CVE-2026-107493",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
-      },
-      {
-        "id": "CVE-2026-120666",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
-      },
-      {
         "id": "CVE-2026-121481",
         "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
+        "installedVersion": "3.5.10-1~deb13u1",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()"
-      },
-      {
-        "id": "CVE-2026-84785",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
-      },
-      {
-        "id": "CVE-2026-88822",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection"
-      },
-      {
-        "id": "CVE-2026-88823",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
       },
       {
         "id": "CVE-2026-102010",
@@ -2910,7 +2822,7 @@
       {
         "id": "CVE-2007-5686",
         "pkg": "login.defs",
-        "installedVersion": "1:4.17.4-2",
+        "installedVersion": "1:4.17.4-2+deb13u1",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ..."
@@ -2918,23 +2830,15 @@
       {
         "id": "CVE-2024-56433",
         "pkg": "login.defs",
-        "installedVersion": "1:4.17.4-2",
+        "installedVersion": "1:4.17.4-2+deb13u1",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "shadow-utils: Default subordinate ID configuration in /etc/login.defs could lead to compromise"
       },
       {
-        "id": "CVE-2026-135901",
-        "pkg": "login.defs",
-        "installedVersion": "1:4.17.4-2",
-        "fixedVersion": "1:4.17.4-2+deb13u1",
-        "severity": "LOW",
-        "title": "shadow-utils: shadow-utils: newgidmap and newuidmap improperly validate file descriptor location, allowing local file corruption via bind mount"
-      },
-      {
         "id": "TEMP-0628843-DBAD28",
         "pkg": "login.defs",
-        "installedVersion": "1:4.17.4-2",
+        "installedVersion": "1:4.17.4-2+deb13u1",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "[more related to CVE-2005-4890]"
@@ -3164,217 +3068,41 @@
         "title": "openssh: OpenSSH: ssh-agent allows remote execution of local operations"
       },
       {
-        "id": "CVE-2026-107496",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
-      },
-      {
-        "id": "CVE-2026-121482",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message"
-      },
-      {
-        "id": "CVE-2026-35190",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: openssl: Denial of Service via out-of-bounds read during TLS key-share processing"
-      },
-      {
-        "id": "CVE-2026-84786",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
-      },
-      {
         "id": "CVE-2026-95690",
         "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
+        "installedVersion": "3.5.10-1~deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of service via crafted out-of-sequence DTLS handshake fragments"
       },
       {
-        "id": "CVE-2026-95691",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing"
-      },
-      {
-        "id": "CVE-2026-95692",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV"
-      },
-      {
-        "id": "CVE-2026-107493",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
-      },
-      {
-        "id": "CVE-2026-120666",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
-      },
-      {
         "id": "CVE-2026-121481",
         "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
+        "installedVersion": "3.5.10-1~deb13u1",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()"
       },
       {
-        "id": "CVE-2026-84785",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
-      },
-      {
-        "id": "CVE-2026-88822",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection"
-      },
-      {
-        "id": "CVE-2026-88823",
-        "pkg": "openssl",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
-      },
-      {
-        "id": "CVE-2026-107496",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
-      },
-      {
-        "id": "CVE-2026-121482",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message"
-      },
-      {
-        "id": "CVE-2026-35190",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: openssl: Denial of Service via out-of-bounds read during TLS key-share processing"
-      },
-      {
-        "id": "CVE-2026-84786",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
-      },
-      {
         "id": "CVE-2026-95690",
         "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
+        "installedVersion": "3.5.10-1~deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of service via crafted out-of-sequence DTLS handshake fragments"
       },
       {
-        "id": "CVE-2026-95691",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing"
-      },
-      {
-        "id": "CVE-2026-95692",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV"
-      },
-      {
-        "id": "CVE-2026-107493",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
-      },
-      {
-        "id": "CVE-2026-120666",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
-      },
-      {
         "id": "CVE-2026-121481",
         "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
+        "installedVersion": "3.5.10-1~deb13u1",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()"
-      },
-      {
-        "id": "CVE-2026-84785",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
-      },
-      {
-        "id": "CVE-2026-88822",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection"
-      },
-      {
-        "id": "CVE-2026-88823",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.9-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
       },
       {
         "id": "CVE-2007-5686",
         "pkg": "passwd",
-        "installedVersion": "1:4.17.4-2",
+        "installedVersion": "1:4.17.4-2+deb13u1",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ..."
@@ -3382,23 +3110,15 @@
       {
         "id": "CVE-2024-56433",
         "pkg": "passwd",
-        "installedVersion": "1:4.17.4-2",
+        "installedVersion": "1:4.17.4-2+deb13u1",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "shadow-utils: Default subordinate ID configuration in /etc/login.defs could lead to compromise"
       },
       {
-        "id": "CVE-2026-135901",
-        "pkg": "passwd",
-        "installedVersion": "1:4.17.4-2",
-        "fixedVersion": "1:4.17.4-2+deb13u1",
-        "severity": "LOW",
-        "title": "shadow-utils: shadow-utils: newgidmap and newuidmap improperly validate file descriptor location, allowing local file corruption via bind mount"
-      },
-      {
         "id": "TEMP-0628843-DBAD28",
         "pkg": "passwd",
-        "installedVersion": "1:4.17.4-2",
+        "installedVersion": "1:4.17.4-2+deb13u1",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "[more related to CVE-2005-4890]"
@@ -3500,6 +3220,14 @@
         "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
       },
       {
+        "id": "CVE-2026-115791",
+        "pkg": "python3.13",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
+      },
+      {
         "id": "CVE-2025-12781",
         "pkg": "python3.13",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -3538,14 +3266,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "python: python: Arbitrary file write via tarfile extraction filter bypass"
-      },
-      {
-        "id": "CVE-2026-115791",
-        "pkg": "python3.13",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
       },
       {
         "id": "CVE-2026-116566",
@@ -3668,6 +3388,14 @@
         "title": "python: Python pkgutil.get_data(): Path Traversal via improper resource argument validation"
       },
       {
+        "id": "CVE-2026-115791",
+        "pkg": "python3.13-minimal",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
+      },
+      {
         "id": "CVE-2025-12781",
         "pkg": "python3.13-minimal",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -3706,14 +3434,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "python: python: Arbitrary file write via tarfile extraction filter bypass"
-      },
-      {
-        "id": "CVE-2026-115791",
-        "pkg": "python3.13-minimal",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
       },
       {
         "id": "CVE-2026-116566",
@@ -3902,7 +3622,7 @@
     ]
   },
   "app": {
-    "total": 114,
+    "total": 91,
     "cves": [
       {
         "id": "CVE-2026-126210",
@@ -3929,12 +3649,20 @@
         "title": "cross-spawn: cross-spawn: Command injection on Windows when spawning batch files"
       },
       {
+        "id": "CVE-2026-137198",
+        "pkg": "cross-spawn",
+        "installedVersion": "7.0.6",
+        "fixedVersion": "7.1.0, 6.0.7",
+        "severity": "HIGH",
+        "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote"
+      },
+      {
         "id": "CVE-2026-144292",
         "pkg": "dompurify",
         "installedVersion": "3.4.17",
         "fixedVersion": "3.5.0",
         "severity": "HIGH",
-        "title": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed"
+        "title": "DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathM ..."
       },
       {
         "id": "CVE-2026-140391",
@@ -4089,30 +3817,6 @@
         "title": "minimatch is a minimal matching utility for converting glob expression ..."
       },
       {
-        "id": "GHSA-85x2-q946-cp5h",
-        "pkg": "nodemailer",
-        "installedVersion": "10.1.0",
-        "fixedVersion": "10.1.4",
-        "severity": "MEDIUM",
-        "title": "Nodemailer: A \">\" inside a quoted local part ends an angle-addr early in addressparser, delivering to a domain the header does not name"
-      },
-      {
-        "id": "GHSA-8c8m-p3m8-cjg8",
-        "pkg": "nodemailer",
-        "installedVersion": "10.1.0",
-        "fixedVersion": "10.1.4",
-        "severity": "MEDIUM",
-        "title": "Nodemailer: A nested comment ends early in addressparser, releasing the rest of the comment as a recipient"
-      },
-      {
-        "id": "GHSA-m943-m63m-w62w",
-        "pkg": "nodemailer",
-        "installedVersion": "10.1.0",
-        "fixedVersion": "10.1.4",
-        "severity": "MEDIUM",
-        "title": "Nodemailer: A \";\" inside a quoted string or comment ends an address group early in addressparser, turning display text into a recipient"
-      },
-      {
         "id": "CVE-2026-140230",
         "pkg": "tar",
         "installedVersion": "7.5.22",
@@ -4122,22 +3826,6 @@
       },
       {
         "id": "CVE-2026-140230",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140230",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140231",
         "pkg": "tar",
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
@@ -4177,22 +3865,6 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
       },
       {
-        "id": "CVE-2026-140234",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140235",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ..."
-      },
-      {
         "id": "CVE-2026-140235",
         "pkg": "tar",
         "installedVersion": "7.5.22",
@@ -4218,22 +3890,6 @@
       },
       {
         "id": "CVE-2026-140236",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140236",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140238",
         "pkg": "tar",
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
@@ -4273,14 +3929,6 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
       },
       {
-        "id": "CVE-2026-140239",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
         "id": "CVE-2026-140240",
         "pkg": "tar",
         "installedVersion": "7.5.22",
@@ -4295,22 +3943,6 @@
         "fixedVersion": "8.0.2",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140240",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.2",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140241",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
       },
       {
         "id": "CVE-2026-140241",
@@ -4345,22 +3977,6 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
       },
       {
-        "id": "CVE-2026-140242",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "7.5.24",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
-      },
-      {
-        "id": "CVE-2026-140244",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
         "id": "CVE-2026-140244",
         "pkg": "tar",
         "installedVersion": "7.5.22",
@@ -4393,14 +4009,6 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
       },
       {
-        "id": "CVE-2026-140245",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
-      },
-      {
         "id": "CVE-2026-140246",
         "pkg": "tar",
         "installedVersion": "7.5.22",
@@ -4410,22 +4018,6 @@
       },
       {
         "id": "CVE-2026-140246",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140246",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140247",
         "pkg": "tar",
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
@@ -4465,14 +4057,6 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
       },
       {
-        "id": "CVE-2026-140248",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
-      },
-      {
         "id": "CVE-2026-140249",
         "pkg": "tar",
         "installedVersion": "7.5.22",
@@ -4482,22 +4066,6 @@
       },
       {
         "id": "CVE-2026-140249",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
-      },
-      {
-        "id": "CVE-2026-140249",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
-      },
-      {
-        "id": "CVE-2026-140250",
         "pkg": "tar",
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
@@ -4537,14 +4105,6 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
       },
       {
-        "id": "CVE-2026-140251",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
-      },
-      {
         "id": "CVE-2026-140252",
         "pkg": "tar",
         "installedVersion": "7.5.22",
@@ -4559,22 +4119,6 @@
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
-      },
-      {
-        "id": "CVE-2026-140252",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
-      },
-      {
-        "id": "CVE-2026-140237",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "MEDIUM",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
       },
       {
         "id": "CVE-2026-140237",
@@ -4595,7 +4139,7 @@
       {
         "id": "CVE-2026-140230",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
@@ -4603,7 +4147,7 @@
       {
         "id": "CVE-2026-140231",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
@@ -4611,7 +4155,7 @@
       {
         "id": "CVE-2026-140234",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
@@ -4619,7 +4163,7 @@
       {
         "id": "CVE-2026-140235",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ..."
@@ -4627,7 +4171,7 @@
       {
         "id": "CVE-2026-140236",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
@@ -4635,7 +4179,7 @@
       {
         "id": "CVE-2026-140238",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
@@ -4643,7 +4187,7 @@
       {
         "id": "CVE-2026-140239",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
@@ -4651,7 +4195,7 @@
       {
         "id": "CVE-2026-140240",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.2",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
@@ -4659,23 +4203,15 @@
       {
         "id": "CVE-2026-140241",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
       },
       {
-        "id": "CVE-2026-140242",
-        "pkg": "tar",
-        "installedVersion": "7.5.23",
-        "fixedVersion": "7.5.24",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
-      },
-      {
         "id": "CVE-2026-140244",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
@@ -4683,7 +4219,7 @@
       {
         "id": "CVE-2026-140245",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
@@ -4691,7 +4227,7 @@
       {
         "id": "CVE-2026-140246",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
@@ -4699,7 +4235,7 @@
       {
         "id": "CVE-2026-140247",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
@@ -4707,7 +4243,7 @@
       {
         "id": "CVE-2026-140248",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
@@ -4715,7 +4251,7 @@
       {
         "id": "CVE-2026-140249",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
@@ -4723,7 +4259,7 @@
       {
         "id": "CVE-2026-140250",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
@@ -4731,7 +4267,7 @@
       {
         "id": "CVE-2026-140251",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
@@ -4739,7 +4275,7 @@
       {
         "id": "CVE-2026-140252",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
@@ -4747,7 +4283,7 @@
       {
         "id": "CVE-2026-140237",
         "pkg": "tar",
-        "installedVersion": "7.5.23",
+        "installedVersion": "7.5.24",
         "fixedVersion": "8.0.0",
         "severity": "MEDIUM",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."

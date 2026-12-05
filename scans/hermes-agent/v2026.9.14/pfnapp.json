@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-04T01:49:50.495Z",
+  "scannedAt": "2026-12-05T08:52:43.882Z",
   "system": {
-    "total": 2586,
+    "total": 2580,
     "cves": [
       {
         "id": "CVE-2026-109518",
@@ -569,7 +569,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "HIGH",
-        "title": "FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability  ..."
+        "title": "ffmpeg: ffmpeg: Arbitrary code execution via heap buffer overflow in boxblur filter"
       },
       {
         "id": "CVE-2025-71476",
@@ -1092,14 +1092,6 @@
         "title": "ffmpeg: FFmpeg: Arbitrary code execution via crafted HEVC video streams"
       },
       {
-        "id": "CVE-2026-125240",
-        "pkg": "ffmpeg",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Denial of Service via resource leak in JPEG XS decoder"
-      },
-      {
         "id": "CVE-2026-125241",
         "pkg": "ffmpeg",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -1130,14 +1122,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "ffmpeg: ffmpeg: Denial of Service via assertion failure in cbs_jpeg_assemble_fragment"
-      },
-      {
-        "id": "CVE-2026-125248",
-        "pkg": "ffmpeg",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Memory corruption via integer overflow in FFV1 Vulkan encoder"
       },
       {
         "id": "CVE-2026-125249",
@@ -1412,12 +1396,36 @@
         "title": "ffmpeg: ffmpeg: Denial of Service via heap out-of-bounds read in the curves filter"
       },
       {
+        "id": "CVE-2026-137905",
+        "pkg": "ffmpeg",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via missing path in IMF asset map"
+      },
+      {
+        "id": "CVE-2026-137906",
+        "pkg": "ffmpeg",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted IMF Composition Playlist"
+      },
+      {
+        "id": "CVE-2026-137908",
+        "pkg": "ffmpeg",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted video input during SVT-AV1 encoding"
+      },
+      {
         "id": "CVE-2026-137909",
         "pkg": "ffmpeg",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in ..."
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted subtitle processing in XSUB encoder"
       },
       {
         "id": "CVE-2026-137910",
@@ -1425,7 +1433,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in pcx_ ..."
+        "title": "ffmpeg: FFmpeg: Denial of Service via out-of-bounds read in PCX encoder"
       },
       {
         "id": "CVE-2026-137911",
@@ -1433,15 +1441,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in xwd_ ..."
-      },
-      {
-        "id": "CVE-2026-18393",
-        "pkg": "ffmpeg",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Heap buffer overflow in tdsc_load_cursor() via CUR_FMT_MONO cursor"
+        "title": "ffmpeg: ffmpeg: Denial of Service via out-of-bounds read during XWD encoding"
       },
       {
         "id": "CVE-2026-38350",
@@ -1812,14 +1812,6 @@
         "title": "ffmpeg: ffmpeg: Information disclosure via truncated RTMP AMF strings"
       },
       {
-        "id": "CVE-2026-135717",
-        "pkg": "ffmpeg",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "ffmpeg: ffmpeg: Information disclosure via empty Opus RTP payloads"
-      },
-      {
         "id": "CVE-2026-135719",
         "pkg": "ffmpeg",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -1868,28 +1860,12 @@
         "title": "FFmpeg: FFmpeg: Denial of Service via heap buffer overflow in av_bprint_finalize()"
       },
       {
-        "id": "CVE-2026-137905",
+        "id": "CVE-2026-144456",
         "pkg": "ffmpeg",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137906",
-        "pkg": "ffmpeg",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137908",
-        "pkg": "ffmpeg",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 7.1 before 9.1 contains a memory leak vulnerability in eb_recei ..."
+        "title": "FFmpeg 4.0 before 4.4.9, 5.0 before 6.1.7, 7.0 before 7.1.6, 8.0 befor ..."
       },
       {
         "id": "CVE-2026-102010",
@@ -2553,7 +2529,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "HIGH",
-        "title": "FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability  ..."
+        "title": "ffmpeg: ffmpeg: Arbitrary code execution via heap buffer overflow in boxblur filter"
       },
       {
         "id": "CVE-2025-71476",
@@ -3076,14 +3052,6 @@
         "title": "ffmpeg: FFmpeg: Arbitrary code execution via crafted HEVC video streams"
       },
       {
-        "id": "CVE-2026-125240",
-        "pkg": "libavcodec61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Denial of Service via resource leak in JPEG XS decoder"
-      },
-      {
         "id": "CVE-2026-125241",
         "pkg": "libavcodec61",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -3114,14 +3082,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "ffmpeg: ffmpeg: Denial of Service via assertion failure in cbs_jpeg_assemble_fragment"
-      },
-      {
-        "id": "CVE-2026-125248",
-        "pkg": "libavcodec61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Memory corruption via integer overflow in FFV1 Vulkan encoder"
       },
       {
         "id": "CVE-2026-125249",
@@ -3396,12 +3356,36 @@
         "title": "ffmpeg: ffmpeg: Denial of Service via heap out-of-bounds read in the curves filter"
       },
       {
+        "id": "CVE-2026-137905",
+        "pkg": "libavcodec61",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via missing path in IMF asset map"
+      },
+      {
+        "id": "CVE-2026-137906",
+        "pkg": "libavcodec61",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted IMF Composition Playlist"
+      },
+      {
+        "id": "CVE-2026-137908",
+        "pkg": "libavcodec61",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted video input during SVT-AV1 encoding"
+      },
+      {
         "id": "CVE-2026-137909",
         "pkg": "libavcodec61",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in ..."
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted subtitle processing in XSUB encoder"
       },
       {
         "id": "CVE-2026-137910",
@@ -3409,7 +3393,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in pcx_ ..."
+        "title": "ffmpeg: FFmpeg: Denial of Service via out-of-bounds read in PCX encoder"
       },
       {
         "id": "CVE-2026-137911",
@@ -3417,15 +3401,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in xwd_ ..."
-      },
-      {
-        "id": "CVE-2026-18393",
-        "pkg": "libavcodec61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Heap buffer overflow in tdsc_load_cursor() via CUR_FMT_MONO cursor"
+        "title": "ffmpeg: ffmpeg: Denial of Service via out-of-bounds read during XWD encoding"
       },
       {
         "id": "CVE-2026-38350",
@@ -3796,14 +3772,6 @@
         "title": "ffmpeg: ffmpeg: Information disclosure via truncated RTMP AMF strings"
       },
       {
-        "id": "CVE-2026-135717",
-        "pkg": "libavcodec61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "ffmpeg: ffmpeg: Information disclosure via empty Opus RTP payloads"
-      },
-      {
         "id": "CVE-2026-135719",
         "pkg": "libavcodec61",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -3852,28 +3820,12 @@
         "title": "FFmpeg: FFmpeg: Denial of Service via heap buffer overflow in av_bprint_finalize()"
       },
       {
-        "id": "CVE-2026-137905",
+        "id": "CVE-2026-144456",
         "pkg": "libavcodec61",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137906",
-        "pkg": "libavcodec61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137908",
-        "pkg": "libavcodec61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 7.1 before 9.1 contains a memory leak vulnerability in eb_recei ..."
+        "title": "FFmpeg 4.0 before 4.4.9, 5.0 before 6.1.7, 7.0 before 7.1.6, 8.0 befor ..."
       },
       {
         "id": "CVE-2026-125201",
@@ -4001,7 +3953,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "HIGH",
-        "title": "FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability  ..."
+        "title": "ffmpeg: ffmpeg: Arbitrary code execution via heap buffer overflow in boxblur filter"
       },
       {
         "id": "CVE-2025-71476",
@@ -4524,14 +4476,6 @@
         "title": "ffmpeg: FFmpeg: Arbitrary code execution via crafted HEVC video streams"
       },
       {
-        "id": "CVE-2026-125240",
-        "pkg": "libavdevice61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Denial of Service via resource leak in JPEG XS decoder"
-      },
-      {
         "id": "CVE-2026-125241",
         "pkg": "libavdevice61",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -4562,14 +4506,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "ffmpeg: ffmpeg: Denial of Service via assertion failure in cbs_jpeg_assemble_fragment"
-      },
-      {
-        "id": "CVE-2026-125248",
-        "pkg": "libavdevice61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Memory corruption via integer overflow in FFV1 Vulkan encoder"
       },
       {
         "id": "CVE-2026-125249",
@@ -4844,12 +4780,36 @@
         "title": "ffmpeg: ffmpeg: Denial of Service via heap out-of-bounds read in the curves filter"
       },
       {
+        "id": "CVE-2026-137905",
+        "pkg": "libavdevice61",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via missing path in IMF asset map"
+      },
+      {
+        "id": "CVE-2026-137906",
+        "pkg": "libavdevice61",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted IMF Composition Playlist"
+      },
+      {
+        "id": "CVE-2026-137908",
+        "pkg": "libavdevice61",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted video input during SVT-AV1 encoding"
+      },
+      {
         "id": "CVE-2026-137909",
         "pkg": "libavdevice61",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in ..."
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted subtitle processing in XSUB encoder"
       },
       {
         "id": "CVE-2026-137910",
@@ -4857,7 +4817,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in pcx_ ..."
+        "title": "ffmpeg: FFmpeg: Denial of Service via out-of-bounds read in PCX encoder"
       },
       {
         "id": "CVE-2026-137911",
@@ -4865,15 +4825,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in xwd_ ..."
-      },
-      {
-        "id": "CVE-2026-18393",
-        "pkg": "libavdevice61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Heap buffer overflow in tdsc_load_cursor() via CUR_FMT_MONO cursor"
+        "title": "ffmpeg: ffmpeg: Denial of Service via out-of-bounds read during XWD encoding"
       },
       {
         "id": "CVE-2026-38350",
@@ -5244,14 +5196,6 @@
         "title": "ffmpeg: ffmpeg: Information disclosure via truncated RTMP AMF strings"
       },
       {
-        "id": "CVE-2026-135717",
-        "pkg": "libavdevice61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "ffmpeg: ffmpeg: Information disclosure via empty Opus RTP payloads"
-      },
-      {
         "id": "CVE-2026-135719",
         "pkg": "libavdevice61",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -5300,28 +5244,12 @@
         "title": "FFmpeg: FFmpeg: Denial of Service via heap buffer overflow in av_bprint_finalize()"
       },
       {
-        "id": "CVE-2026-137905",
+        "id": "CVE-2026-144456",
         "pkg": "libavdevice61",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137906",
-        "pkg": "libavdevice61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137908",
-        "pkg": "libavdevice61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 7.1 before 9.1 contains a memory leak vulnerability in eb_recei ..."
+        "title": "FFmpeg 4.0 before 4.4.9, 5.0 before 6.1.7, 7.0 before 7.1.6, 8.0 befor ..."
       },
       {
         "id": "CVE-2026-125201",
@@ -5449,7 +5377,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "HIGH",
-        "title": "FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability  ..."
+        "title": "ffmpeg: ffmpeg: Arbitrary code execution via heap buffer overflow in boxblur filter"
       },
       {
         "id": "CVE-2025-71476",
@@ -5972,14 +5900,6 @@
         "title": "ffmpeg: FFmpeg: Arbitrary code execution via crafted HEVC video streams"
       },
       {
-        "id": "CVE-2026-125240",
-        "pkg": "libavfilter10",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Denial of Service via resource leak in JPEG XS decoder"
-      },
-      {
         "id": "CVE-2026-125241",
         "pkg": "libavfilter10",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -6010,14 +5930,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "ffmpeg: ffmpeg: Denial of Service via assertion failure in cbs_jpeg_assemble_fragment"
-      },
-      {
-        "id": "CVE-2026-125248",
-        "pkg": "libavfilter10",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Memory corruption via integer overflow in FFV1 Vulkan encoder"
       },
       {
         "id": "CVE-2026-125249",
@@ -6292,12 +6204,36 @@
         "title": "ffmpeg: ffmpeg: Denial of Service via heap out-of-bounds read in the curves filter"
       },
       {
+        "id": "CVE-2026-137905",
+        "pkg": "libavfilter10",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via missing path in IMF asset map"
+      },
+      {
+        "id": "CVE-2026-137906",
+        "pkg": "libavfilter10",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted IMF Composition Playlist"
+      },
+      {
+        "id": "CVE-2026-137908",
+        "pkg": "libavfilter10",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted video input during SVT-AV1 encoding"
+      },
+      {
         "id": "CVE-2026-137909",
         "pkg": "libavfilter10",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in ..."
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted subtitle processing in XSUB encoder"
       },
       {
         "id": "CVE-2026-137910",
@@ -6305,7 +6241,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in pcx_ ..."
+        "title": "ffmpeg: FFmpeg: Denial of Service via out-of-bounds read in PCX encoder"
       },
       {
         "id": "CVE-2026-137911",
@@ -6313,15 +6249,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in xwd_ ..."
-      },
-      {
-        "id": "CVE-2026-18393",
-        "pkg": "libavfilter10",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Heap buffer overflow in tdsc_load_cursor() via CUR_FMT_MONO cursor"
+        "title": "ffmpeg: ffmpeg: Denial of Service via out-of-bounds read during XWD encoding"
       },
       {
         "id": "CVE-2026-38350",
@@ -6692,14 +6620,6 @@
         "title": "ffmpeg: ffmpeg: Information disclosure via truncated RTMP AMF strings"
       },
       {
-        "id": "CVE-2026-135717",
-        "pkg": "libavfilter10",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "ffmpeg: ffmpeg: Information disclosure via empty Opus RTP payloads"
-      },
-      {
         "id": "CVE-2026-135719",
         "pkg": "libavfilter10",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -6748,28 +6668,12 @@
         "title": "FFmpeg: FFmpeg: Denial of Service via heap buffer overflow in av_bprint_finalize()"
       },
       {
-        "id": "CVE-2026-137905",
+        "id": "CVE-2026-144456",
         "pkg": "libavfilter10",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137906",
-        "pkg": "libavfilter10",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137908",
-        "pkg": "libavfilter10",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 7.1 before 9.1 contains a memory leak vulnerability in eb_recei ..."
+        "title": "FFmpeg 4.0 before 4.4.9, 5.0 before 6.1.7, 7.0 before 7.1.6, 8.0 befor ..."
       },
       {
         "id": "CVE-2026-125201",
@@ -6897,7 +6801,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "HIGH",
-        "title": "FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability  ..."
+        "title": "ffmpeg: ffmpeg: Arbitrary code execution via heap buffer overflow in boxblur filter"
       },
       {
         "id": "CVE-2025-71476",
@@ -7420,14 +7324,6 @@
         "title": "ffmpeg: FFmpeg: Arbitrary code execution via crafted HEVC video streams"
       },
       {
-        "id": "CVE-2026-125240",
-        "pkg": "libavformat61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Denial of Service via resource leak in JPEG XS decoder"
-      },
-      {
         "id": "CVE-2026-125241",
         "pkg": "libavformat61",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -7458,14 +7354,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "ffmpeg: ffmpeg: Denial of Service via assertion failure in cbs_jpeg_assemble_fragment"
-      },
-      {
-        "id": "CVE-2026-125248",
-        "pkg": "libavformat61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Memory corruption via integer overflow in FFV1 Vulkan encoder"
       },
       {
         "id": "CVE-2026-125249",
@@ -7740,12 +7628,36 @@
         "title": "ffmpeg: ffmpeg: Denial of Service via heap out-of-bounds read in the curves filter"
       },
       {
+        "id": "CVE-2026-137905",
+        "pkg": "libavformat61",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via missing path in IMF asset map"
+      },
+      {
+        "id": "CVE-2026-137906",
+        "pkg": "libavformat61",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted IMF Composition Playlist"
+      },
+      {
+        "id": "CVE-2026-137908",
+        "pkg": "libavformat61",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted video input during SVT-AV1 encoding"
+      },
+      {
         "id": "CVE-2026-137909",
         "pkg": "libavformat61",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in ..."
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted subtitle processing in XSUB encoder"
       },
       {
         "id": "CVE-2026-137910",
@@ -7753,7 +7665,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in pcx_ ..."
+        "title": "ffmpeg: FFmpeg: Denial of Service via out-of-bounds read in PCX encoder"
       },
       {
         "id": "CVE-2026-137911",
@@ -7761,15 +7673,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in xwd_ ..."
-      },
-      {
-        "id": "CVE-2026-18393",
-        "pkg": "libavformat61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Heap buffer overflow in tdsc_load_cursor() via CUR_FMT_MONO cursor"
+        "title": "ffmpeg: ffmpeg: Denial of Service via out-of-bounds read during XWD encoding"
       },
       {
         "id": "CVE-2026-38350",
@@ -8140,14 +8044,6 @@
         "title": "ffmpeg: ffmpeg: Information disclosure via truncated RTMP AMF strings"
       },
       {
-        "id": "CVE-2026-135717",
-        "pkg": "libavformat61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "ffmpeg: ffmpeg: Information disclosure via empty Opus RTP payloads"
-      },
-      {
         "id": "CVE-2026-135719",
         "pkg": "libavformat61",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -8196,28 +8092,12 @@
         "title": "FFmpeg: FFmpeg: Denial of Service via heap buffer overflow in av_bprint_finalize()"
       },
       {
-        "id": "CVE-2026-137905",
+        "id": "CVE-2026-144456",
         "pkg": "libavformat61",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137906",
-        "pkg": "libavformat61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137908",
-        "pkg": "libavformat61",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 7.1 before 9.1 contains a memory leak vulnerability in eb_recei ..."
+        "title": "FFmpeg 4.0 before 4.4.9, 5.0 before 6.1.7, 7.0 before 7.1.6, 8.0 befor ..."
       },
       {
         "id": "CVE-2026-125201",
@@ -8345,7 +8225,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "HIGH",
-        "title": "FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability  ..."
+        "title": "ffmpeg: ffmpeg: Arbitrary code execution via heap buffer overflow in boxblur filter"
       },
       {
         "id": "CVE-2025-71476",
@@ -8868,14 +8748,6 @@
         "title": "ffmpeg: FFmpeg: Arbitrary code execution via crafted HEVC video streams"
       },
       {
-        "id": "CVE-2026-125240",
-        "pkg": "libavutil59",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Denial of Service via resource leak in JPEG XS decoder"
-      },
-      {
         "id": "CVE-2026-125241",
         "pkg": "libavutil59",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -8906,14 +8778,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "ffmpeg: ffmpeg: Denial of Service via assertion failure in cbs_jpeg_assemble_fragment"
-      },
-      {
-        "id": "CVE-2026-125248",
-        "pkg": "libavutil59",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Memory corruption via integer overflow in FFV1 Vulkan encoder"
       },
       {
         "id": "CVE-2026-125249",
@@ -9188,12 +9052,36 @@
         "title": "ffmpeg: ffmpeg: Denial of Service via heap out-of-bounds read in the curves filter"
       },
       {
+        "id": "CVE-2026-137905",
+        "pkg": "libavutil59",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via missing path in IMF asset map"
+      },
+      {
+        "id": "CVE-2026-137906",
+        "pkg": "libavutil59",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted IMF Composition Playlist"
+      },
+      {
+        "id": "CVE-2026-137908",
+        "pkg": "libavutil59",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted video input during SVT-AV1 encoding"
+      },
+      {
         "id": "CVE-2026-137909",
         "pkg": "libavutil59",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in ..."
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted subtitle processing in XSUB encoder"
       },
       {
         "id": "CVE-2026-137910",
@@ -9201,7 +9089,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in pcx_ ..."
+        "title": "ffmpeg: FFmpeg: Denial of Service via out-of-bounds read in PCX encoder"
       },
       {
         "id": "CVE-2026-137911",
@@ -9209,15 +9097,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in xwd_ ..."
-      },
-      {
-        "id": "CVE-2026-18393",
-        "pkg": "libavutil59",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Heap buffer overflow in tdsc_load_cursor() via CUR_FMT_MONO cursor"
+        "title": "ffmpeg: ffmpeg: Denial of Service via out-of-bounds read during XWD encoding"
       },
       {
         "id": "CVE-2026-38350",
@@ -9588,14 +9468,6 @@
         "title": "ffmpeg: ffmpeg: Information disclosure via truncated RTMP AMF strings"
       },
       {
-        "id": "CVE-2026-135717",
-        "pkg": "libavutil59",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "ffmpeg: ffmpeg: Information disclosure via empty Opus RTP payloads"
-      },
-      {
         "id": "CVE-2026-135719",
         "pkg": "libavutil59",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -9644,28 +9516,12 @@
         "title": "FFmpeg: FFmpeg: Denial of Service via heap buffer overflow in av_bprint_finalize()"
       },
       {
-        "id": "CVE-2026-137905",
+        "id": "CVE-2026-144456",
         "pkg": "libavutil59",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137906",
-        "pkg": "libavutil59",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137908",
-        "pkg": "libavutil59",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 7.1 before 9.1 contains a memory leak vulnerability in eb_recei ..."
+        "title": "FFmpeg 4.0 before 4.4.9, 5.0 before 6.1.7, 7.0 before 7.1.6, 8.0 befor ..."
       },
       {
         "id": "CVE-2026-3184",
@@ -11209,7 +11065,7 @@
         "installedVersion": "2.8.3-1~deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "The xmlwf tool in libexpat through 2.10.0 contains a symlink following ..."
+        "title": "expat: libexpat xmlwf through 2.10.0 Symlink Following via -d Output Directory"
       },
       {
         "id": "CVE-2026-134703",
@@ -12644,6 +12500,38 @@
         "title": "[GHSA-5qpq-xqfv-j9pg: Invalid write if a decoder is reinitialized after allocation failure]"
       },
       {
+        "id": "CVE-2026-115490",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "CRITICAL",
+        "title": "mbedtls: mbedtls: Security bypass via TLS 1.3 handshake completion without secret keying material"
+      },
+      {
+        "id": "CVE-2026-116375",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "CRITICAL",
+        "title": "mbedtls: mbedtls: Authentication bypass via TLS 1.3 HelloRetryRequest"
+      },
+      {
+        "id": "CVE-2026-115489",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mbedtls: mbedtls: Information disclosure via improper output null termination in mbedtls_x509_dn_gets()"
+      },
+      {
+        "id": "CVE-2026-115493",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "mbedtls: mbedtls: Information disclosure via Spectre-PHT side-channel in hardware AES and GCM"
+      },
+      {
         "id": "CVE-2026-25832",
         "pkg": "libmbedcrypto16",
         "installedVersion": "3.6.6-0.1~deb13u1",
@@ -12796,7 +12684,47 @@
         "title": "An issue was discovered in Mbed TLS versions from 2.19.0 up to 3.6.5,  ..."
       },
       {
+        "id": "CVE-2026-115488",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "TLS 1.2 renegotiation can disclose memory during output buffer re ..."
+      },
+      {
+        "id": "CVE-2026-115491",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "TLS 1.3 session ticket rejection resource leak"
+      },
+      {
+        "id": "CVE-2026-115492",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-115492"
+      },
+      {
+        "id": "CVE-2026-116462",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Strict name matching in certificate revocation"
+      },
+      {
         "id": "CVE-2026-50580",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-50582",
         "pkg": "libmbedcrypto16",
         "installedVersion": "3.6.6-0.1~deb13u1",
         "fixedVersion": "None",
@@ -12813,6 +12741,102 @@
       },
       {
         "id": "CVE-2026-50588",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-90469",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-90470",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-90475",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-93776",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-93777",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-93831",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-93833",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-93835",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-93842",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-93843",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-93844",
+        "pkg": "libmbedcrypto16",
+        "installedVersion": "3.6.6-0.1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
+      },
+      {
+        "id": "CVE-2026-93845",
         "pkg": "libmbedcrypto16",
         "installedVersion": "3.6.6-0.1~deb13u1",
         "fixedVersion": "None",
@@ -13337,7 +13361,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "HIGH",
-        "title": "FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability  ..."
+        "title": "ffmpeg: ffmpeg: Arbitrary code execution via heap buffer overflow in boxblur filter"
       },
       {
         "id": "CVE-2025-71476",
@@ -13860,14 +13884,6 @@
         "title": "ffmpeg: FFmpeg: Arbitrary code execution via crafted HEVC video streams"
       },
       {
-        "id": "CVE-2026-125240",
-        "pkg": "libpostproc58",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Denial of Service via resource leak in JPEG XS decoder"
-      },
-      {
         "id": "CVE-2026-125241",
         "pkg": "libpostproc58",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -13898,14 +13914,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "ffmpeg: ffmpeg: Denial of Service via assertion failure in cbs_jpeg_assemble_fragment"
-      },
-      {
-        "id": "CVE-2026-125248",
-        "pkg": "libpostproc58",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Memory corruption via integer overflow in FFV1 Vulkan encoder"
       },
       {
         "id": "CVE-2026-125249",
@@ -14180,12 +14188,36 @@
         "title": "ffmpeg: ffmpeg: Denial of Service via heap out-of-bounds read in the curves filter"
       },
       {
+        "id": "CVE-2026-137905",
+        "pkg": "libpostproc58",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via missing path in IMF asset map"
+      },
+      {
+        "id": "CVE-2026-137906",
+        "pkg": "libpostproc58",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted IMF Composition Playlist"
+      },
+      {
+        "id": "CVE-2026-137908",
+        "pkg": "libpostproc58",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted video input during SVT-AV1 encoding"
+      },
+      {
         "id": "CVE-2026-137909",
         "pkg": "libpostproc58",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in ..."
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted subtitle processing in XSUB encoder"
       },
       {
         "id": "CVE-2026-137910",
@@ -14193,7 +14225,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in pcx_ ..."
+        "title": "ffmpeg: FFmpeg: Denial of Service via out-of-bounds read in PCX encoder"
       },
       {
         "id": "CVE-2026-137911",
@@ -14201,15 +14233,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in xwd_ ..."
-      },
-      {
-        "id": "CVE-2026-18393",
-        "pkg": "libpostproc58",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Heap buffer overflow in tdsc_load_cursor() via CUR_FMT_MONO cursor"
+        "title": "ffmpeg: ffmpeg: Denial of Service via out-of-bounds read during XWD encoding"
       },
       {
         "id": "CVE-2026-38350",
@@ -14580,14 +14604,6 @@
         "title": "ffmpeg: ffmpeg: Information disclosure via truncated RTMP AMF strings"
       },
       {
-        "id": "CVE-2026-135717",
-        "pkg": "libpostproc58",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "ffmpeg: ffmpeg: Information disclosure via empty Opus RTP payloads"
-      },
-      {
         "id": "CVE-2026-135719",
         "pkg": "libpostproc58",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -14636,28 +14652,20 @@
         "title": "FFmpeg: FFmpeg: Denial of Service via heap buffer overflow in av_bprint_finalize()"
       },
       {
-        "id": "CVE-2026-137905",
+        "id": "CVE-2026-144456",
         "pkg": "libpostproc58",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
+        "title": "FFmpeg 4.0 before 4.4.9, 5.0 before 6.1.7, 7.0 before 7.1.6, 8.0 befor ..."
       },
       {
-        "id": "CVE-2026-137906",
-        "pkg": "libpostproc58",
-        "installedVersion": "7:7.1.5-0+deb13u1",
+        "id": "CVE-2026-115791",
+        "pkg": "libpython3.13-minimal",
+        "installedVersion": "3.13.5-2+deb13u5",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137908",
-        "pkg": "libpostproc58",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 7.1 before 9.1 contains a memory leak vulnerability in eb_recei ..."
+        "severity": "HIGH",
+        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
       },
       {
         "id": "CVE-2025-12781",
@@ -14698,14 +14706,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "python: python: Arbitrary file write via tarfile extraction filter bypass"
-      },
-      {
-        "id": "CVE-2026-115791",
-        "pkg": "libpython3.13-minimal",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
       },
       {
         "id": "CVE-2026-116566",
@@ -14828,6 +14828,14 @@
         "title": "python: Python pkgutil.get_data(): Path Traversal via improper resource argument validation"
       },
       {
+        "id": "CVE-2026-115791",
+        "pkg": "libpython3.13-stdlib",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
+      },
+      {
         "id": "CVE-2025-12781",
         "pkg": "libpython3.13-stdlib",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -14866,14 +14874,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "python: python: Arbitrary file write via tarfile extraction filter bypass"
-      },
-      {
-        "id": "CVE-2026-115791",
-        "pkg": "libpython3.13-stdlib",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
       },
       {
         "id": "CVE-2026-116566",
@@ -15263,7 +15263,7 @@
         "id": "CVE-2026-107496",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
@@ -15271,7 +15271,7 @@
         "id": "CVE-2026-121482",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message"
       },
@@ -15279,7 +15279,7 @@
         "id": "CVE-2026-35190",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via out-of-bounds read during TLS key-share processing"
       },
@@ -15367,7 +15367,7 @@
         "id": "CVE-2026-84786",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
       },
@@ -15383,7 +15383,7 @@
         "id": "CVE-2026-95691",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing"
       },
@@ -15391,7 +15391,7 @@
         "id": "CVE-2026-95692",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV"
       },
@@ -15399,7 +15399,7 @@
         "id": "CVE-2026-107493",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
       },
@@ -15407,7 +15407,7 @@
         "id": "CVE-2026-120666",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
       },
@@ -15439,7 +15439,7 @@
         "id": "CVE-2026-84785",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
       },
@@ -15447,7 +15447,7 @@
         "id": "CVE-2026-88822",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection"
       },
@@ -15455,7 +15455,7 @@
         "id": "CVE-2026-88823",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
       },
@@ -15641,7 +15641,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "HIGH",
-        "title": "FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability  ..."
+        "title": "ffmpeg: ffmpeg: Arbitrary code execution via heap buffer overflow in boxblur filter"
       },
       {
         "id": "CVE-2025-71476",
@@ -16164,14 +16164,6 @@
         "title": "ffmpeg: FFmpeg: Arbitrary code execution via crafted HEVC video streams"
       },
       {
-        "id": "CVE-2026-125240",
-        "pkg": "libswresample5",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Denial of Service via resource leak in JPEG XS decoder"
-      },
-      {
         "id": "CVE-2026-125241",
         "pkg": "libswresample5",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -16202,14 +16194,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "ffmpeg: ffmpeg: Denial of Service via assertion failure in cbs_jpeg_assemble_fragment"
-      },
-      {
-        "id": "CVE-2026-125248",
-        "pkg": "libswresample5",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Memory corruption via integer overflow in FFV1 Vulkan encoder"
       },
       {
         "id": "CVE-2026-125249",
@@ -16484,12 +16468,36 @@
         "title": "ffmpeg: ffmpeg: Denial of Service via heap out-of-bounds read in the curves filter"
       },
       {
+        "id": "CVE-2026-137905",
+        "pkg": "libswresample5",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via missing path in IMF asset map"
+      },
+      {
+        "id": "CVE-2026-137906",
+        "pkg": "libswresample5",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted IMF Composition Playlist"
+      },
+      {
+        "id": "CVE-2026-137908",
+        "pkg": "libswresample5",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted video input during SVT-AV1 encoding"
+      },
+      {
         "id": "CVE-2026-137909",
         "pkg": "libswresample5",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in ..."
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted subtitle processing in XSUB encoder"
       },
       {
         "id": "CVE-2026-137910",
@@ -16497,7 +16505,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in pcx_ ..."
+        "title": "ffmpeg: FFmpeg: Denial of Service via out-of-bounds read in PCX encoder"
       },
       {
         "id": "CVE-2026-137911",
@@ -16505,15 +16513,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in xwd_ ..."
-      },
-      {
-        "id": "CVE-2026-18393",
-        "pkg": "libswresample5",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Heap buffer overflow in tdsc_load_cursor() via CUR_FMT_MONO cursor"
+        "title": "ffmpeg: ffmpeg: Denial of Service via out-of-bounds read during XWD encoding"
       },
       {
         "id": "CVE-2026-38350",
@@ -16884,14 +16884,6 @@
         "title": "ffmpeg: ffmpeg: Information disclosure via truncated RTMP AMF strings"
       },
       {
-        "id": "CVE-2026-135717",
-        "pkg": "libswresample5",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "ffmpeg: ffmpeg: Information disclosure via empty Opus RTP payloads"
-      },
-      {
         "id": "CVE-2026-135719",
         "pkg": "libswresample5",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -16940,28 +16932,12 @@
         "title": "FFmpeg: FFmpeg: Denial of Service via heap buffer overflow in av_bprint_finalize()"
       },
       {
-        "id": "CVE-2026-137905",
+        "id": "CVE-2026-144456",
         "pkg": "libswresample5",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137906",
-        "pkg": "libswresample5",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137908",
-        "pkg": "libswresample5",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 7.1 before 9.1 contains a memory leak vulnerability in eb_recei ..."
+        "title": "FFmpeg 4.0 before 4.4.9, 5.0 before 6.1.7, 7.0 before 7.1.6, 8.0 befor ..."
       },
       {
         "id": "CVE-2026-125201",
@@ -17089,7 +17065,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "HIGH",
-        "title": "FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability  ..."
+        "title": "ffmpeg: ffmpeg: Arbitrary code execution via heap buffer overflow in boxblur filter"
       },
       {
         "id": "CVE-2025-71476",
@@ -17612,14 +17588,6 @@
         "title": "ffmpeg: FFmpeg: Arbitrary code execution via crafted HEVC video streams"
       },
       {
-        "id": "CVE-2026-125240",
-        "pkg": "libswscale8",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Denial of Service via resource leak in JPEG XS decoder"
-      },
-      {
         "id": "CVE-2026-125241",
         "pkg": "libswscale8",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -17650,14 +17618,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "ffmpeg: ffmpeg: Denial of Service via assertion failure in cbs_jpeg_assemble_fragment"
-      },
-      {
-        "id": "CVE-2026-125248",
-        "pkg": "libswscale8",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Memory corruption via integer overflow in FFV1 Vulkan encoder"
       },
       {
         "id": "CVE-2026-125249",
@@ -17932,12 +17892,36 @@
         "title": "ffmpeg: ffmpeg: Denial of Service via heap out-of-bounds read in the curves filter"
       },
       {
+        "id": "CVE-2026-137905",
+        "pkg": "libswscale8",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via missing path in IMF asset map"
+      },
+      {
+        "id": "CVE-2026-137906",
+        "pkg": "libswscale8",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted IMF Composition Playlist"
+      },
+      {
+        "id": "CVE-2026-137908",
+        "pkg": "libswscale8",
+        "installedVersion": "7:7.1.5-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted video input during SVT-AV1 encoding"
+      },
+      {
         "id": "CVE-2026-137909",
         "pkg": "libswscale8",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in ..."
+        "title": "ffmpeg: ffmpeg: Denial of Service via crafted subtitle processing in XSUB encoder"
       },
       {
         "id": "CVE-2026-137910",
@@ -17945,7 +17929,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in pcx_ ..."
+        "title": "ffmpeg: FFmpeg: Denial of Service via out-of-bounds read in PCX encoder"
       },
       {
         "id": "CVE-2026-137911",
@@ -17953,15 +17937,7 @@
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in xwd_ ..."
-      },
-      {
-        "id": "CVE-2026-18393",
-        "pkg": "libswscale8",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "ffmpeg: ffmpeg: Heap buffer overflow in tdsc_load_cursor() via CUR_FMT_MONO cursor"
+        "title": "ffmpeg: ffmpeg: Denial of Service via out-of-bounds read during XWD encoding"
       },
       {
         "id": "CVE-2026-38350",
@@ -18332,14 +18308,6 @@
         "title": "ffmpeg: ffmpeg: Information disclosure via truncated RTMP AMF strings"
       },
       {
-        "id": "CVE-2026-135717",
-        "pkg": "libswscale8",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "ffmpeg: ffmpeg: Information disclosure via empty Opus RTP payloads"
-      },
-      {
         "id": "CVE-2026-135719",
         "pkg": "libswscale8",
         "installedVersion": "7:7.1.5-0+deb13u1",
@@ -18388,28 +18356,12 @@
         "title": "FFmpeg: FFmpeg: Denial of Service via heap buffer overflow in av_bprint_finalize()"
       },
       {
-        "id": "CVE-2026-137905",
+        "id": "CVE-2026-144456",
         "pkg": "libswscale8",
         "installedVersion": "7:7.1.5-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137906",
-        "pkg": "libswscale8",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerabil ..."
-      },
-      {
-        "id": "CVE-2026-137908",
-        "pkg": "libswscale8",
-        "installedVersion": "7:7.1.5-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg 7.1 before 9.1 contains a memory leak vulnerability in eb_recei ..."
+        "title": "FFmpeg 4.0 before 4.4.9, 5.0 before 6.1.7, 7.0 before 7.1.6, 8.0 befor ..."
       },
       {
         "id": "CVE-2026-15059",
@@ -19271,7 +19223,7 @@
         "id": "CVE-2026-107496",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
@@ -19279,7 +19231,7 @@
         "id": "CVE-2026-121482",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message"
       },
@@ -19287,7 +19239,7 @@
         "id": "CVE-2026-35190",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via out-of-bounds read during TLS key-share processing"
       },
@@ -19375,7 +19327,7 @@
         "id": "CVE-2026-84786",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
       },
@@ -19391,7 +19343,7 @@
         "id": "CVE-2026-95691",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing"
       },
@@ -19399,7 +19351,7 @@
         "id": "CVE-2026-95692",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV"
       },
@@ -19407,7 +19359,7 @@
         "id": "CVE-2026-107493",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
       },
@@ -19415,7 +19367,7 @@
         "id": "CVE-2026-120666",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
       },
@@ -19447,7 +19399,7 @@
         "id": "CVE-2026-84785",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
       },
@@ -19455,7 +19407,7 @@
         "id": "CVE-2026-88822",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection"
       },
@@ -19463,7 +19415,7 @@
         "id": "CVE-2026-88823",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
       },
@@ -19479,7 +19431,7 @@
         "id": "CVE-2026-107496",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
@@ -19487,7 +19439,7 @@
         "id": "CVE-2026-121482",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message"
       },
@@ -19495,7 +19447,7 @@
         "id": "CVE-2026-35190",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via out-of-bounds read during TLS key-share processing"
       },
@@ -19583,7 +19535,7 @@
         "id": "CVE-2026-84786",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
       },
@@ -19599,7 +19551,7 @@
         "id": "CVE-2026-95691",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing"
       },
@@ -19607,7 +19559,7 @@
         "id": "CVE-2026-95692",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV"
       },
@@ -19615,7 +19567,7 @@
         "id": "CVE-2026-107493",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
       },
@@ -19623,7 +19575,7 @@
         "id": "CVE-2026-120666",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
       },
@@ -19655,7 +19607,7 @@
         "id": "CVE-2026-84785",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
       },
@@ -19663,7 +19615,7 @@
         "id": "CVE-2026-88822",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection"
       },
@@ -19671,7 +19623,7 @@
         "id": "CVE-2026-88823",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
+        "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
       },
@@ -19860,6 +19812,14 @@
         "title": "pip: pip: Information disclosure via path traversal when installing crafted wheel archives"
       },
       {
+        "id": "CVE-2026-115791",
+        "pkg": "python3.13",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
+      },
+      {
         "id": "CVE-2025-12781",
         "pkg": "python3.13",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -19898,14 +19858,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "python: python: Arbitrary file write via tarfile extraction filter bypass"
-      },
-      {
-        "id": "CVE-2026-115791",
-        "pkg": "python3.13",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
       },
       {
         "id": "CVE-2026-116566",
@@ -20028,6 +19980,14 @@
         "title": "python: Python pkgutil.get_data(): Path Traversal via improper resource argument validation"
       },
       {
+        "id": "CVE-2026-115791",
+        "pkg": "python3.13-minimal",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
+      },
+      {
         "id": "CVE-2025-12781",
         "pkg": "python3.13-minimal",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -20066,14 +20026,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "python: python: Arbitrary file write via tarfile extraction filter bypass"
-      },
-      {
-        "id": "CVE-2026-115791",
-        "pkg": "python3.13-minimal",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
       },
       {
         "id": "CVE-2026-116566",
@@ -20196,6 +20148,14 @@
         "title": "python: Python pkgutil.get_data(): Path Traversal via improper resource argument validation"
       },
       {
+        "id": "CVE-2026-115791",
+        "pkg": "python3.13-venv",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
+      },
+      {
         "id": "CVE-2025-12781",
         "pkg": "python3.13-venv",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -20234,14 +20194,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "python: python: Arbitrary file write via tarfile extraction filter bypass"
-      },
-      {
-        "id": "CVE-2026-115791",
-        "pkg": "python3.13-venv",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
       },
       {
         "id": "CVE-2026-116566",
@@ -20694,7 +20646,7 @@
     ]
   },
   "app": {
-    "total": 245,
+    "total": 248,
     "cves": [
       {
         "id": "CVE-2026-101916",
@@ -20783,6 +20735,14 @@
         "fixedVersion": "7.1.0, 6.0.7",
         "severity": "CRITICAL",
         "title": "cross-spawn: cross-spawn: Command injection on Windows when spawning batch files"
+      },
+      {
+        "id": "CVE-2026-137198",
+        "pkg": "cross-spawn",
+        "installedVersion": "7.0.6",
+        "fixedVersion": "7.1.0, 6.0.7",
+        "severity": "HIGH",
+        "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote"
       },
       {
         "id": "CVE-2026-118773",
@@ -20934,7 +20894,7 @@
         "installedVersion": "8.3.0",
         "fixedVersion": "7.18.3, 8.3.1",
         "severity": "MEDIUM",
-        "title": "React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization"
+        "title": "react-router: react-router: Open redirect vulnerability via unvalidated redirect destinations"
       },
       {
         "id": "CVE-2026-139999",
@@ -21726,7 +21686,7 @@
         "installedVersion": "2026.5.20",
         "fixedVersion": "2026.10.18",
         "severity": "CRITICAL",
-        "title": "certifi bundles emSign root CAs with compromised intermediate CA keys"
+        "title": "certifi: Certifi: Removal of emSign root cerificate"
       },
       {
         "id": "CVE-2026-84381",
@@ -22377,6 +22337,14 @@
         "title": "rkyv: Panic safety bugs in `InlineVec::clear` and `SerVec::clear` enable arbitrary code execution"
       },
       {
+        "id": "CVE-2023-49092",
+        "pkg": "rsa",
+        "installedVersion": "0.9.10",
+        "fixedVersion": "0.10.0",
+        "severity": "MEDIUM",
+        "title": "RustCrypto/RSA is a portable RSA implementation in pure Rust. Due to a ..."
+      },
+      {
         "id": "GHSA-2mjx-qc3c-rqvc",
         "pkg": "rustls",
         "installedVersion": "0.23.37",
@@ -22543,6 +22511,14 @@
         "fixedVersion": "0.8.16",
         "severity": "MEDIUM",
         "title": "rkyv: Panic safety bugs in `InlineVec::clear` and `SerVec::clear` enable arbitrary code execution"
+      },
+      {
+        "id": "CVE-2023-49092",
+        "pkg": "rsa",
+        "installedVersion": "0.9.10",
+        "fixedVersion": "0.10.0",
+        "severity": "MEDIUM",
+        "title": "RustCrypto/RSA is a portable RSA implementation in pure Rust. Due to a ..."
       },
       {
         "id": "GHSA-2mjx-qc3c-rqvc",
