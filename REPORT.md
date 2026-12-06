@@ -2,16 +2,16 @@
 
 > Automated audit of upstream application templates evaluating non-root execution, privilege posture, and CVE metrics.
 > **Policy:** Active Support Window = **Latest 5 Versions (N-4)**. Older versions are automatically marked **DEPRECATED**.
-> **Last Scan:** 2026-12-05T08:47:01.036Z | **Scanner:** Aqua Trivy
+> **Last Scan:** 2026-12-06T08:32:01.106Z | **Scanner:** Aqua Trivy
 
 ### 📊 Governance Summary
 
 - **Applications Monitored:** `17`
 - **Active Versions Audited:** `62`
-- **Images Running As Root:** `46` / `62` (⚠️ **74%** non-compliant)
-- **App Critical CVEs** _(upstream, unfixable by us)_**:** `105`
-- **App High CVEs** _(upstream, unfixable by us)_**:** `1569`
-- **PFNApp Images Scanned:** `42` / `62`
+- **Images Running As Root:** `42` / `62` (⚠️ **68%** non-compliant)
+- **App Critical CVEs** _(upstream, unfixable by us)_**:** `135`
+- **App High CVEs** _(upstream, unfixable by us)_**:** `2011`
+- **PFNApp Images Scanned:** `57` / `62`
 - **Total System CVE Reduction:** `35`
 
 > **CVE split:** `system` = OS packages fixable via `apk upgrade` / `apt-get upgrade`. `app` = upstream app dependencies, only the maintainer can fix.
@@ -26,34 +26,34 @@
 |  |  | `7.1.3-php8.3-fpm-alpine` | 🟢 **SUPPORTED** | ⚠️ YES | 1/6/34/62 | 0/0/0/0 | 0/4/25/18 | 0/0/0/0 | -1/-2 | 🟡 NON-COMPLIANT (ROOT) |
 |  |  | `7.1.2-php8.3-fpm-alpine` | 🟢 **SUPPORTED** | ⚠️ YES | 1/12/41/63 | 0/0/0/0 | 1/12/40/63 | 0/0/0/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
 |  |  | `7.1.1-php8.3-fpm-alpine` | 🟠 **AGING** | ⚠️ YES | 1/13/34/63 | 0/0/0/0 | 1/13/34/63 | 0/0/0/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
-| **Uptime Kuma** | _Monitoring & Status_ | `2.5.13` | 🟢 **LATEST** | ⚠️ YES | 9/746/819/569 | 8/92/112/9 | 5/114/472/358 | 1/23/9/2 | -4/-632 | 🔴 APP CRITICAL RISK |
-|  |  | `2.5.12` | 🟢 **SUPPORTED** | ⚠️ YES | 9/746/819/569 | 8/93/115/9 | 5/115/491/359 | 1/24/9/2 | -4/-631 | 🔴 APP CRITICAL RISK |
-|  |  | `2.5.11` | 🟢 **SUPPORTED** | ⚠️ YES | 9/746/819/569 | 8/96/116/9 | 9/746/819/569 | 1/26/10/2 | 0/0 | 🔴 APP CRITICAL RISK |
-|  |  | `2.5.10` | 🟠 **AGING** | ⚠️ YES | 9/746/819/569 | 6/98/115/9 | ⏳ | ⏳ | ⏳ | 🔴 APP CRITICAL RISK |
-|  |  | `2.5.9` | 🔴 **EOL SOON** | ⚠️ YES | 10/1382/877/575 | 6/100/118/9 | 9/746/819/569 | 1/27/13/2 | -1/-636 | 🔴 APP CRITICAL RISK |
-| **9Router** | _AI Gateways & Proxies_ | `0.5.123` | 🟢 **LATEST** | ⚠️ YES | 0/84/721/277 | 1/20/14/2 | 0/83/708/270 | 0/0/0/1 | 0/-1 | 🔴 APP CRITICAL RISK |
-|  |  | `0.5.119` | 🟢 **SUPPORTED** | ⚠️ YES | 2/84/723/277 | 1/20/14/2 | 0/84/714/273 | 0/0/0/1 | -2/0 | 🔴 APP CRITICAL RISK |
-|  |  | `0.5.116` | 🟢 **SUPPORTED** | ⚠️ YES | 2/84/723/277 | 1/20/14/2 | 2/84/722/277 | 0/0/0/1 | 0/0 | 🔴 APP CRITICAL RISK |
-|  |  | `0.5.112` | 🟠 **AGING** | ⚠️ YES | 2/84/723/277 | 1/20/24/3 | 2/84/723/277 | 0/0/10/2 | 0/0 | 🔴 APP CRITICAL RISK |
-|  |  | `0.5.111` | 🔴 **EOL SOON** | ⚠️ YES | 2/84/723/277 | 1/28/28/8 | 2/84/723/277 | 4/146/181/21 | 0/0 | 🔴 APP CRITICAL RISK |
-| **OmniRoute** | _AI Gateways & Proxies_ | `3.8.54` | 🟢 **LATEST** | ✅ NO | 0/1/116/94 | 0/20/12/0 | 0/0/90/90 | 0/1/7/0 | 0/-1 | 🟠 APP HIGH RISK |
-|  |  | `3.8.53` | 🟢 **SUPPORTED** | ✅ NO | 0/2/117/94 | 0/20/12/0 | 0/1/116/94 | 0/1/7/0 | 0/-1 | 🟠 APP HIGH RISK |
-|  |  | `3.8.52` | 🟢 **SUPPORTED** | ✅ NO | 0/4/117/94 | 2/22/21/2 | 0/4/117/94 | 2/2/9/2 | 0/0 | 🔴 APP CRITICAL RISK |
-|  |  | `3.8.51` | 🟠 **AGING** | ✅ NO | 0/8/147/100 | 3/31/40/7 | 4/21/164/101 | 6/39/56/11 | 4/13 | 🔴 APP CRITICAL RISK |
-|  |  | `3.8.50` | 🔴 **EOL SOON** | ✅ NO | 4/21/164/101 | 6/39/56/11 | 4/21/164/101 | 6/39/56/11 | 0/0 | 🔴 APP CRITICAL RISK |
-| **OpenClaw 2** | _AI Agents & Automation_ | `2026.12.3` | 🟢 **LATEST** | ✅ NO | 0/5/203/225 | 1/61/27/2 | ⏳ | ⏳ | ⏳ | 🔴 APP CRITICAL RISK |
-|  |  | `2026.12.2` | 🟢 **SUPPORTED** | ✅ NO | 0/5/221/240 | 1/61/27/2 | 0/5/215/234 | 1/41/17/2 | 0/0 | 🔴 APP CRITICAL RISK |
-|  |  | `2026.12.1` | 🟢 **SUPPORTED** | ✅ NO | 0/5/221/240 | 1/61/27/2 | 0/5/215/234 | 1/41/17/2 | 0/0 | 🔴 APP CRITICAL RISK |
-|  |  | `2026.11.13` | 🟠 **AGING** | ✅ NO | 0/5/221/240 | 1/80/28/2 | 0/5/215/234 | 1/60/18/2 | 0/0 | 🔴 APP CRITICAL RISK |
-|  |  | `2026.11.12` | 🔴 **EOL SOON** | ✅ NO | 0/5/221/240 | 1/80/31/2 | 0/5/215/234 | 1/60/21/2 | 0/0 | 🔴 APP CRITICAL RISK |
-| **n8n** | _AI Agents & Automation_ | `3.5.3` | 🟢 **LATEST** | ✅ NO | 0/1/16/13 | 0/36/46/4 | 0/1/16/13 | 1/37/44/3 | 0/0 | 🟠 APP HIGH RISK |
-|  |  | `3.5.2` | 🟢 **SUPPORTED** | ✅ NO | 0/1/16/13 | 1/37/46/4 | 0/1/16/13 | 1/37/44/3 | 0/0 | 🔴 APP CRITICAL RISK |
-|  |  | `3.5.1` | 🟢 **SUPPORTED** | ✅ NO | 0/1/16/13 | 1/37/46/4 | 0/1/16/13 | 1/37/44/3 | 0/0 | 🔴 APP CRITICAL RISK |
-|  |  | `3.5.0` | 🟠 **AGING** | ✅ NO | 0/1/16/13 | 1/37/46/4 | 0/1/16/13 | 1/37/44/3 | 0/0 | 🔴 APP CRITICAL RISK |
-|  |  | `3.4.1` | 🔴 **EOL SOON** | ✅ NO | 0/1/16/13 | 1/38/46/4 | 0/1/16/13 | 1/37/44/3 | 0/0 | 🔴 APP CRITICAL RISK |
-| **Hermes Agent** | _AI Agents & Automation_ | `v2026.9.24` | 🟢 **LATEST** | ⚠️ YES | 23/682/5466/2257 | 13/91/112/28 | 2/151/1464/726 | 0/4/7/2 | -21/-531 | 🔴 APP CRITICAL RISK |
-|  |  | `v2026.9.21` | 🟢 **SUPPORTED** | ⚠️ YES | 23/682/5466/2257 | 13/91/112/28 | 3/224/1545/736 | 13/93/115/27 | -20/-458 | 🔴 APP CRITICAL RISK |
-|  |  | `v2026.9.14` | 🟢 **SUPPORTED** | ⚠️ YES | 23/682/5466/2257 | 13/93/115/27 | 3/224/1545/736 | 13/93/115/27 | -20/-458 | 🔴 APP CRITICAL RISK |
+| **Uptime Kuma** | _Monitoring & Status_ | `2.5.13` | 🟢 **LATEST** | ⚠️ YES | 9/746/823/569 | 8/97/115/9 | 5/122/478/358 | 1/26/10/2 | -4/-624 | 🔴 APP CRITICAL RISK |
+|  |  | `2.5.12` | 🟢 **SUPPORTED** | ⚠️ YES | 9/746/823/569 | 8/98/118/9 | 5/123/497/359 | 1/27/10/2 | -4/-623 | 🔴 APP CRITICAL RISK |
+|  |  | `2.5.11` | 🟢 **SUPPORTED** | ⚠️ YES | 9/746/823/569 | 8/101/119/9 | 9/746/823/569 | 1/29/11/2 | 0/0 | 🔴 APP CRITICAL RISK |
+|  |  | `2.5.10` | 🟠 **AGING** | ⚠️ YES | 9/746/823/569 | 6/103/118/9 | ⏳ | ⏳ | ⏳ | 🔴 APP CRITICAL RISK |
+|  |  | `2.5.9` | 🔴 **EOL SOON** | ⚠️ YES | 10/1382/881/575 | 6/105/121/9 | 9/746/823/569 | 1/30/14/2 | -1/-636 | 🔴 APP CRITICAL RISK |
+| **9Router** | _AI Gateways & Proxies_ | `0.5.128` | 🟢 **LATEST** | ⚠️ YES | 0/3/11/10 | 1/22/15/1 | 0/0/0/0 | 0/0/0/0 | 0/-3 | 🔴 APP CRITICAL RISK |
+|  |  | `0.5.123` | 🟢 **SUPPORTED** | ⚠️ YES | 0/84/721/277 | 1/22/15/2 | 0/0/0/0 | 0/0/0/1 | 0/-84 | 🔴 APP CRITICAL RISK |
+|  |  | `0.5.119` | 🟢 **SUPPORTED** | ⚠️ YES | 2/84/723/277 | 1/22/15/2 | 0/84/714/273 | 0/0/0/1 | -2/0 | 🔴 APP CRITICAL RISK |
+|  |  | `0.5.116` | 🟠 **AGING** | ⚠️ YES | 2/84/723/277 | 1/22/15/2 | 2/84/722/277 | 0/0/0/1 | 0/0 | 🔴 APP CRITICAL RISK |
+|  |  | `0.5.112` | 🔴 **EOL SOON** | ⚠️ YES | 2/84/723/277 | 1/22/25/3 | 2/84/723/277 | 0/0/10/2 | 0/0 | 🔴 APP CRITICAL RISK |
+| **OmniRoute** | _AI Gateways & Proxies_ | `3.8.54` | 🟢 **LATEST** | ✅ NO | 0/1/116/94 | 0/21/13/0 | 0/0/72/75 | 0/1/7/0 | 0/-1 | 🟠 APP HIGH RISK |
+|  |  | `3.8.53` | 🟢 **SUPPORTED** | ✅ NO | 0/2/117/94 | 0/21/13/0 | 0/1/116/94 | 0/1/7/0 | 0/-1 | 🟠 APP HIGH RISK |
+|  |  | `3.8.52` | 🟢 **SUPPORTED** | ✅ NO | 0/4/117/94 | 2/23/22/2 | 0/4/117/94 | 2/2/9/2 | 0/0 | 🔴 APP CRITICAL RISK |
+|  |  | `3.8.51` | 🟠 **AGING** | ✅ NO | 0/8/147/100 | 3/32/41/7 | 4/21/164/101 | 6/40/57/11 | 4/13 | 🔴 APP CRITICAL RISK |
+|  |  | `3.8.50` | 🔴 **EOL SOON** | ✅ NO | 4/21/164/101 | 6/40/57/11 | 4/21/164/101 | 6/40/57/11 | 0/0 | 🔴 APP CRITICAL RISK |
+| **OpenClaw 2** | _AI Agents & Automation_ | `2026.12.3` | 🟢 **LATEST** | ✅ NO | 0/5/203/225 | 1/65/29/2 | 0/5/197/219 | 1/44/18/2 | 0/0 | 🔴 APP CRITICAL RISK |
+|  |  | `2026.12.2` | 🟢 **SUPPORTED** | ✅ NO | 0/5/221/240 | 1/65/29/2 | 0/5/215/234 | 1/44/18/2 | 0/0 | 🔴 APP CRITICAL RISK |
+|  |  | `2026.12.1` | 🟢 **SUPPORTED** | ✅ NO | 0/5/221/240 | 1/65/29/2 | 0/5/215/234 | 1/44/18/2 | 0/0 | 🔴 APP CRITICAL RISK |
+|  |  | `2026.11.13` | 🟠 **AGING** | ✅ NO | 0/5/221/240 | 1/85/30/8 | 0/5/215/234 | 1/64/19/2 | 0/0 | 🔴 APP CRITICAL RISK |
+|  |  | `2026.11.12` | 🔴 **EOL SOON** | ✅ NO | 0/5/221/240 | 1/85/33/8 | 0/5/215/234 | 1/64/22/2 | 0/0 | 🔴 APP CRITICAL RISK |
+| **n8n** | _AI Agents & Automation_ | `3.5.3` | 🟢 **LATEST** | ✅ NO | 0/1/16/13 | 0/44/53/4 | 0/1/16/13 | 1/46/51/3 | 0/0 | 🟠 APP HIGH RISK |
+|  |  | `3.5.2` | 🟢 **SUPPORTED** | ✅ NO | 0/1/16/13 | 1/46/53/4 | 0/1/16/13 | 1/46/51/3 | 0/0 | 🔴 APP CRITICAL RISK |
+|  |  | `3.5.1` | 🟢 **SUPPORTED** | ✅ NO | 0/1/16/13 | 1/46/53/4 | 0/1/16/13 | 1/46/51/3 | 0/0 | 🔴 APP CRITICAL RISK |
+|  |  | `3.5.0` | 🟠 **AGING** | ✅ NO | 0/1/16/13 | 1/46/53/4 | 0/1/16/13 | 1/46/51/3 | 0/0 | 🔴 APP CRITICAL RISK |
+|  |  | `3.4.1` | 🔴 **EOL SOON** | ✅ NO | 0/1/16/13 | 1/47/53/4 | 0/1/16/13 | 1/46/51/3 | 0/0 | 🔴 APP CRITICAL RISK |
+| **Hermes Agent** | _AI Agents & Automation_ | `v2026.9.24` | 🟢 **LATEST** | ⚠️ YES | 23/684/5520/2251 | 13/93/113/28 | 2/151/1461/702 | 0/4/7/2 | -21/-533 | 🔴 APP CRITICAL RISK |
+|  |  | `v2026.9.21` | 🟢 **SUPPORTED** | ⚠️ YES | 23/684/5520/2251 | 13/93/113/28 | 3/224/1560/727 | 13/95/116/27 | -20/-460 | 🔴 APP CRITICAL RISK |
+|  |  | `v2026.9.14` | 🟢 **SUPPORTED** | ⚠️ YES | 23/684/5520/2251 | 13/95/116/27 | 3/224/1560/727 | 13/95/116/27 | -20/-460 | 🔴 APP CRITICAL RISK |
 | **Vaultwarden (Bitwarden)** | _Security & Identity_ | `1.37.5` | 🟢 **LATEST** | ⚠️ YES | 0/102/216/175 | 0/0/0/0 | 0/6/133/167 | 0/0/0/0 | 0/-96 | 🟡 NON-COMPLIANT (ROOT) |
 |  |  | `1.37.4` | 🟢 **SUPPORTED** | ⚠️ YES | 1/105/218/175 | 0/0/0/0 | 0/102/216/175 | 0/0/0/0 | -1/-3 | 🟡 NON-COMPLIANT (ROOT) |
 |  |  | `1.37.3` | 🟢 **SUPPORTED** | ⚠️ YES | 4/115/263/182 | 0/0/0/0 | 1/108/248/181 | 0/0/0/0 | -3/-7 | 🟡 NON-COMPLIANT (ROOT) |
@@ -63,27 +63,27 @@
 |  |  | `26.11` | 🟠 **AGING** | ⚠️ YES | 0/3/1/0 | 0/0/1/1 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
 |  |  | `26.10` | 🔴 **EOL SOON** | ⚠️ YES | 0/3/1/0 | 0/1/3/1 | ⏳ | ⏳ | ⏳ | 🟠 APP HIGH RISK |
 | **File Browser** | _Storage & Files_ | `v2.63.23` | 🟢 **LATEST** | ✅ NO | 0/0/0/0 | 0/12/17/2 | 0/0/0/0 | 0/0/0/1 | 0/0 | 🟠 APP HIGH RISK |
-| **Stirling-PDF** | _Utilities & Tools_ | `3.5.0` | 🟢 **LATEST** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `3.4.0` | 🟢 **SUPPORTED** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `3.3.0` | 🟢 **SUPPORTED** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `3.2.2` | 🟠 **AGING** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `3.2.1` | 🔴 **EOL SOON** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-| **PocketBase** | _Backend-as-a-Service_ | `0.40.5` | 🟢 **LATEST** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-| **Linkding** | _Bookmarks & Archiving_ | `1.47.0` | 🟢 **LATEST** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-| **Nginx Proxy Manager** | _Networking & Proxy_ | `2.17.1` | 🟢 **LATEST** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `2.17.0` | 🟢 **SUPPORTED** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `2.16.0` | 🟢 **SUPPORTED** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `2.15.1` | 🟠 **AGING** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-| **Shlink** | _Networking & Shorteners_ | `5.1.9` | 🟢 **LATEST** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `5.1.8` | 🟢 **SUPPORTED** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `5.1.7` | 🟢 **SUPPORTED** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `5.1.6` | 🟠 **AGING** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-| **Homepage Dashboard** | _Dashboards & Homelab_ | `v2.4.0` | 🟢 **LATEST** | ⚠️ YES | 0/8/17/22 | 5/32/49/9 | 0/3/4/6 | 0/1/8/1 | 0/-5 | 🔴 APP CRITICAL RISK |
-| **Dozzle** | _Operations & Logs_ | `v11.6.0` | 🟢 **LATEST** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | 0/0/0/0 | 0/0/1/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
+| **Stirling-PDF** | _Utilities & Tools_ | `3.5.0` | 🟢 **LATEST** | ⚠️ YES | 0/2/643/55 | 0/0/1/0 | 0/0/490/50 | 0/0/1/0 | 0/-2 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `3.4.0` | 🟢 **SUPPORTED** | ⚠️ YES | 0/2/643/55 | 0/0/1/0 | 0/0/619/55 | 0/0/1/0 | 0/-2 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `3.3.0` | 🟢 **SUPPORTED** | ⚠️ YES | 0/2/643/55 | 0/0/1/0 | 0/0/623/55 | 0/0/1/0 | 0/-2 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `3.2.2` | 🟠 **AGING** | ⚠️ YES | 0/5/741/105 | 6/37/21/0 | 0/2/650/55 | 6/37/21/0 | 0/-3 | 🔴 APP CRITICAL RISK |
+|  |  | `3.2.1` | 🔴 **EOL SOON** | ⚠️ YES | 0/5/741/105 | 6/37/21/0 | 0/3/650/55 | 6/37/21/0 | 0/-2 | 🔴 APP CRITICAL RISK |
+| **PocketBase** | _Backend-as-a-Service_ | `0.40.5` | 🟢 **LATEST** | ⚠️ YES | 0/6/11/10 | 0/1/6/1 | 0/3/4/6 | 0/0/0/1 | 0/-3 | 🟠 APP HIGH RISK |
+| **Linkding** | _Bookmarks & Archiving_ | `1.47.0` | 🟢 **LATEST** | ⚠️ YES | 10/649/4300/1197 | 2/12/19/1 | 3/154/1072/407 | 0/0/5/1 | -7/-495 | 🔴 APP CRITICAL RISK |
+| **Nginx Proxy Manager** | _Networking & Proxy_ | `2.17.1` | 🟢 **LATEST** | ⚠️ YES | 3/257/1608/1184 | 0/41/26/27 | 3/160/1287/1044 | 0/20/3/0 | 0/-97 | 🟠 APP HIGH RISK |
+|  |  | `2.17.0` | 🟢 **SUPPORTED** | ⚠️ YES | 4/308/2065/1278 | 0/41/26/27 | 3/247/1566/1098 | 0/20/8/25 | -1/-61 | 🟠 APP HIGH RISK |
+|  |  | `2.16.0` | 🟢 **SUPPORTED** | ⚠️ YES | 8/495/4109/1800 | 5/49/58/32 | 5/309/2069/1278 | 1/24/20/27 | -3/-186 | 🔴 APP CRITICAL RISK |
+|  |  | `2.15.1` | 🟠 **AGING** | ⚠️ YES | 21/870/5908/2122 | 5/63/70/33 | 8/495/4109/1800 | 5/63/70/33 | -13/-375 | 🔴 APP CRITICAL RISK |
+| **Shlink** | _Networking & Shorteners_ | `5.1.9` | 🟢 **LATEST** | ✅ NO | 0/4/9/12 | 0/1/2/0 | 0/0/0/0 | 0/0/4/5 | 0/-4 | 🟠 APP HIGH RISK |
+|  |  | `5.1.8` | 🟢 **SUPPORTED** | ✅ NO | 1/136/62/68 | 0/2/2/1 | 0/4/9/12 | 0/3/5/6 | -1/-132 | 🟠 APP HIGH RISK |
+|  |  | `5.1.7` | 🟢 **SUPPORTED** | ✅ NO | 0/126/79/28 | 3/26/23/7 | 0/125/77/28 | 0/3/6/6 | 0/-1 | 🔴 APP CRITICAL RISK |
+|  |  | `5.1.6` | 🟠 **AGING** | ✅ NO | 0/126/79/28 | 3/27/23/7 | ⏳ | ⏳ | ⏳ | 🔴 APP CRITICAL RISK |
+| **Homepage Dashboard** | _Dashboards & Homelab_ | `v2.4.0` | 🟢 **LATEST** | ⚠️ YES | 0/8/17/22 | 5/34/50/9 | 0/3/4/6 | 0/1/8/1 | 0/-5 | 🔴 APP CRITICAL RISK |
+| **Dozzle** | _Operations & Logs_ | `v11.6.1` | 🟢 **LATEST** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | 0/0/0/0 | 0/0/1/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `v11.6.0` | 🟢 **SUPPORTED** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | 0/0/0/0 | 0/0/1/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
 |  |  | `v11.5.0` | 🟢 **SUPPORTED** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | 0/0/0/0 | 0/0/1/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `v11.4.3` | 🟢 **SUPPORTED** | ⚠️ YES | 0/0/0/0 | 0/0/1/0 | 0/0/0/0 | 0/0/1/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `v11.4.2` | 🟠 **AGING** | ⚠️ YES | 0/0/0/0 | 0/1/3/0 | 0/0/0/0 | 0/0/1/0 | 0/0 | 🟠 APP HIGH RISK |
-|  |  | `v11.4.1` | 🔴 **EOL SOON** | ⚠️ YES | 0/0/0/0 | 0/1/3/0 | 0/0/0/0 | 0/0/2/0 | 0/0 | 🟠 APP HIGH RISK |
+|  |  | `v11.4.3` | 🟠 **AGING** | ⚠️ YES | 0/0/0/0 | 0/0/1/0 | 0/0/0/0 | 0/0/1/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `v11.4.2` | 🔴 **EOL SOON** | ⚠️ YES | 0/0/0/0 | 0/1/3/0 | 0/0/0/0 | 0/0/1/0 | 0/0 | 🟠 APP HIGH RISK |
 
 ---
 
@@ -95,6 +95,7 @@
 | **Uptime Kuma** | `2.5.7` | 2026-11-17 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 2.5.12 immediately. |
 | **Uptime Kuma** | `2.5.6` | 2026-11-12 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 2.5.11 immediately. |
 | **Uptime Kuma** | `2.5.5` | 2026-11-12 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 2.5.10 immediately. |
+| **9Router** | `0.5.111` | 2026-12-05 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 0.5.128 immediately. |
 | **9Router** | `0.5.109` | 2026-11-23 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 0.5.123 immediately. |
 | **9Router** | `0.5.104` | 2026-11-16 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 0.5.119 immediately. |
 | **9Router** | `0.5.95` | 2026-11-09 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 0.5.116 immediately. |
@@ -161,6 +162,7 @@
 | **Stirling-PDF** | `3.0.2` | 2026-11-05 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 3.3.0 immediately. |
 | **Stirling-PDF** | `3.0.0` | 2026-10-24 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 3.2.2 immediately. |
 | **Stirling-PDF** | `2.14.3` | 2026-10-21 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 3.2.1 immediately. |
+| **Dozzle** | `v11.4.1` | 2026-12-05 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to v11.6.1 immediately. |
 | **Dozzle** | `v11.4.0` | 2026-11-30 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to v11.6.0 immediately. |
 | **Dozzle** | `v11.3.5` | 2026-11-19 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to v11.5.0 immediately. |
 | **Dozzle** | `v11.3.4` | 2026-11-13 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to v11.4.3 immediately. |
@@ -208,7 +210,7 @@ _No Critical or High app-level vulnerabilities detected._
 </details>
 
 <details>
-<summary><b>Uptime Kuma (<code>2.5.13</code>) — App: 8 Critical, 92 High | System: 9 Critical, 746 High</b></summary>
+<summary><b>Uptime Kuma (<code>2.5.13</code>) — App: 8 Critical, 97 High | System: 9 Critical, 746 High</b></summary>
 
 - **Full Reference:** `louislam/uptime-kuma:2.5.13`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -238,15 +240,15 @@ _No Critical or High app-level vulnerabilities detected._
 
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| System | -4 | -632 | -347 | -211 | -1194 |
-| App | -7 | -69 | — | — | -187 |
+| System | -4 | -624 | -345 | -211 | -1184 |
+| App | -7 | -71 | — | — | -191 |
 
 </details>
 
 <details>
-<summary><b>9Router (<code>0.5.123</code>) — App: 1 Critical, 20 High | System: 0 Critical, 84 High</b></summary>
+<summary><b>9Router (<code>0.5.128</code>) — App: 1 Critical, 22 High | System: 0 Critical, 3 High</b></summary>
 
-- **Full Reference:** `decolua/9router:0.5.123`
+- **Full Reference:** `decolua/9router:0.5.128`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
 - **Posture:** 🔴 APP CRITICAL RISK
 
@@ -255,10 +257,10 @@ _No Critical or High app-level vulnerabilities detected._
 | CVE ID | Severity | Package | Installed | Fixed Version |
 | :--- | :---: | :--- | :--- | :--- |
 | `CVE-2026-137199` | **CRITICAL** | `cross-spawn` | `7.0.6` | `7.1.0, 6.0.7` |
+| `CVE-2026-137197` | **HIGH** | `cross-spawn` | `7.0.6` | `7.1.1, 6.0.8` |
 | `CVE-2026-137198` | **HIGH** | `cross-spawn` | `7.0.6` | `7.1.0, 6.0.7` |
+| `CVE-2026-140229` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
 | `CVE-2026-140230` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
-| `CVE-2026-140231` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
-| `CVE-2026-140234` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
 
 #### 🟡 System CVEs _(OS packages — mitigable via `apk upgrade` / `apt-get upgrade`)_
 
@@ -266,21 +268,19 @@ _No Critical or High app-level vulnerabilities detected._
 | :--- | :---: | :--- | :--- | :--- |
 | `CVE-2026-140044` | **HIGH** | `busybox` | `1.37.0-r31` | `1.37.0-r32` |
 | `CVE-2026-140044` | **HIGH** | `busybox-binsh` | `1.37.0-r31` | `1.37.0-r32` |
-| `CVE-2026-125202` | **HIGH** | `ffmpeg` | `8.1.3-r0` | `8.1.4-r0` |
-| `CVE-2026-125213` | **HIGH** | `ffmpeg` | `8.1.3-r0` | `8.1.4-r0` |
-| `CVE-2026-125259` | **HIGH** | `ffmpeg` | `8.1.3-r0` | `8.1.4-r0` |
+| `CVE-2026-140044` | **HIGH** | `ssl_client` | `1.37.0-r31` | `1.37.0-r32` |
 
 #### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
 
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| System | 0 | -1 | -13 | -7 | -21 |
-| App | -1 | -20 | — | — | -36 |
+| System | 0 | -3 | -11 | -10 | -24 |
+| App | -1 | -22 | — | — | -39 |
 
 </details>
 
 <details>
-<summary><b>OmniRoute (<code>3.8.54</code>) — App: 0 Critical, 20 High | System: 0 Critical, 1 High</b></summary>
+<summary><b>OmniRoute (<code>3.8.54</code>) — App: 0 Critical, 21 High | System: 0 Critical, 1 High</b></summary>
 
 - **Full Reference:** `diegosouzapw/omniroute:3.8.54`
 - **Root Status:** ✅ Runs non-root (`node`)
@@ -290,11 +290,11 @@ _No Critical or High app-level vulnerabilities detected._
 
 | CVE ID | Severity | Package | Installed | Fixed Version |
 | :--- | :---: | :--- | :--- | :--- |
+| `CVE-2026-140229` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
 | `CVE-2026-140230` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
 | `CVE-2026-140231` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
 | `CVE-2026-140234` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
 | `CVE-2026-140235` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
-| `CVE-2026-140236` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
 
 #### 🟡 System CVEs _(OS packages — mitigable via `apk upgrade` / `apt-get upgrade`)_
 
@@ -306,13 +306,13 @@ _No Critical or High app-level vulnerabilities detected._
 
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| System | 0 | -1 | -26 | -4 | -31 |
-| App | 0 | -19 | — | — | -24 |
+| System | 0 | -1 | -44 | -19 | -64 |
+| App | 0 | -20 | — | — | -26 |
 
 </details>
 
 <details>
-<summary><b>OpenClaw 2 (<code>2026.12.3</code>) — App: 1 Critical, 61 High | System: 0 Critical, 5 High</b></summary>
+<summary><b>OpenClaw 2 (<code>2026.12.3</code>) — App: 1 Critical, 65 High | System: 0 Critical, 5 High</b></summary>
 
 - **Full Reference:** `openclaw/openclaw:2026.12.3`
 - **Root Status:** ✅ Runs non-root (`node`)
@@ -323,10 +323,10 @@ _No Critical or High app-level vulnerabilities detected._
 | CVE ID | Severity | Package | Installed | Fixed Version |
 | :--- | :---: | :--- | :--- | :--- |
 | `CVE-2026-137199` | **CRITICAL** | `cross-spawn` | `7.0.6` | `7.1.0, 6.0.7` |
+| `CVE-2026-137197` | **HIGH** | `cross-spawn` | `7.0.6` | `7.1.1, 6.0.8` |
 | `CVE-2026-137198` | **HIGH** | `cross-spawn` | `7.0.6` | `7.1.0, 6.0.7` |
 | `CVE-2026-144292` | **HIGH** | `dompurify` | `3.4.17` | `3.5.0` |
 | `CVE-2026-118772` | **HIGH** | `joi` | `18.2.9` | `17.13.9, 18.3.1` |
-| `CVE-2026-140230` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
 
 #### 🟡 System CVEs _(OS packages — mitigable via `apk upgrade` / `apt-get upgrade`)_
 
@@ -338,12 +338,17 @@ _No Critical or High app-level vulnerabilities detected._
 | `CVE-2026-115791` | **HIGH** | `python3.13` | `3.13.5-2+deb13u5` | `None` |
 | `CVE-2026-115791` | **HIGH** | `python3.13-minimal` | `3.13.5-2+deb13u5` | `None` |
 
-> ⏳ **PFNApp image not yet built** — reduction data pending.
+#### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
+
+| Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| System | 0 | 0 | -6 | -6 | -12 |
+| App | 0 | -21 | — | — | -32 |
 
 </details>
 
 <details>
-<summary><b>n8n (<code>3.5.3</code>) — App: 0 Critical, 36 High | System: 0 Critical, 1 High</b></summary>
+<summary><b>n8n (<code>3.5.3</code>) — App: 0 Critical, 44 High | System: 0 Critical, 1 High</b></summary>
 
 - **Full Reference:** `n8nio/n8n:3.5.3`
 - **Root Status:** ✅ Runs non-root (`node`)
@@ -353,11 +358,11 @@ _No Critical or High app-level vulnerabilities detected._
 
 | CVE ID | Severity | Package | Installed | Fixed Version |
 | :--- | :---: | :--- | :--- | :--- |
+| `CVE-2026-144407` | **HIGH** | `@intlify/core-base` | `11.4.14` | `11.4.19, 12.0.0-alpha.10` |
+| `CVE-2026-144408` | **HIGH** | `@intlify/core-base` | `11.4.14` | `11.4.19, 12.0.0-alpha.10` |
+| `CVE-2026-144407` | **HIGH** | `@intlify/shared` | `11.4.14` | `11.4.19, 12.0.0-alpha.10` |
+| `CVE-2026-144408` | **HIGH** | `@intlify/shared` | `11.4.14` | `11.4.19, 12.0.0-alpha.10` |
 | `CVE-2026-140102` | **HIGH** | `http-proxy-middleware` | `3.0.7` | `2.0.12, 3.0.11, 4.2.2` |
-| `CVE-2026-111759` | **HIGH** | `markdown-it` | `13.0.2` | `15.0.2, 14.3.2` |
-| `CVE-2026-140230` | **HIGH** | `tar` | `7.5.21` | `8.0.0` |
-| `CVE-2026-140231` | **HIGH** | `tar` | `7.5.21` | `8.0.0` |
-| `CVE-2026-140234` | **HIGH** | `tar` | `7.5.21` | `8.0.0` |
 
 #### 🟡 System CVEs _(OS packages — mitigable via `apk upgrade` / `apt-get upgrade`)_
 
@@ -370,12 +375,12 @@ _No Critical or High app-level vulnerabilities detected._
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | System | 0 | 0 | 0 | 0 | 0 |
-| App | 1 | 1 | — | — | -1 |
+| App | 1 | 2 | — | — | 0 |
 
 </details>
 
 <details>
-<summary><b>Hermes Agent (<code>v2026.9.24</code>) — App: 13 Critical, 91 High | System: 23 Critical, 682 High</b></summary>
+<summary><b>Hermes Agent (<code>v2026.9.24</code>) — App: 13 Critical, 93 High | System: 23 Critical, 684 High</b></summary>
 
 - **Full Reference:** `nousresearch/hermes-agent:v2026.9.24`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -387,9 +392,9 @@ _No Critical or High app-level vulnerabilities detected._
 | :--- | :---: | :--- | :--- | :--- |
 | `CVE-2026-101916` | **HIGH** | `@grpc/grpc-js` | `1.14.4` | `1.13.6, 1.14.5` |
 | `CVE-2026-137199` | **CRITICAL** | `cross-spawn` | `7.0.6` | `7.1.0, 6.0.7` |
+| `CVE-2026-137197` | **HIGH** | `cross-spawn` | `7.0.6` | `7.1.1, 6.0.8` |
 | `CVE-2026-137198` | **HIGH** | `cross-spawn` | `7.0.6` | `7.1.0, 6.0.7` |
 | `CVE-2026-139995` | **HIGH** | `react-router` | `8.3.0` | `7.18.5, 8.5.1` |
-| `CVE-2026-139996` | **HIGH** | `react-router` | `8.3.0` | `7.18.5, 8.5.1` |
 
 #### 🟡 System CVEs _(OS packages — mitigable via `apk upgrade` / `apt-get upgrade`)_
 
@@ -399,14 +404,14 @@ _No Critical or High app-level vulnerabilities detected._
 | `CVE-2026-53612` | **HIGH** | `bsdutils` | `1:2.41-5` | `2.41.5-0+deb13u1` |
 | `CVE-2026-53614` | **HIGH** | `bsdutils` | `1:2.41-5` | `2.41.5-0+deb13u1` |
 | `CVE-2026-92392` | **HIGH** | `curl` | `8.14.1-2+deb13u4` | `8.14.1-2+deb13u7` |
-| `CVE-2026-125201` | **HIGH** | `ffmpeg` | `7:7.1.5-0+deb13u1` | `None` |
+| `CVE-2026-125201` | **HIGH** | `ffmpeg` | `7:7.1.5-0+deb13u1` | `7:7.1.6-0+deb13u1` |
 
 #### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
 
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| System | -21 | -531 | -4002 | -1531 | -6139 |
-| App | -13 | -87 | — | — | -231 |
+| System | -21 | -533 | -4059 | -1549 | -6172 |
+| App | -13 | -89 | — | — | -234 |
 
 </details>
 
@@ -499,7 +504,7 @@ _No Critical or High system-level vulnerabilities detected._
 </details>
 
 <details>
-<summary><b>Stirling-PDF (<code>3.5.0</code>) — App: 0 Critical, 0 High | System: 0 Critical, 0 High</b></summary>
+<summary><b>Stirling-PDF (<code>3.5.0</code>) — App: 0 Critical, 0 High | System: 0 Critical, 2 High</b></summary>
 
 - **Full Reference:** `stirlingtools/stirling-pdf:3.5.0`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -511,90 +516,157 @@ _No Critical or High app-level vulnerabilities detected._
 
 #### 🟡 System CVEs _(OS packages — mitigable via `apk upgrade` / `apt-get upgrade`)_
 
-_No Critical or High system-level vulnerabilities detected._
+| CVE ID | Severity | Package | Installed | Fixed Version |
+| :--- | :---: | :--- | :--- | :--- |
+| `CVE-2026-109518` | **HIGH** | `apt` | `2.8.3` | `2.8.4ubuntu0.1` |
+| `CVE-2026-109518` | **HIGH** | `libapt-pkg6.0t64` | `2.8.3` | `2.8.4ubuntu0.1` |
 
-> ⏳ **PFNApp image not yet built** — reduction data pending.
+#### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
+
+| Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| System | 0 | -2 | -153 | -5 | -160 |
+| App | 0 | 0 | — | — | 0 |
 
 </details>
 
 <details>
-<summary><b>PocketBase (<code>0.40.5</code>) — App: 0 Critical, 0 High | System: 0 Critical, 0 High</b></summary>
+<summary><b>PocketBase (<code>0.40.5</code>) — App: 0 Critical, 1 High | System: 0 Critical, 6 High</b></summary>
 
 - **Full Reference:** `ghcr.io/muchobien/pocketbase:0.40.5`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
-- **Posture:** 🟡 NON-COMPLIANT (ROOT)
+- **Posture:** 🟠 APP HIGH RISK
 
 #### 🔴 App CVEs _(upstream dependency — only fixable by maintainer)_
 
-_No Critical or High app-level vulnerabilities detected._
+| CVE ID | Severity | Package | Installed | Fixed Version |
+| :--- | :---: | :--- | :--- | :--- |
+| `CVE-2026-78661` | **HIGH** | `golang.org/x/net` | `v0.59.0` | `0.62.0` |
 
 #### 🟡 System CVEs _(OS packages — mitigable via `apk upgrade` / `apt-get upgrade`)_
 
-_No Critical or High system-level vulnerabilities detected._
+| CVE ID | Severity | Package | Installed | Fixed Version |
+| :--- | :---: | :--- | :--- | :--- |
+| `CVE-2026-140044` | **HIGH** | `busybox` | `1.37.0-r31` | `1.37.0-r32` |
+| `CVE-2026-140044` | **HIGH** | `busybox-binsh` | `1.37.0-r31` | `1.37.0-r32` |
+| `CVE-2026-107891` | **HIGH** | `musl` | `1.2.6-r2` | `1.2.6-r3` |
+| `CVE-2026-107891` | **HIGH** | `musl-utils` | `1.2.6-r2` | `1.2.6-r3` |
+| `CVE-2026-140044` | **HIGH** | `ssl_client` | `1.37.0-r31` | `1.37.0-r32` |
 
-> ⏳ **PFNApp image not yet built** — reduction data pending.
+#### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
+
+| Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| System | 0 | -3 | -7 | -4 | -14 |
+| App | 0 | -1 | — | — | -7 |
 
 </details>
 
 <details>
-<summary><b>Linkding (<code>1.47.0</code>) — App: 0 Critical, 0 High | System: 0 Critical, 0 High</b></summary>
+<summary><b>Linkding (<code>1.47.0</code>) — App: 2 Critical, 12 High | System: 10 Critical, 649 High</b></summary>
 
 - **Full Reference:** `sissbruecker/linkding:1.47.0`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
-- **Posture:** 🟡 NON-COMPLIANT (ROOT)
+- **Posture:** 🔴 APP CRITICAL RISK
 
 #### 🔴 App CVEs _(upstream dependency — only fixable by maintainer)_
 
-_No Critical or High app-level vulnerabilities detected._
+| CVE ID | Severity | Package | Installed | Fixed Version |
+| :--- | :---: | :--- | :--- | :--- |
+| `CVE-2026-15307` | **HIGH** | `Django` | `6.0.7` | `5.2.17, 6.0.8` |
+| `CVE-2026-102268` | **CRITICAL** | `PyJWT` | `2.13.0` | `2.14.0` |
+| `CVE-2026-102266` | **HIGH** | `PyJWT` | `2.13.0` | `2.14.0` |
+| `CVE-2026-102267` | **HIGH** | `PyJWT` | `2.13.0` | `2.14.0` |
+| `CVE-2026-102271` | **HIGH** | `PyJWT` | `2.13.0` | `2.14.0` |
 
 #### 🟡 System CVEs _(OS packages — mitigable via `apk upgrade` / `apt-get upgrade`)_
 
-_No Critical or High system-level vulnerabilities detected._
+| CVE ID | Severity | Package | Installed | Fixed Version |
+| :--- | :---: | :--- | :--- | :--- |
+| `CVE-2026-109518` | **HIGH** | `apt` | `3.0.3` | `3.0.4` |
+| `CVE-2026-53612` | **HIGH** | `bsdutils` | `1:2.41-5` | `2.41.5-0+deb13u1` |
+| `CVE-2026-53614` | **HIGH** | `bsdutils` | `1:2.41-5` | `2.41.5-0+deb13u1` |
+| `CVE-2026-92392` | **HIGH** | `curl` | `8.14.1-2+deb13u4` | `8.14.1-2+deb13u7` |
+| `CVE-2026-107364` | **HIGH** | `krb5-locales` | `1.21.3-5+deb13u1` | `1.21.3-5+deb13u2` |
 
-> ⏳ **PFNApp image not yet built** — reduction data pending.
+#### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
+
+| Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| System | -7 | -495 | -3228 | -790 | -4523 |
+| App | -2 | -12 | — | — | -28 |
 
 </details>
 
 <details>
-<summary><b>Nginx Proxy Manager (<code>2.17.1</code>) — App: 0 Critical, 0 High | System: 0 Critical, 0 High</b></summary>
+<summary><b>Nginx Proxy Manager (<code>2.17.1</code>) — App: 0 Critical, 41 High | System: 3 Critical, 257 High</b></summary>
 
 - **Full Reference:** `jc21/nginx-proxy-manager:2.17.1`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
-- **Posture:** 🟡 NON-COMPLIANT (ROOT)
+- **Posture:** 🟠 APP HIGH RISK
 
 #### 🔴 App CVEs _(upstream dependency — only fixable by maintainer)_
 
-_No Critical or High app-level vulnerabilities detected._
+| CVE ID | Severity | Package | Installed | Fixed Version |
+| :--- | :---: | :--- | :--- | :--- |
+| `CVE-2026-102990` | **HIGH** | `basic-ftp` | `5.3.1` | `6.2.1` |
+| `CVE-2026-140229` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
+| `CVE-2026-140229` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
+| `CVE-2026-140230` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
+| `CVE-2026-140230` | **HIGH** | `tar` | `7.5.22` | `8.0.0` |
 
 #### 🟡 System CVEs _(OS packages — mitigable via `apk upgrade` / `apt-get upgrade`)_
 
-_No Critical or High system-level vulnerabilities detected._
+| CVE ID | Severity | Package | Installed | Fixed Version |
+| :--- | :---: | :--- | :--- | :--- |
+| `CVE-2026-24882` | **HIGH** | `dirmngr` | `2.4.7-21+deb13u1+b5` | `None` |
+| `CVE-2026-24882` | **HIGH** | `gnupg` | `2.4.7-21+deb13u1` | `None` |
+| `CVE-2026-24882` | **HIGH** | `gnupg-l10n` | `2.4.7-21+deb13u1` | `None` |
+| `CVE-2026-24882` | **HIGH** | `gnupg-utils` | `2.4.7-21+deb13u1+b5` | `None` |
+| `CVE-2026-24882` | **HIGH** | `gpg` | `2.4.7-21+deb13u1+b5` | `None` |
 
-> ⏳ **PFNApp image not yet built** — reduction data pending.
+#### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
+
+| Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| System | 0 | -97 | -321 | -140 | -558 |
+| App | 0 | -21 | — | — | -71 |
 
 </details>
 
 <details>
-<summary><b>Shlink (<code>5.1.9</code>) — App: 0 Critical, 0 High | System: 0 Critical, 0 High</b></summary>
+<summary><b>Shlink (<code>5.1.9</code>) — App: 0 Critical, 1 High | System: 0 Critical, 4 High</b></summary>
 
 - **Full Reference:** `shlinkio/shlink:5.1.9`
-- **Root Status:** ⚠️ Runs as root (`0 (root)`)
-- **Posture:** 🟡 NON-COMPLIANT (ROOT)
+- **Root Status:** ✅ Runs non-root (`1001`)
+- **Posture:** 🟠 APP HIGH RISK
 
 #### 🔴 App CVEs _(upstream dependency — only fixable by maintainer)_
 
-_No Critical or High app-level vulnerabilities detected._
+| CVE ID | Severity | Package | Installed | Fixed Version |
+| :--- | :---: | :--- | :--- | :--- |
+| `CVE-2026-78661` | **HIGH** | `golang.org/x/net` | `v0.60.0` | `0.62.0` |
 
 #### 🟡 System CVEs _(OS packages — mitigable via `apk upgrade` / `apt-get upgrade`)_
 
-_No Critical or High system-level vulnerabilities detected._
+| CVE ID | Severity | Package | Installed | Fixed Version |
+| :--- | :---: | :--- | :--- | :--- |
+| `CVE-2026-140044` | **HIGH** | `busybox` | `1.37.0-r31` | `1.37.0-r32` |
+| `CVE-2026-140044` | **HIGH** | `busybox-binsh` | `1.37.0-r31` | `1.37.0-r32` |
+| `CVE-2026-11979` | **HIGH** | `libxml2` | `2.13.9-r2` | `2.13.9-r5` |
+| `CVE-2026-140044` | **HIGH** | `ssl_client` | `1.37.0-r31` | `1.37.0-r32` |
 
-> ⏳ **PFNApp image not yet built** — reduction data pending.
+#### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
+
+| Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| System | 0 | -4 | -9 | -12 | -25 |
+| App | 0 | -1 | — | — | 6 |
 
 </details>
 
 <details>
-<summary><b>Homepage Dashboard (<code>v2.4.0</code>) — App: 5 Critical, 32 High | System: 0 Critical, 8 High</b></summary>
+<summary><b>Homepage Dashboard (<code>v2.4.0</code>) — App: 5 Critical, 34 High | System: 0 Critical, 8 High</b></summary>
 
 - **Full Reference:** `ghcr.io/gethomepage/homepage:v2.4.0`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -606,9 +678,9 @@ _No Critical or High system-level vulnerabilities detected._
 | :--- | :---: | :--- | :--- | :--- |
 | `CVE-2026-101916` | **HIGH** | `@grpc/grpc-js` | `1.14.4` | `1.13.6, 1.14.5` |
 | `CVE-2026-137199` | **CRITICAL** | `cross-spawn` | `7.0.6` | `7.1.0, 6.0.7` |
+| `CVE-2026-137197` | **HIGH** | `cross-spawn` | `7.0.6` | `7.1.1, 6.0.8` |
 | `CVE-2026-137198` | **HIGH** | `cross-spawn` | `7.0.6` | `7.1.0, 6.0.7` |
 | `CVE-2026-111755` | **HIGH** | `follow-redirects` | `1.16.0` | `1.16.1` |
-| `CVE-2026-111756` | **HIGH** | `follow-redirects` | `1.16.0` | `1.16.1` |
 
 #### 🟡 System CVEs _(OS packages — mitigable via `apk upgrade` / `apt-get upgrade`)_
 
@@ -625,14 +697,14 @@ _No Critical or High system-level vulnerabilities detected._
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | System | 0 | -5 | -13 | -16 | -34 |
-| App | -5 | -31 | — | — | -85 |
+| App | -5 | -33 | — | — | -88 |
 
 </details>
 
 <details>
-<summary><b>Dozzle (<code>v11.6.0</code>) — App: 0 Critical, 0 High | System: 0 Critical, 0 High</b></summary>
+<summary><b>Dozzle (<code>v11.6.1</code>) — App: 0 Critical, 0 High | System: 0 Critical, 0 High</b></summary>
 
-- **Full Reference:** `amir20/dozzle:v11.6.0`
+- **Full Reference:** `amir20/dozzle:v11.6.1`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
 - **Posture:** 🟡 NON-COMPLIANT (ROOT)
 
