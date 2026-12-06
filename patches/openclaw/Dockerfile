@@ -1,35 +1,33 @@
-ARG TAG=2026.12.1
+ARG TAG=2026.12.3
 FROM openclaw/openclaw:${TAG}
 
 USER root
-RUN apt-get update && \
-    apt-mark manual ca-certificates 2>/dev/null || true && \
-    apt-get dist-upgrade -y --no-install-recommends && \
-    apt-get purge -y --auto-remove git git-man && \
-    for dir in $(find /app/node_modules/.pnpm -type d -path '*/node_modules/undici' -prune); do \
-      if grep -q '"version": "6\.29\.0"' "$dir/package.json" 2>/dev/null; then \
-        mkdir -p /tmp/undici6 && npm pack undici@6.29.1 --pack-destination /tmp/undici6 && \
-        tar -xzf /tmp/undici6/undici-*.tgz -C /tmp/undici6 && \
-        rm -rf "$dir"/* && cp -r /tmp/undici6/package/* "$dir"/ && rm -rf /tmp/undici6; \
-      fi; \
-    done && \
-    apt-get autoremove -y && \
-    rm -rf /var/lib/apt/lists/* && \
-    for dir in /app/node_modules/.pnpm/joi@18.2.*/node_modules/joi; do \
-      if [ -d "$dir" ]; then \
-        mkdir -p /tmp/joi && npm pack joi@18.3.1 --pack-destination /tmp/joi && \
-        tar -xzf /tmp/joi/joi-*.tgz -C /tmp/joi && \
-        rm -rf "$dir"/* && cp -r /tmp/joi/package/* "$dir"/ && rm -rf /tmp/joi; \
-      fi; \
-    done && \
-    for dir in /app/node_modules/.pnpm/undici@8.11.*/node_modules/undici; do \
-      if [ -d "$dir" ]; then \
-        mkdir -p /tmp/undici && npm pack undici@8.12.3 --pack-destination /tmp/undici && \
-        tar -xzf /tmp/undici/undici-*.tgz -C /tmp/undici && \
-        rm -rf "$dir"/* && cp -r /tmp/undici/package/* "$dir"/ && rm -rf /tmp/undici; \
-      fi; \
-    done && \
-    chown -R node:node /app/node_modules 2>/dev/null || true && \
+RUN set -eu; \
+    apt-get update; \
+    apt-mark manual ca-certificates 2>/dev/null || true; \
+    apt-get dist-upgrade -y --no-install-recommends; \
+    apt-get purge -y --auto-remove git git-man; \
+    for spec in "cross-spawn@7.1.1" "dompurify@3.5.0" "tar@8.0.0"; do \
+      package="${spec%@*}"; \
+      version="${spec##*@}"; \
+      staging="$(mktemp -d)"; \
+      npm pack "${spec}" --pack-destination "${staging}"; \
+      archive="$(find "${staging}" -maxdepth 1 -name '*.tgz' -print -quit)"; \
+      tar -xzf "${archive}" -C "${staging}"; \
+      find /app/node_modules/.pnpm -type d -path "*/node_modules/${package}" -prune -print | while IFS= read -r dir; do \
+        installed="$(node -p "try { require('${dir}/package.json').version } catch (_) { '' }")"; \
+        case "${package}:${installed}" in \
+          cross-spawn:7.*|dompurify:3.*|tar:7.*) \
+            rm -rf "${dir:?}"/*; \
+            cp -a "${staging}/package/." "${dir}/"; \
+            ;; \
+        esac; \
+      done; \
+      rm -rf "${staging}"; \
+    done; \
+    apt-get autoremove -y; \
+    rm -rf /var/lib/apt/lists/*; \
+    chown -R node:node /app/node_modules 2>/dev/null || true; \
     rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx /root/.npm
 
 USER node
