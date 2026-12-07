@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-06T08:38:22.983Z",
+  "scannedAt": "2026-12-07T09:31:39.287Z",
   "system": {
-    "total": 8953,
+    "total": 8955,
     "cves": [
       {
         "id": "CVE-2026-119618",
@@ -2752,7 +2752,7 @@
         "pkg": "dpkg",
         "installedVersion": "1.22.22",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "A directory traversal bug was discovered when unpacking 3.0 (quilt) so ..."
       },
       {
@@ -7492,6 +7492,14 @@
         "title": "libexpat through 2.10.0 contains an improper Unicode handling vulnerab ..."
       },
       {
+        "id": "CVE-2026-139881",
+        "pkg": "libexpat1",
+        "installedVersion": "2.7.1-2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "libexpat 2.2.3 through 2.11.0 contains an insufficient entropy vulnera ..."
+      },
+      {
         "id": "CVE-2026-32776",
         "pkg": "libexpat1",
         "installedVersion": "2.7.1-2",
@@ -7650,14 +7658,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "libexpat 2.6.0 through 2.11.0 built with XML_GE=0 and XML_UNICODE cont ..."
-      },
-      {
-        "id": "CVE-2026-139881",
-        "pkg": "libexpat1",
-        "installedVersion": "2.7.1-2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "libexpat 2.2.3 through 2.11.0 contains an insufficient entropy vulnera ..."
       },
       {
         "id": "CVE-2026-141595",
@@ -9964,6 +9964,14 @@
         "title": "perl: Perl: Incorrect regular expression matching can lead to wrong access or filtering decisions."
       },
       {
+        "id": "CVE-2026-40558",
+        "pkg": "libperl5.40",
+        "installedVersion": "5.40.1-6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
+      },
+      {
         "id": "CVE-2026-48959",
         "pkg": "libperl5.40",
         "installedVersion": "5.40.1-6",
@@ -10010,14 +10018,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "perl: File:: Temp insecure temporary file handling"
-      },
-      {
-        "id": "CVE-2026-40558",
-        "pkg": "libperl5.40",
-        "installedVersion": "5.40.1-6",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
       },
       {
         "id": "CVE-2026-18739",
@@ -11386,6 +11386,22 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
+      },
+      {
+        "id": "CVE-2026-145576",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite 3.23.0 before 3.53.2 contains a heap buffer over-read vulnerabi ..."
+      },
+      {
+        "id": "CVE-2026-145577",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
       },
       {
         "id": "CVE-2026-55199",
@@ -13538,6 +13554,14 @@
         "fixedVersion": "None",
         "severity": "HIGH",
         "title": "kernel: kernel: Denial of service via use-after-free in packet buffer handling"
+      },
+      {
+        "id": "CVE-2026-143240",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Denial of Service via unthrottled TCP receive queue processing"
       },
       {
         "id": "CVE-2026-143253",
@@ -18017,7 +18041,7 @@
         "installedVersion": "6.12.90-2",
         "fixedVersion": "6.12.113-1",
         "severity": "HIGH",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+        "title": "kernel: ipv4: validate checksum_start before completing checksum"
       },
       {
         "id": "CVE-2019-15213",
@@ -25786,14 +25810,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Data inconsistency via improper NFS cross-directory rename synchronization"
-      },
-      {
-        "id": "CVE-2026-143240",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.90-2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
       },
       {
         "id": "CVE-2026-143241",
@@ -70220,6 +70236,14 @@
         "title": "perl: Perl: Incorrect regular expression matching can lead to wrong access or filtering decisions."
       },
       {
+        "id": "CVE-2026-40558",
+        "pkg": "perl",
+        "installedVersion": "5.40.1-6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
+      },
+      {
         "id": "CVE-2026-48959",
         "pkg": "perl",
         "installedVersion": "5.40.1-6",
@@ -70266,14 +70290,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "perl: File:: Temp insecure temporary file handling"
-      },
-      {
-        "id": "CVE-2026-40558",
-        "pkg": "perl",
-        "installedVersion": "5.40.1-6",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
       },
       {
         "id": "CVE-2026-13221",
@@ -70364,6 +70380,14 @@
         "title": "perl: Perl: Incorrect regular expression matching can lead to wrong access or filtering decisions."
       },
       {
+        "id": "CVE-2026-40558",
+        "pkg": "perl-base",
+        "installedVersion": "5.40.1-6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
+      },
+      {
         "id": "CVE-2026-48959",
         "pkg": "perl-base",
         "installedVersion": "5.40.1-6",
@@ -70410,14 +70434,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "perl: File:: Temp insecure temporary file handling"
-      },
-      {
-        "id": "CVE-2026-40558",
-        "pkg": "perl-base",
-        "installedVersion": "5.40.1-6",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
       },
       {
         "id": "CVE-2026-13221",
@@ -70508,6 +70524,14 @@
         "title": "perl: Perl: Incorrect regular expression matching can lead to wrong access or filtering decisions."
       },
       {
+        "id": "CVE-2026-40558",
+        "pkg": "perl-modules-5.40",
+        "installedVersion": "5.40.1-6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
+      },
+      {
         "id": "CVE-2026-48959",
         "pkg": "perl-modules-5.40",
         "installedVersion": "5.40.1-6",
@@ -70554,14 +70578,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "perl: File:: Temp insecure temporary file handling"
-      },
-      {
-        "id": "CVE-2026-40558",
-        "pkg": "perl-modules-5.40",
-        "installedVersion": "5.40.1-6",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
       },
       {
         "id": "CVE-2025-8869",

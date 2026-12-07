@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-06T08:37:47.604Z",
+  "scannedAt": "2026-12-07T09:31:09.726Z",
   "system": {
-    "total": 1648,
+    "total": 1650,
     "cves": [
       {
         "id": "CVE-2011-3374",
@@ -400,7 +400,7 @@
         "pkg": "dpkg",
         "installedVersion": "1.22.22",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "A directory traversal bug was discovered when unpacking 3.0 (quilt) so ..."
       },
       {
@@ -2012,6 +2012,22 @@
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
       },
       {
+        "id": "CVE-2026-145576",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite 3.23.0 before 3.53.2 contains a heap buffer over-read vulnerabi ..."
+      },
+      {
+        "id": "CVE-2026-145577",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
+      },
+      {
         "id": "CVE-2026-95690",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.10-1~deb13u1",
@@ -3074,6 +3090,14 @@
         "fixedVersion": "None",
         "severity": "HIGH",
         "title": "kernel: kernel: Denial of service via use-after-free in packet buffer handling"
+      },
+      {
+        "id": "CVE-2026-143240",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.118-1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Denial of Service via unthrottled TCP receive queue processing"
       },
       {
         "id": "CVE-2026-143253",
@@ -8564,14 +8588,6 @@
         "title": "kernel: kernel: Data inconsistency via improper NFS cross-directory rename synchronization"
       },
       {
-        "id": "CVE-2026-143240",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.118-1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
-      },
-      {
         "id": "CVE-2026-143241",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.118-1",
@@ -13100,6 +13116,14 @@
         "title": "perl: Perl: Arbitrary code execution via out-of-bounds memory access in regular expression engine."
       },
       {
+        "id": "CVE-2026-40558",
+        "pkg": "perl-base",
+        "installedVersion": "5.40.1-6+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
+      },
+      {
         "id": "CVE-2026-82560",
         "pkg": "perl-base",
         "installedVersion": "5.40.1-6+deb13u1",
@@ -13114,14 +13138,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "perl: File:: Temp insecure temporary file handling"
-      },
-      {
-        "id": "CVE-2026-40558",
-        "pkg": "perl-base",
-        "installedVersion": "5.40.1-6+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
       },
       {
         "id": "TEMP-0517018-A83CE6",

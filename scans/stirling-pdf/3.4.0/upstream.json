@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-06T08:37:14.731Z",
+  "scannedAt": "2026-12-07T09:30:46.653Z",
   "system": {
-    "total": 700,
+    "total": 717,
     "cves": [
       {
         "id": "CVE-2026-109518",
@@ -170,6 +170,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations"
+      },
+      {
+        "id": "CVE-2026-91094",
+        "pkg": "dpkg",
+        "installedVersion": "1.22.6ubuntu6.6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "A directory traversal bug was discovered when unpacking 3.0 (quilt) so ..."
       },
       {
         "id": "CVE-2025-15269",
@@ -2524,6 +2532,14 @@
         "title": "expat: expat: Denial of Service via duplicate XML attribute declarations"
       },
       {
+        "id": "CVE-2026-139881",
+        "pkg": "libexpat1",
+        "installedVersion": "2.6.1-2ubuntu0.6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "libexpat 2.2.3 through 2.11.0 contains an insufficient entropy vulnera ..."
+      },
+      {
         "id": "CVE-2026-77214",
         "pkg": "libexpat1",
         "installedVersion": "2.6.1-2ubuntu0.6",
@@ -2764,12 +2780,44 @@
         "title": "gdk-pixbuf: gdk-pixbuf: invalid write in JPEG ICC profile parser on error recovery"
       },
       {
+        "id": "CVE-2026-140063",
+        "pkg": "libglib2.0-0t64",
+        "installedVersion": "2.80.0-6ubuntu3.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "glib2: Authenticated DoS via pre-emptive 128MiB read-buffer allocation in GDBusWorker"
+      },
+      {
+        "id": "CVE-2026-140124",
+        "pkg": "libglib2.0-0t64",
+        "installedVersion": "2.80.0-6ubuntu3.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "glib2: Unbounded authentication line read in GDBus client enables memory exhaustion denial of service"
+      },
+      {
         "id": "CVE-2026-86469",
         "pkg": "libglib2.0-0t64",
         "installedVersion": "2.80.0-6ubuntu3.10",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "glib2: TOCTOU Symlink Race in `G_FILE_CREATE_REPLACE_DESTINATION` Fallback Path"
+      },
+      {
+        "id": "CVE-2026-140063",
+        "pkg": "libglib2.0-data",
+        "installedVersion": "2.80.0-6ubuntu3.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "glib2: Authenticated DoS via pre-emptive 128MiB read-buffer allocation in GDBusWorker"
+      },
+      {
+        "id": "CVE-2026-140124",
+        "pkg": "libglib2.0-data",
+        "installedVersion": "2.80.0-6ubuntu3.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "glib2: Unbounded authentication line read in GDBus client enables memory exhaustion denial of service"
       },
       {
         "id": "CVE-2026-86469",
@@ -3130,6 +3178,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "harfbuzz: Null Pointer Dereference in harfbuzz"
+      },
+      {
+        "id": "CVE-2026-137326",
+        "pkg": "libicu74",
+        "installedVersion": "74.2-1ubuntu3.1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ICU4C through 79.1 contains a use-after-free and double free vuln ..."
       },
       {
         "id": "CVE-2025-5222",
@@ -3644,6 +3700,14 @@
         "title": "Mbed TLS before 3.6.4 has a PEM parsing one-byte heap-based buffer und ..."
       },
       {
+        "id": "CVE-2026-115492",
+        "pkg": "libmbedcrypto7t64",
+        "installedVersion": "2.28.8-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "AES timing side channel through flash reads to ROM table"
+      },
+      {
         "id": "CVE-2026-25835",
         "pkg": "libmbedcrypto7t64",
         "installedVersion": "2.28.8-1",
@@ -4116,6 +4180,14 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
+        "id": "CVE-2026-121481",
+        "pkg": "libssl3t64",
+        "installedVersion": "3.0.13-0ubuntu3.16",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()"
+      },
+      {
         "id": "CVE-2026-121482",
         "pkg": "libssl3t64",
         "installedVersion": "3.0.13-0ubuntu3.16",
@@ -4130,6 +4202,14 @@
         "fixedVersion": "3.0.13-0ubuntu3.18",
         "severity": "MEDIUM",
         "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
+      },
+      {
+        "id": "CVE-2026-95690",
+        "pkg": "libssl3t64",
+        "installedVersion": "3.0.13-0ubuntu3.16",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "openssl: openssl: Denial of service via crafted out-of-sequence DTLS handshake fragments"
       },
       {
         "id": "CVE-2026-102010",
@@ -5004,6 +5084,30 @@
         "title": "GNOME libxml2 through 2.15.4 contains a double free vulnerability in x ..."
       },
       {
+        "id": "CVE-2026-137074",
+        "pkg": "libxml2",
+        "installedVersion": "2.9.14+dfsg-1.3ubuntu3.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "GNOME libxml2 2.12.6 through 2.15.4 contains a NULL pointer dereferenc ..."
+      },
+      {
+        "id": "CVE-2026-137075",
+        "pkg": "libxml2",
+        "installedVersion": "2.9.14+dfsg-1.3ubuntu3.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "GNOME libxml2 2.14.0 through 2.15.4 contains a missing NUL termination ..."
+      },
+      {
+        "id": "CVE-2026-137082",
+        "pkg": "libxml2",
+        "installedVersion": "2.9.14+dfsg-1.3ubuntu3.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "GNOME libxml2 through 2.15.4 contains a NULL pointer dereference vulne ..."
+      },
+      {
         "id": "CVE-2025-10911",
         "pkg": "libxslt1.1",
         "installedVersion": "1.1.39-0exp1ubuntu0.24.04.3",
@@ -5018,6 +5122,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "libxslt: libxml2: Heap Use-After-Free in libxslt caused by atype corruption in xmlAttrPtr"
+      },
+      {
+        "id": "CVE-2025-11731",
+        "pkg": "libxslt1.1",
+        "installedVersion": "1.1.39-0exp1ubuntu0.24.04.3",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "libxslt: Type Confusion in exsltFuncResultCompfunction of libxslt"
       },
       {
         "id": "CVE-2026-109088",
@@ -5252,6 +5364,14 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
+        "id": "CVE-2026-121481",
+        "pkg": "openssl",
+        "installedVersion": "3.0.13-0ubuntu3.16",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()"
+      },
+      {
         "id": "CVE-2026-121482",
         "pkg": "openssl",
         "installedVersion": "3.0.13-0ubuntu3.16",
@@ -5268,12 +5388,28 @@
         "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
       },
       {
+        "id": "CVE-2026-95690",
+        "pkg": "openssl",
+        "installedVersion": "3.0.13-0ubuntu3.16",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "openssl: openssl: Denial of service via crafted out-of-sequence DTLS handshake fragments"
+      },
+      {
         "id": "CVE-2024-56433",
         "pkg": "passwd",
         "installedVersion": "1:4.13+dfsg1-4ubuntu3.2",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "shadow-utils: Default subordinate ID configuration in /etc/login.defs could lead to compromise"
+      },
+      {
+        "id": "CVE-2026-40558",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
       },
       {
         "id": "CVE-2026-82560",
