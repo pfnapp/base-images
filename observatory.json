@@ -13,13 +13,19 @@
       "image": "library/wordpress",
       "tag_pattern": "^[0-9]+\\.[0-9]+(\\.[0-9]+)?-php8\\.3-fpm-alpine$",
       "active_versions": [
+        "7.2.0-php8.3-fpm-alpine",
         "7.1.5-php8.3-fpm-alpine",
         "7.1.4-php8.3-fpm-alpine",
         "7.1.3-php8.3-fpm-alpine",
-        "7.1.2-php8.3-fpm-alpine",
-        "7.1.1-php8.3-fpm-alpine"
+        "7.1.2-php8.3-fpm-alpine"
       ],
-      "deprecated_versions": []
+      "deprecated_versions": [
+        {
+          "tag": "7.1.1-php8.3-fpm-alpine",
+          "droppedAt": "2026-12-09",
+          "advisory": "UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 7.2.0-php8.3-fpm-alpine immediately."
+        }
+      ]
     },
     {
       "id": "uptime-kuma",
