@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-08T11:42:13.913Z",
+  "scannedAt": "2026-12-09T12:23:34.584Z",
   "system": {
-    "total": 444,
+    "total": 452,
     "cves": [
       {
         "id": "CVE-2026-54370",
@@ -508,10 +508,18 @@
         "title": "bzip2: bzip2: Denial of Service in bzip2recover via a specially crafted file"
       },
       {
+        "id": "CVE-2026-136270",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "2.41-12+deb13u6",
+        "severity": "HIGH",
+        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+      },
+      {
         "id": "CVE-2026-115819",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions"
       },
@@ -519,7 +527,7 @@
         "id": "CVE-2026-121757",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion"
       },
@@ -527,7 +535,7 @@
         "id": "CVE-2026-121758",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
@@ -535,7 +543,7 @@
         "id": "CVE-2026-124024",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ..."
       },
@@ -543,7 +551,7 @@
         "id": "CVE-2026-84243",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Arbitrary code execution via directory traversal in LANGUAGE environment variable"
       },
@@ -607,7 +615,7 @@
         "id": "CVE-2026-100290",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via memory allocation failure during regular expression processing"
       },
@@ -615,15 +623,47 @@
         "id": "CVE-2026-126765",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via double free in glob functions"
+      },
+      {
+        "id": "CVE-2026-145112",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Double free after allocation failure in regcomp and regexec]"
+      },
+      {
+        "id": "CVE-2026-146837",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[catopen: Directory traversal via the LANG environment variable]"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Potential buffer overflow in wcrtomb and wcsrtombs with the CP1255 charset]"
+      },
+      {
+        "id": "CVE-2026-136270",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "2.41-12+deb13u6",
+        "severity": "HIGH",
+        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
       },
       {
         "id": "CVE-2026-115819",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions"
       },
@@ -631,7 +671,7 @@
         "id": "CVE-2026-121757",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion"
       },
@@ -639,7 +679,7 @@
         "id": "CVE-2026-121758",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
@@ -647,7 +687,7 @@
         "id": "CVE-2026-124024",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ..."
       },
@@ -655,7 +695,7 @@
         "id": "CVE-2026-84243",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Arbitrary code execution via directory traversal in LANGUAGE environment variable"
       },
@@ -719,7 +759,7 @@
         "id": "CVE-2026-100290",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via memory allocation failure during regular expression processing"
       },
@@ -727,9 +767,33 @@
         "id": "CVE-2026-126765",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via double free in glob functions"
+      },
+      {
+        "id": "CVE-2026-145112",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Double free after allocation failure in regcomp and regexec]"
+      },
+      {
+        "id": "CVE-2026-146837",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[catopen: Directory traversal via the LANG environment variable]"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Potential buffer overflow in wcrtomb and wcsrtombs with the CP1255 charset]"
       },
       {
         "id": "CVE-2026-10536",
@@ -1372,19 +1436,11 @@
         "title": "libexpat 2.2.3 through 2.11.0 contains an insufficient entropy vulnera ..."
       },
       {
-        "id": "CVE-2026-137951",
-        "pkg": "libexpat1",
-        "installedVersion": "2.9.0-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "libexpat 2.6.0 through 2.11.0 built with XML_GE=0 and XML_UNICODE cont ..."
-      },
-      {
         "id": "CVE-2026-141595",
         "pkg": "libexpat1",
         "installedVersion": "2.9.0-1~deb13u1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "libexpat through 2.11.0 contains a denial of service vulnerability in  ..."
       },
       {
@@ -1392,8 +1448,16 @@
         "pkg": "libexpat1",
         "installedVersion": "2.9.0-1~deb13u1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "libexpat through 2.11.0 contains a NULL pointer dereference vulnerabil ..."
+      },
+      {
+        "id": "CVE-2026-137951",
+        "pkg": "libexpat1",
+        "installedVersion": "2.9.0-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "libexpat 2.6.0 through 2.11.0 built with XML_GE=0 and XML_UNICODE cont ..."
       },
       {
         "id": "CVE-2026-102010",
@@ -3558,7 +3622,7 @@
     ]
   },
   "app": {
-    "total": 65,
+    "total": 69,
     "cves": [
       {
         "id": "CVE-2026-126210",
@@ -3737,6 +3801,38 @@
         "title": "minimatch is a minimal matching utility for converting glob expression ..."
       },
       {
+        "id": "CVE-2026-140118",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140118",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140119",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140119",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
         "id": "CVE-2026-140229",
         "pkg": "tar",
         "installedVersion": "7.5.22",
@@ -3758,7 +3854,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path"
       },
       {
         "id": "CVE-2026-140230",
@@ -3766,7 +3862,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path"
       },
       {
         "id": "CVE-2026-140231",

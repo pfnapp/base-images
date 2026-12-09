@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-08T11:46:06.762Z",
+  "scannedAt": "2026-12-09T12:26:40.044Z",
   "system": {
-    "total": 1611,
+    "total": 1628,
     "cves": [
       {
         "id": "CVE-2001-1534",
@@ -3268,10 +3268,18 @@
         "title": "bzip2: bzip2: Denial of Service in bzip2recover via a specially crafted file"
       },
       {
+        "id": "CVE-2026-136270",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "2.41-12+deb13u6",
+        "severity": "HIGH",
+        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+      },
+      {
         "id": "CVE-2026-115819",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions"
       },
@@ -3279,7 +3287,7 @@
         "id": "CVE-2026-121757",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion"
       },
@@ -3287,7 +3295,7 @@
         "id": "CVE-2026-121758",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
@@ -3295,7 +3303,7 @@
         "id": "CVE-2026-124024",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ..."
       },
@@ -3303,7 +3311,7 @@
         "id": "CVE-2026-84243",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Arbitrary code execution via directory traversal in LANGUAGE environment variable"
       },
@@ -3367,7 +3375,7 @@
         "id": "CVE-2026-100290",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via memory allocation failure during regular expression processing"
       },
@@ -3375,15 +3383,47 @@
         "id": "CVE-2026-126765",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via double free in glob functions"
+      },
+      {
+        "id": "CVE-2026-145112",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Double free after allocation failure in regcomp and regexec]"
+      },
+      {
+        "id": "CVE-2026-146837",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[catopen: Directory traversal via the LANG environment variable]"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Potential buffer overflow in wcrtomb and wcsrtombs with the CP1255 charset]"
+      },
+      {
+        "id": "CVE-2026-136270",
+        "pkg": "libc-dev-bin",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "2.41-12+deb13u6",
+        "severity": "HIGH",
+        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
       },
       {
         "id": "CVE-2026-115819",
         "pkg": "libc-dev-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions"
       },
@@ -3391,7 +3431,7 @@
         "id": "CVE-2026-121757",
         "pkg": "libc-dev-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion"
       },
@@ -3399,7 +3439,7 @@
         "id": "CVE-2026-121758",
         "pkg": "libc-dev-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
@@ -3407,7 +3447,7 @@
         "id": "CVE-2026-124024",
         "pkg": "libc-dev-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ..."
       },
@@ -3415,7 +3455,7 @@
         "id": "CVE-2026-84243",
         "pkg": "libc-dev-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Arbitrary code execution via directory traversal in LANGUAGE environment variable"
       },
@@ -3479,7 +3519,7 @@
         "id": "CVE-2026-100290",
         "pkg": "libc-dev-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via memory allocation failure during regular expression processing"
       },
@@ -3487,15 +3527,47 @@
         "id": "CVE-2026-126765",
         "pkg": "libc-dev-bin",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via double free in glob functions"
+      },
+      {
+        "id": "CVE-2026-145112",
+        "pkg": "libc-dev-bin",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Double free after allocation failure in regcomp and regexec]"
+      },
+      {
+        "id": "CVE-2026-146837",
+        "pkg": "libc-dev-bin",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[catopen: Directory traversal via the LANG environment variable]"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "pkg": "libc-dev-bin",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Potential buffer overflow in wcrtomb and wcsrtombs with the CP1255 charset]"
+      },
+      {
+        "id": "CVE-2026-136270",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "2.41-12+deb13u6",
+        "severity": "HIGH",
+        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
       },
       {
         "id": "CVE-2026-115819",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions"
       },
@@ -3503,7 +3575,7 @@
         "id": "CVE-2026-121757",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion"
       },
@@ -3511,7 +3583,7 @@
         "id": "CVE-2026-121758",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
@@ -3519,7 +3591,7 @@
         "id": "CVE-2026-124024",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ..."
       },
@@ -3527,7 +3599,7 @@
         "id": "CVE-2026-84243",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Arbitrary code execution via directory traversal in LANGUAGE environment variable"
       },
@@ -3591,7 +3663,7 @@
         "id": "CVE-2026-100290",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via memory allocation failure during regular expression processing"
       },
@@ -3599,15 +3671,47 @@
         "id": "CVE-2026-126765",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via double free in glob functions"
+      },
+      {
+        "id": "CVE-2026-145112",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Double free after allocation failure in regcomp and regexec]"
+      },
+      {
+        "id": "CVE-2026-146837",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[catopen: Directory traversal via the LANG environment variable]"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Potential buffer overflow in wcrtomb and wcsrtombs with the CP1255 charset]"
+      },
+      {
+        "id": "CVE-2026-136270",
+        "pkg": "libc6-dev",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "2.41-12+deb13u6",
+        "severity": "HIGH",
+        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
       },
       {
         "id": "CVE-2026-115819",
         "pkg": "libc6-dev",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions"
       },
@@ -3615,7 +3719,7 @@
         "id": "CVE-2026-121757",
         "pkg": "libc6-dev",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion"
       },
@@ -3623,7 +3727,7 @@
         "id": "CVE-2026-121758",
         "pkg": "libc6-dev",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
@@ -3631,7 +3735,7 @@
         "id": "CVE-2026-124024",
         "pkg": "libc6-dev",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ..."
       },
@@ -3639,7 +3743,7 @@
         "id": "CVE-2026-84243",
         "pkg": "libc6-dev",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Arbitrary code execution via directory traversal in LANGUAGE environment variable"
       },
@@ -3703,7 +3807,7 @@
         "id": "CVE-2026-100290",
         "pkg": "libc6-dev",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via memory allocation failure during regular expression processing"
       },
@@ -3711,9 +3815,33 @@
         "id": "CVE-2026-126765",
         "pkg": "libc6-dev",
         "installedVersion": "2.41-12+deb13u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.41-12+deb13u6",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via double free in glob functions"
+      },
+      {
+        "id": "CVE-2026-145112",
+        "pkg": "libc6-dev",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Double free after allocation failure in regcomp and regexec]"
+      },
+      {
+        "id": "CVE-2026-146837",
+        "pkg": "libc6-dev",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[catopen: Directory traversal via the LANG environment variable]"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "pkg": "libc6-dev",
+        "installedVersion": "2.41-12+deb13u5",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Potential buffer overflow in wcrtomb and wcsrtombs with the CP1255 charset]"
       },
       {
         "id": "CVE-2026-102010",
@@ -5236,19 +5364,11 @@
         "title": "libexpat 2.2.3 through 2.11.0 contains an insufficient entropy vulnera ..."
       },
       {
-        "id": "CVE-2026-137951",
-        "pkg": "libexpat1",
-        "installedVersion": "2.9.0-1~deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "libexpat 2.6.0 through 2.11.0 built with XML_GE=0 and XML_UNICODE cont ..."
-      },
-      {
         "id": "CVE-2026-141595",
         "pkg": "libexpat1",
         "installedVersion": "2.9.0-1~deb13u1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "libexpat through 2.11.0 contains a denial of service vulnerability in  ..."
       },
       {
@@ -5256,8 +5376,16 @@
         "pkg": "libexpat1",
         "installedVersion": "2.9.0-1~deb13u1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "libexpat through 2.11.0 contains a NULL pointer dereference vulnerabil ..."
+      },
+      {
+        "id": "CVE-2026-137951",
+        "pkg": "libexpat1",
+        "installedVersion": "2.9.0-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "libexpat 2.6.0 through 2.11.0 built with XML_GE=0 and XML_UNICODE cont ..."
       },
       {
         "id": "CVE-2026-102010",
@@ -8356,6 +8484,78 @@
         "title": "kernel: kernel: Privilege escalation via unchecked RX buffer length in virtio_net"
       },
       {
+        "id": "CVE-2026-143467",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Memory corruption via out-of-bounds write in vhost subsystem"
+      },
+      {
+        "id": "CVE-2026-143470",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Denial of Service via recursive connection expiration in IPVS"
+      },
+      {
+        "id": "CVE-2026-143471",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Denial of service in IPVS via race condition during connection deletion"
+      },
+      {
+        "id": "CVE-2026-143483",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Use-after-free via race condition in ALSA timer subsystem"
+      },
+      {
+        "id": "CVE-2026-143506",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Use-after-free vulnerability via invalid SMB write response length"
+      },
+      {
+        "id": "CVE-2026-143579",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Denial of Service via out-of-bounds read in IPv6 extension header handling"
+      },
+      {
+        "id": "CVE-2026-143633",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Memory corruption via missing backup buffer size validation in vmwgfx driver"
+      },
+      {
+        "id": "CVE-2026-143661",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Use-after-free vulnerability in DRM GPU scheduler via race condition during entity teardown"
+      },
+      {
+        "id": "CVE-2026-143763",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Denial of Service via use-after-free in Bluetooth subsystem"
+      },
+      {
         "id": "CVE-2026-23102",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
@@ -9338,6 +9538,390 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via recursive locking in eBPF hash maps"
+      },
+      {
+        "id": "CVE-2026-143472",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via improper queue state reset in i40e driver"
+      },
+      {
+        "id": "CVE-2026-143484",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via race condition in ALSA USB audio driver"
+      },
+      {
+        "id": "CVE-2026-143490",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: vhost: Denial of Service via missing batch size validation"
+      },
+      {
+        "id": "CVE-2026-143502",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via race condition in SMB persistent handle unmount handling"
+      },
+      {
+        "id": "CVE-2026-143503",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via race condition during SMB file system unmount"
+      },
+      {
+        "id": "CVE-2026-143504",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Data tampering via unvalidated SMB2 response signatures"
+      },
+      {
+        "id": "CVE-2026-143505",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Data integrity violation via improper SMB read signature verification"
+      },
+      {
+        "id": "CVE-2026-143510",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: information disclosure via unzeroed transfer buffer in NVMe target log page handlers"
+      },
+      {
+        "id": "CVE-2026-143521",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Malformed packet processing in stmmac driver via improper frame descriptor handling"
+      },
+      {
+        "id": "CVE-2026-143530",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: denial of service via userfaultfd state inconsistency during process fork"
+      },
+      {
+        "id": "CVE-2026-143545",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via race condition in RISC-V signal handling"
+      },
+      {
+        "id": "CVE-2026-143546",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: Kernel: Memory corruption in RISC-V architecture via improper device tree memory reservation"
+      },
+      {
+        "id": "CVE-2026-143560",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via improper userfaultfd cleanup on unmap failure"
+      },
+      {
+        "id": "CVE-2026-143574",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via premature destination structure reuse in IPVS"
+      },
+      {
+        "id": "CVE-2026-143576",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Connection state disruption via improper client port lookup in IPVS"
+      },
+      {
+        "id": "CVE-2026-143594",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via page reference counter overflow in gve driver"
+      },
+      {
+        "id": "CVE-2026-143599",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via lock inversion in Mellanox BlueField-2 GPIO driver"
+      },
+      {
+        "id": "CVE-2026-143612",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via inefficient process iteration in function-graph tracer"
+      },
+      {
+        "id": "CVE-2026-143614",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via out-of-bounds read in restricted DMA pool"
+      },
+      {
+        "id": "CVE-2026-143618",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via race condition in cpufreq policy processing"
+      },
+      {
+        "id": "CVE-2026-143641",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via invalid context execution in vc4 driver"
+      },
+      {
+        "id": "CVE-2026-143643",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via use-after-free in VC4 DRM driver"
+      },
+      {
+        "id": "CVE-2026-143650",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: drm/amdkfd: Denial of service via improper buffer reference management during queue restore"
+      },
+      {
+        "id": "CVE-2026-143652",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: Kernel: Denial of Service via improper error handling during AMD GPU driver initialization"
+      },
+      {
+        "id": "CVE-2026-143655",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via improper TLB invalidation fence handling in amdgpu"
+      },
+      {
+        "id": "CVE-2026-143660",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via unvalidated handle counts in DRM syncobj"
+      },
+      {
+        "id": "CVE-2026-143676",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via improper TCP memory accounting in MSG_ZEROCOPY"
+      },
+      {
+        "id": "CVE-2026-143679",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via BPF sockmap stream parser desynchronization"
+      },
+      {
+        "id": "CVE-2026-143683",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Out-of-bounds memory read via improper BPF XDP dynamic pointer handling"
+      },
+      {
+        "id": "CVE-2026-143686",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via improper shadow call stack pointer management in ARM64 BPF exception handling"
+      },
+      {
+        "id": "CVE-2026-143697",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Privilege escalation via unvalidated program attach types in eBPF cgroup links"
+      },
+      {
+        "id": "CVE-2026-143699",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via eBPF verifier NULL pointer dereference in tracepoint handling"
+      },
+      {
+        "id": "CVE-2026-143700",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via missing type validation in eBPF struct_ops maps"
+      },
+      {
+        "id": "CVE-2026-143701",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via invalid memory access in eBPF tail calls"
+      },
+      {
+        "id": "CVE-2026-143702",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Security bypass in eBPF subsystem via tail call hook context mismatch"
+      },
+      {
+        "id": "CVE-2026-143703",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: Kernel: Denial of Service via improper eBPF target hook verification"
+      },
+      {
+        "id": "CVE-2026-143715",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Network traffic misdirection via uncleared B53 switch table state"
+      },
+      {
+        "id": "CVE-2026-143716",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via stale EFI configuration tables during kexec boot"
+      },
+      {
+        "id": "CVE-2026-143720",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via double space release in Btrfs"
+      },
+      {
+        "id": "CVE-2026-143721",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via race condition in Btrfs zstd workspace cleanup"
+      },
+      {
+        "id": "CVE-2026-143752",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Information disclosure via uninitialized memory in IPv6 SYN cookie handling"
+      },
+      {
+        "id": "CVE-2026-143753",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Data corruption via improper packet merging in mlx5e kTLS offload"
+      },
+      {
+        "id": "CVE-2026-143759",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via integer overflow in AF_XDP checksum calculation"
+      },
+      {
+        "id": "CVE-2026-143775",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via s390 certificate store use-after-free"
+      },
+      {
+        "id": "CVE-2026-143783",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via improper transaction identifier handling in Bluetooth L2CAP"
+      },
+      {
+        "id": "CVE-2026-143784",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via race condition in Bluetooth L2CAP credit handling"
+      },
+      {
+        "id": "CVE-2026-145909",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via infinite retry loop in SMB client"
+      },
+      {
+        "id": "CVE-2026-145915",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Privilege escalation via sched_ext BPF iterator verifier bypass"
       },
       {
         "id": "CVE-2026-23152",
@@ -11180,6 +11764,110 @@
         "title": "kernel: kernel: Denial of Service via improper block queue state reset"
       },
       {
+        "id": "CVE-2026-143566",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: kernel: Unauthorized file modification via write-sealing race condition in memfd"
+      },
+      {
+        "id": "CVE-2026-143605",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: kernel: Information disclosure in FUSE via improper clearing of cached data during extending writes"
+      },
+      {
+        "id": "CVE-2026-143616",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: kernel: Denial of service via memory leak in DMA pool expansion"
+      },
+      {
+        "id": "CVE-2026-143626",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: kernel: Denial of Service in AMD ACP driver via incorrect buffer calculation during resume"
+      },
+      {
+        "id": "CVE-2026-143640",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: kernel: denial of service via resource leakage in DRM VC4 driver"
+      },
+      {
+        "id": "CVE-2026-143653",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: kernel: Denial of Service via memory leak in AMD GPU driver"
+      },
+      {
+        "id": "CVE-2026-143664",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: kernel: Denial of Service via improper task priority evaluation in CPU scheduler"
+      },
+      {
+        "id": "CVE-2026-143687",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: kernel: Information disclosure via missing capability check in BPF socket storage dump"
+      },
+      {
+        "id": "CVE-2026-143689",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: Kernel: information disclosure via improper privilege check on pinned eBPF maps"
+      },
+      {
+        "id": "CVE-2026-143692",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: kernel: Information disclosure via improper eBPF variable access controls"
+      },
+      {
+        "id": "CVE-2026-143738",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: kernel: Denial of service via resource leak in MediaTek UFS driver"
+      },
+      {
+        "id": "CVE-2026-143745",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: kernel: Denial of Service via improper locking in packet socket block retirement"
+      },
+      {
+        "id": "CVE-2026-143766",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "kernel: kernel: Denial of service via race condition in Bluetooth debugfs interface"
+      },
+      {
         "id": "CVE-2026-31536",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
@@ -11402,566 +12090,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "[Kernel: Unprivileged user can freeze journald]"
-      },
-      {
-        "id": "CVE-2026-143467",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  v ..."
-      },
-      {
-        "id": "CVE-2026-143470",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
-      },
-      {
-        "id": "CVE-2026-143471",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
-      },
-      {
-        "id": "CVE-2026-143472",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
-      },
-      {
-        "id": "CVE-2026-143483",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  A ..."
-      },
-      {
-        "id": "CVE-2026-143484",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  A ..."
-      },
-      {
-        "id": "CVE-2026-143490",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  v ..."
-      },
-      {
-        "id": "CVE-2026-143502",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
-      },
-      {
-        "id": "CVE-2026-143503",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
-      },
-      {
-        "id": "CVE-2026-143504",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
-      },
-      {
-        "id": "CVE-2026-143505",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
-      },
-      {
-        "id": "CVE-2026-143506",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
-      },
-      {
-        "id": "CVE-2026-143510",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
-      },
-      {
-        "id": "CVE-2026-143521",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
-      },
-      {
-        "id": "CVE-2026-143530",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
-      },
-      {
-        "id": "CVE-2026-143545",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  r ..."
-      },
-      {
-        "id": "CVE-2026-143546",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  r ..."
-      },
-      {
-        "id": "CVE-2026-143560",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
-      },
-      {
-        "id": "CVE-2026-143566",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
-      },
-      {
-        "id": "CVE-2026-143574",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
-      },
-      {
-        "id": "CVE-2026-143576",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
-      },
-      {
-        "id": "CVE-2026-143579",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
-      },
-      {
-        "id": "CVE-2026-143594",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
-      },
-      {
-        "id": "CVE-2026-143599",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
-      },
-      {
-        "id": "CVE-2026-143605",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  f ..."
-      },
-      {
-        "id": "CVE-2026-143612",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  f ..."
-      },
-      {
-        "id": "CVE-2026-143614",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
-        "id": "CVE-2026-143616",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
-        "id": "CVE-2026-143618",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
-      },
-      {
-        "id": "CVE-2026-143626",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  A ..."
-      },
-      {
-        "id": "CVE-2026-143633",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
-        "id": "CVE-2026-143640",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
-        "id": "CVE-2026-143641",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
-        "id": "CVE-2026-143643",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
-        "id": "CVE-2026-143650",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
-        "id": "CVE-2026-143652",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
-        "id": "CVE-2026-143653",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
-        "id": "CVE-2026-143655",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
-        "id": "CVE-2026-143660",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
-        "id": "CVE-2026-143661",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
-        "id": "CVE-2026-143664",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
-      },
-      {
-        "id": "CVE-2026-143676",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
-      },
-      {
-        "id": "CVE-2026-143679",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143683",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143686",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143687",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143689",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143692",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143697",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143699",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143700",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143701",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143702",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143703",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143715",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
-      },
-      {
-        "id": "CVE-2026-143716",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
-      },
-      {
-        "id": "CVE-2026-143720",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143721",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-      },
-      {
-        "id": "CVE-2026-143738",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
-      },
-      {
-        "id": "CVE-2026-143745",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  a ..."
-      },
-      {
-        "id": "CVE-2026-143752",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
-      },
-      {
-        "id": "CVE-2026-143753",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
-      },
-      {
-        "id": "CVE-2026-143759",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
-      },
-      {
-        "id": "CVE-2026-143763",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
-      },
-      {
-        "id": "CVE-2026-143766",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
-      },
-      {
-        "id": "CVE-2026-143775",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
-      },
-      {
-        "id": "CVE-2026-143783",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
-      },
-      {
-        "id": "CVE-2026-143784",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
-      },
-      {
-        "id": "CVE-2026-145909",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
-      },
-      {
-        "id": "CVE-2026-145915",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
       },
       {
         "id": "CVE-2026-3184",
@@ -12242,6 +12370,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "pip: pip: Information disclosure via path traversal when installing crafted wheel archives"
+      },
+      {
+        "id": "CVE-2026-145817",
+        "pkg": "python3-setuptools-whl",
+        "installedVersion": "78.1.1-0.1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Setuptools through 84.2.1 contains an exclusion bypass vulnerability i ..."
       },
       {
         "id": "CVE-2026-115791",
@@ -12894,7 +13030,7 @@
     ]
   },
   "app": {
-    "total": 23,
+    "total": 25,
     "cves": [
       {
         "id": "CVE-2026-118764",
@@ -12913,6 +13049,22 @@
         "title": "minimatch is a minimal matching utility for converting glob expression ..."
       },
       {
+        "id": "CVE-2026-140118",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-140119",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "HIGH",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
         "id": "CVE-2026-140229",
         "pkg": "tar",
         "installedVersion": "7.5.22",
@@ -12926,7 +13078,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path"
       },
       {
         "id": "CVE-2026-140231",

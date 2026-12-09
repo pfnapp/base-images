@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-08T11:47:38.592Z",
+  "scannedAt": "2026-12-09T12:28:12.737Z",
   "system": {
-    "total": 415,
+    "total": 423,
     "cves": [
       {
         "id": "CVE-2011-3374",
@@ -23,7 +23,7 @@
         "id": "CVE-2026-13595",
         "pkg": "bsdutils",
         "installedVersion": "1:2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: util-linux: heap use-after-free in libblkid nested partition probing"
       },
@@ -31,7 +31,7 @@
         "id": "CVE-2026-27456",
         "pkg": "bsdutils",
         "installedVersion": "1:2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: TOCTOU in the mount program when setting up loop devices"
       },
@@ -527,7 +527,7 @@
         "id": "CVE-2026-13595",
         "pkg": "libblkid1",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: util-linux: heap use-after-free in libblkid nested partition probing"
       },
@@ -535,7 +535,7 @@
         "id": "CVE-2026-27456",
         "pkg": "libblkid1",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: TOCTOU in the mount program when setting up loop devices"
       },
@@ -572,10 +572,18 @@
         "title": "bzip2: bzip2: Denial of Service in bzip2recover via a specially crafted file"
       },
       {
+        "id": "CVE-2026-136270",
+        "pkg": "libc-bin",
+        "installedVersion": "2.36-9+deb12u14",
+        "fixedVersion": "2.36-9+deb12u15",
+        "severity": "HIGH",
+        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+      },
+      {
         "id": "CVE-2026-115819",
         "pkg": "libc-bin",
         "installedVersion": "2.36-9+deb12u14",
-        "fixedVersion": "None",
+        "fixedVersion": "2.36-9+deb12u15",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions"
       },
@@ -591,7 +599,7 @@
         "id": "CVE-2026-121758",
         "pkg": "libc-bin",
         "installedVersion": "2.36-9+deb12u14",
-        "fixedVersion": "None",
+        "fixedVersion": "2.36-9+deb12u15",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
@@ -799,7 +807,7 @@
         "id": "CVE-2026-126765",
         "pkg": "libc-bin",
         "installedVersion": "2.36-9+deb12u14",
-        "fixedVersion": "None",
+        "fixedVersion": "2.36-9+deb12u15",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via double free in glob functions"
       },
@@ -812,10 +820,42 @@
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in strncasecmp"
       },
       {
+        "id": "CVE-2026-145112",
+        "pkg": "libc-bin",
+        "installedVersion": "2.36-9+deb12u14",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Double free after allocation failure in regcomp and regexec]"
+      },
+      {
+        "id": "CVE-2026-146837",
+        "pkg": "libc-bin",
+        "installedVersion": "2.36-9+deb12u14",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[catopen: Directory traversal via the LANG environment variable]"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "pkg": "libc-bin",
+        "installedVersion": "2.36-9+deb12u14",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Potential buffer overflow in wcrtomb and wcsrtombs with the CP1255 charset]"
+      },
+      {
+        "id": "CVE-2026-136270",
+        "pkg": "libc6",
+        "installedVersion": "2.36-9+deb12u14",
+        "fixedVersion": "2.36-9+deb12u15",
+        "severity": "HIGH",
+        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+      },
+      {
         "id": "CVE-2026-115819",
         "pkg": "libc6",
         "installedVersion": "2.36-9+deb12u14",
-        "fixedVersion": "None",
+        "fixedVersion": "2.36-9+deb12u15",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions"
       },
@@ -831,7 +871,7 @@
         "id": "CVE-2026-121758",
         "pkg": "libc6",
         "installedVersion": "2.36-9+deb12u14",
-        "fixedVersion": "None",
+        "fixedVersion": "2.36-9+deb12u15",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
       },
@@ -1039,7 +1079,7 @@
         "id": "CVE-2026-126765",
         "pkg": "libc6",
         "installedVersion": "2.36-9+deb12u14",
-        "fixedVersion": "None",
+        "fixedVersion": "2.36-9+deb12u15",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via double free in glob functions"
       },
@@ -1050,6 +1090,30 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in strncasecmp"
+      },
+      {
+        "id": "CVE-2026-145112",
+        "pkg": "libc6",
+        "installedVersion": "2.36-9+deb12u14",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Double free after allocation failure in regcomp and regexec]"
+      },
+      {
+        "id": "CVE-2026-146837",
+        "pkg": "libc6",
+        "installedVersion": "2.36-9+deb12u14",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[catopen: Directory traversal via the LANG environment variable]"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "pkg": "libc6",
+        "installedVersion": "2.36-9+deb12u14",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Potential buffer overflow in wcrtomb and wcsrtombs with the CP1255 charset]"
       },
       {
         "id": "CVE-2026-10536",
@@ -2263,7 +2327,7 @@
         "id": "CVE-2026-13595",
         "pkg": "libmount1",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: util-linux: heap use-after-free in libblkid nested partition probing"
       },
@@ -2271,7 +2335,7 @@
         "id": "CVE-2026-27456",
         "pkg": "libmount1",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: TOCTOU in the mount program when setting up loop devices"
       },
@@ -2511,7 +2575,7 @@
         "id": "CVE-2026-13595",
         "pkg": "libsmartcols1",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: util-linux: heap use-after-free in libblkid nested partition probing"
       },
@@ -2519,7 +2583,7 @@
         "id": "CVE-2026-27456",
         "pkg": "libsmartcols1",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: TOCTOU in the mount program when setting up loop devices"
       },
@@ -2943,7 +3007,7 @@
         "id": "CVE-2026-13595",
         "pkg": "libuuid1",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: util-linux: heap use-after-free in libblkid nested partition probing"
       },
@@ -2951,7 +3015,7 @@
         "id": "CVE-2026-27456",
         "pkg": "libuuid1",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: TOCTOU in the mount program when setting up loop devices"
       },
@@ -3007,7 +3071,7 @@
         "id": "CVE-2026-13595",
         "pkg": "mount",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: util-linux: heap use-after-free in libblkid nested partition probing"
       },
@@ -3015,7 +3079,7 @@
         "id": "CVE-2026-27456",
         "pkg": "mount",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: TOCTOU in the mount program when setting up loop devices"
       },
@@ -3247,7 +3311,7 @@
         "id": "CVE-2026-13595",
         "pkg": "util-linux",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: util-linux: heap use-after-free in libblkid nested partition probing"
       },
@@ -3255,7 +3319,7 @@
         "id": "CVE-2026-27456",
         "pkg": "util-linux",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: TOCTOU in the mount program when setting up loop devices"
       },
@@ -3287,7 +3351,7 @@
         "id": "CVE-2026-13595",
         "pkg": "util-linux-extra",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: util-linux: heap use-after-free in libblkid nested partition probing"
       },
@@ -3295,7 +3359,7 @@
         "id": "CVE-2026-27456",
         "pkg": "util-linux-extra",
         "installedVersion": "2.38.1-5+deb12u3",
-        "fixedVersion": "None",
+        "fixedVersion": "2.38.1-5+deb12u4",
         "severity": "MEDIUM",
         "title": "util-linux: TOCTOU in the mount program when setting up loop devices"
       },

@@ -1,11 +1,11 @@
 {
-  "scannedAt": "2026-12-08T11:47:42.333Z",
+  "scannedAt": "2026-12-09T12:28:16.526Z",
   "system": {
     "total": 0,
     "cves": []
   },
   "app": {
-    "total": 99,
+    "total": 153,
     "cves": [
       {
         "id": "CVE-2026-56866",
@@ -96,92 +96,52 @@
         "title": "os: golang: golang: Directory traversal via Windows junction handling"
       },
       {
-        "id": "CVE-2026-56866",
+        "id": "CVE-2026-97044",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: golang: Cross-user response poisoning via desynchronized HTTP CONNECT connections"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU consumption in IDNA processing in net/http"
       },
       {
-        "id": "CVE-2026-78659",
+        "id": "CVE-2026-97047",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang.org/x/net/http2: golang: net/http: Denial of Service via HTTP/2 trailer header memory exhaustion"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil"
       },
       {
-        "id": "CVE-2026-78660",
+        "id": "CVE-2026-97048",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: golang.org/x/net/http2: net/http: HTTP response smuggling via malformed HTTP/2 framing headers"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart"
       },
       {
-        "id": "CVE-2026-78663",
+        "id": "CVE-2026-97049",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: golang: flow control limit bypass via double refund in HTTP/2 server"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Small field names can pin large Content-Disposition headers in memory in mime/multipart"
       },
       {
-        "id": "CVE-2026-94439",
+        "id": "CVE-2026-97050",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: net/http: HTTP request smuggling via improper handling of HTTP/1 CONNECT responses"
+        "fixedVersion": "1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive memory consumption from unused JSON errors in decoding in encoding/json"
       },
       {
-        "id": "CVE-2026-94440",
+        "id": "CVE-2026-97053",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing"
-      },
-      {
-        "id": "CVE-2026-94448",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "html/template: golang: golang: cross-site scripting via consecutive expressions in JavaScript template literals"
-      },
-      {
-        "id": "CVE-2026-97030",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "html/template: golang: html/template: Cross-site scripting via improper escaping of yield keyword"
-      },
-      {
-        "id": "CVE-2026-97032",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: net/http: Denial of Service via concurrent HPACK encoder modification"
-      },
-      {
-        "id": "CVE-2026-97054",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.11, 1.27.4",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests"
-      },
-      {
-        "id": "CVE-2026-56857",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "LOW",
-        "title": "os: golang: golang: Directory traversal via Windows junction handling"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http"
       },
       {
         "id": "CVE-2026-56866",
@@ -272,92 +232,52 @@
         "title": "os: golang: golang: Directory traversal via Windows junction handling"
       },
       {
-        "id": "CVE-2026-56866",
+        "id": "CVE-2026-97044",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: golang: Cross-user response poisoning via desynchronized HTTP CONNECT connections"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU consumption in IDNA processing in net/http"
       },
       {
-        "id": "CVE-2026-78659",
+        "id": "CVE-2026-97047",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang.org/x/net/http2: golang: net/http: Denial of Service via HTTP/2 trailer header memory exhaustion"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil"
       },
       {
-        "id": "CVE-2026-78660",
+        "id": "CVE-2026-97048",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: golang.org/x/net/http2: net/http: HTTP response smuggling via malformed HTTP/2 framing headers"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart"
       },
       {
-        "id": "CVE-2026-78663",
+        "id": "CVE-2026-97049",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: golang: flow control limit bypass via double refund in HTTP/2 server"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Small field names can pin large Content-Disposition headers in memory in mime/multipart"
       },
       {
-        "id": "CVE-2026-94439",
+        "id": "CVE-2026-97050",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: net/http: HTTP request smuggling via improper handling of HTTP/1 CONNECT responses"
+        "fixedVersion": "1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive memory consumption from unused JSON errors in decoding in encoding/json"
       },
       {
-        "id": "CVE-2026-94440",
+        "id": "CVE-2026-97053",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing"
-      },
-      {
-        "id": "CVE-2026-94448",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "html/template: golang: golang: cross-site scripting via consecutive expressions in JavaScript template literals"
-      },
-      {
-        "id": "CVE-2026-97030",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "html/template: golang: html/template: Cross-site scripting via improper escaping of yield keyword"
-      },
-      {
-        "id": "CVE-2026-97032",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: net/http: Denial of Service via concurrent HPACK encoder modification"
-      },
-      {
-        "id": "CVE-2026-97054",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.11, 1.27.4",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests"
-      },
-      {
-        "id": "CVE-2026-56857",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "LOW",
-        "title": "os: golang: golang: Directory traversal via Windows junction handling"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http"
       },
       {
         "id": "CVE-2026-56866",
@@ -448,92 +368,52 @@
         "title": "os: golang: golang: Directory traversal via Windows junction handling"
       },
       {
-        "id": "CVE-2026-56866",
+        "id": "CVE-2026-97044",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: golang: Cross-user response poisoning via desynchronized HTTP CONNECT connections"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU consumption in IDNA processing in net/http"
       },
       {
-        "id": "CVE-2026-78659",
+        "id": "CVE-2026-97047",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang.org/x/net/http2: golang: net/http: Denial of Service via HTTP/2 trailer header memory exhaustion"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil"
       },
       {
-        "id": "CVE-2026-78660",
+        "id": "CVE-2026-97048",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: golang.org/x/net/http2: net/http: HTTP response smuggling via malformed HTTP/2 framing headers"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart"
       },
       {
-        "id": "CVE-2026-78663",
+        "id": "CVE-2026-97049",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: golang: flow control limit bypass via double refund in HTTP/2 server"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Small field names can pin large Content-Disposition headers in memory in mime/multipart"
       },
       {
-        "id": "CVE-2026-94439",
+        "id": "CVE-2026-97050",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: net/http: HTTP request smuggling via improper handling of HTTP/1 CONNECT responses"
+        "fixedVersion": "1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive memory consumption from unused JSON errors in decoding in encoding/json"
       },
       {
-        "id": "CVE-2026-94440",
+        "id": "CVE-2026-97053",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing"
-      },
-      {
-        "id": "CVE-2026-94448",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "html/template: golang: golang: cross-site scripting via consecutive expressions in JavaScript template literals"
-      },
-      {
-        "id": "CVE-2026-97030",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "html/template: golang: html/template: Cross-site scripting via improper escaping of yield keyword"
-      },
-      {
-        "id": "CVE-2026-97032",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: net/http: Denial of Service via concurrent HPACK encoder modification"
-      },
-      {
-        "id": "CVE-2026-97054",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.11, 1.27.4",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests"
-      },
-      {
-        "id": "CVE-2026-56857",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "LOW",
-        "title": "os: golang: golang: Directory traversal via Windows junction handling"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http"
       },
       {
         "id": "CVE-2026-56866",
@@ -624,92 +504,52 @@
         "title": "os: golang: golang: Directory traversal via Windows junction handling"
       },
       {
-        "id": "CVE-2026-56866",
+        "id": "CVE-2026-97044",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: golang: Cross-user response poisoning via desynchronized HTTP CONNECT connections"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU consumption in IDNA processing in net/http"
       },
       {
-        "id": "CVE-2026-78659",
+        "id": "CVE-2026-97047",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang.org/x/net/http2: golang: net/http: Denial of Service via HTTP/2 trailer header memory exhaustion"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil"
       },
       {
-        "id": "CVE-2026-78660",
+        "id": "CVE-2026-97048",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: golang.org/x/net/http2: net/http: HTTP response smuggling via malformed HTTP/2 framing headers"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart"
       },
       {
-        "id": "CVE-2026-78663",
+        "id": "CVE-2026-97049",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: golang: flow control limit bypass via double refund in HTTP/2 server"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Small field names can pin large Content-Disposition headers in memory in mime/multipart"
       },
       {
-        "id": "CVE-2026-94439",
+        "id": "CVE-2026-97050",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: net/http: HTTP request smuggling via improper handling of HTTP/1 CONNECT responses"
+        "fixedVersion": "1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive memory consumption from unused JSON errors in decoding in encoding/json"
       },
       {
-        "id": "CVE-2026-94440",
+        "id": "CVE-2026-97053",
         "pkg": "stdlib",
         "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing"
-      },
-      {
-        "id": "CVE-2026-94448",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "html/template: golang: golang: cross-site scripting via consecutive expressions in JavaScript template literals"
-      },
-      {
-        "id": "CVE-2026-97030",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "html/template: golang: html/template: Cross-site scripting via improper escaping of yield keyword"
-      },
-      {
-        "id": "CVE-2026-97032",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "MEDIUM",
-        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: net/http: Denial of Service via concurrent HPACK encoder modification"
-      },
-      {
-        "id": "CVE-2026-97054",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.11, 1.27.4",
-        "severity": "MEDIUM",
-        "title": "net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests"
-      },
-      {
-        "id": "CVE-2026-56857",
-        "pkg": "stdlib",
-        "installedVersion": "v1.25.14",
-        "fixedVersion": "1.26.9, 1.27.2",
-        "severity": "LOW",
-        "title": "os: golang: golang: Directory traversal via Windows junction handling"
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http"
       },
       {
         "id": "CVE-2026-56866",
@@ -798,6 +638,598 @@
         "fixedVersion": "1.26.9, 1.27.2",
         "severity": "LOW",
         "title": "os: golang: golang: Directory traversal via Windows junction handling"
+      },
+      {
+        "id": "CVE-2026-97044",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU consumption in IDNA processing in net/http"
+      },
+      {
+        "id": "CVE-2026-97047",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil"
+      },
+      {
+        "id": "CVE-2026-97048",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart"
+      },
+      {
+        "id": "CVE-2026-97049",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Small field names can pin large Content-Disposition headers in memory in mime/multipart"
+      },
+      {
+        "id": "CVE-2026-97050",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive memory consumption from unused JSON errors in decoding in encoding/json"
+      },
+      {
+        "id": "CVE-2026-97053",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http"
+      },
+      {
+        "id": "CVE-2026-56866",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: golang: Cross-user response poisoning via desynchronized HTTP CONNECT connections"
+      },
+      {
+        "id": "CVE-2026-78659",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang.org/x/net/http2: golang: net/http: Denial of Service via HTTP/2 trailer header memory exhaustion"
+      },
+      {
+        "id": "CVE-2026-78660",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: golang.org/x/net/http2: net/http: HTTP response smuggling via malformed HTTP/2 framing headers"
+      },
+      {
+        "id": "CVE-2026-78663",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: golang: flow control limit bypass via double refund in HTTP/2 server"
+      },
+      {
+        "id": "CVE-2026-94439",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: net/http: HTTP request smuggling via improper handling of HTTP/1 CONNECT responses"
+      },
+      {
+        "id": "CVE-2026-94440",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing"
+      },
+      {
+        "id": "CVE-2026-94448",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "html/template: golang: golang: cross-site scripting via consecutive expressions in JavaScript template literals"
+      },
+      {
+        "id": "CVE-2026-97030",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "html/template: golang: html/template: Cross-site scripting via improper escaping of yield keyword"
+      },
+      {
+        "id": "CVE-2026-97032",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: net/http: Denial of Service via concurrent HPACK encoder modification"
+      },
+      {
+        "id": "CVE-2026-97054",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.11, 1.27.4",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests"
+      },
+      {
+        "id": "CVE-2026-56857",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "LOW",
+        "title": "os: golang: golang: Directory traversal via Windows junction handling"
+      },
+      {
+        "id": "CVE-2026-97044",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU consumption in IDNA processing in net/http"
+      },
+      {
+        "id": "CVE-2026-97047",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil"
+      },
+      {
+        "id": "CVE-2026-97048",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart"
+      },
+      {
+        "id": "CVE-2026-97049",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Small field names can pin large Content-Disposition headers in memory in mime/multipart"
+      },
+      {
+        "id": "CVE-2026-97050",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive memory consumption from unused JSON errors in decoding in encoding/json"
+      },
+      {
+        "id": "CVE-2026-97053",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http"
+      },
+      {
+        "id": "CVE-2026-56866",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: golang: Cross-user response poisoning via desynchronized HTTP CONNECT connections"
+      },
+      {
+        "id": "CVE-2026-78659",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang.org/x/net/http2: golang: net/http: Denial of Service via HTTP/2 trailer header memory exhaustion"
+      },
+      {
+        "id": "CVE-2026-78660",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: golang.org/x/net/http2: net/http: HTTP response smuggling via malformed HTTP/2 framing headers"
+      },
+      {
+        "id": "CVE-2026-78663",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: golang: flow control limit bypass via double refund in HTTP/2 server"
+      },
+      {
+        "id": "CVE-2026-94439",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: net/http: HTTP request smuggling via improper handling of HTTP/1 CONNECT responses"
+      },
+      {
+        "id": "CVE-2026-94440",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing"
+      },
+      {
+        "id": "CVE-2026-94448",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "html/template: golang: golang: cross-site scripting via consecutive expressions in JavaScript template literals"
+      },
+      {
+        "id": "CVE-2026-97030",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "html/template: golang: html/template: Cross-site scripting via improper escaping of yield keyword"
+      },
+      {
+        "id": "CVE-2026-97032",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: net/http: Denial of Service via concurrent HPACK encoder modification"
+      },
+      {
+        "id": "CVE-2026-97054",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.11, 1.27.4",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests"
+      },
+      {
+        "id": "CVE-2026-56857",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "LOW",
+        "title": "os: golang: golang: Directory traversal via Windows junction handling"
+      },
+      {
+        "id": "CVE-2026-97044",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU consumption in IDNA processing in net/http"
+      },
+      {
+        "id": "CVE-2026-97047",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil"
+      },
+      {
+        "id": "CVE-2026-97048",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart"
+      },
+      {
+        "id": "CVE-2026-97049",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Small field names can pin large Content-Disposition headers in memory in mime/multipart"
+      },
+      {
+        "id": "CVE-2026-97050",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive memory consumption from unused JSON errors in decoding in encoding/json"
+      },
+      {
+        "id": "CVE-2026-97053",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http"
+      },
+      {
+        "id": "CVE-2026-56866",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: golang: Cross-user response poisoning via desynchronized HTTP CONNECT connections"
+      },
+      {
+        "id": "CVE-2026-78659",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang.org/x/net/http2: golang: net/http: Denial of Service via HTTP/2 trailer header memory exhaustion"
+      },
+      {
+        "id": "CVE-2026-78660",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: golang.org/x/net/http2: net/http: HTTP response smuggling via malformed HTTP/2 framing headers"
+      },
+      {
+        "id": "CVE-2026-78663",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: golang: flow control limit bypass via double refund in HTTP/2 server"
+      },
+      {
+        "id": "CVE-2026-94439",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: net/http: HTTP request smuggling via improper handling of HTTP/1 CONNECT responses"
+      },
+      {
+        "id": "CVE-2026-94440",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing"
+      },
+      {
+        "id": "CVE-2026-94448",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "html/template: golang: golang: cross-site scripting via consecutive expressions in JavaScript template literals"
+      },
+      {
+        "id": "CVE-2026-97030",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "html/template: golang: html/template: Cross-site scripting via improper escaping of yield keyword"
+      },
+      {
+        "id": "CVE-2026-97032",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: net/http: Denial of Service via concurrent HPACK encoder modification"
+      },
+      {
+        "id": "CVE-2026-97054",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.11, 1.27.4",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests"
+      },
+      {
+        "id": "CVE-2026-56857",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "LOW",
+        "title": "os: golang: golang: Directory traversal via Windows junction handling"
+      },
+      {
+        "id": "CVE-2026-97044",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU consumption in IDNA processing in net/http"
+      },
+      {
+        "id": "CVE-2026-97047",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil"
+      },
+      {
+        "id": "CVE-2026-97048",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart"
+      },
+      {
+        "id": "CVE-2026-97049",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Small field names can pin large Content-Disposition headers in memory in mime/multipart"
+      },
+      {
+        "id": "CVE-2026-97050",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive memory consumption from unused JSON errors in decoding in encoding/json"
+      },
+      {
+        "id": "CVE-2026-97053",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http"
+      },
+      {
+        "id": "CVE-2026-56866",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: golang: Cross-user response poisoning via desynchronized HTTP CONNECT connections"
+      },
+      {
+        "id": "CVE-2026-78659",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang.org/x/net/http2: golang: net/http: Denial of Service via HTTP/2 trailer header memory exhaustion"
+      },
+      {
+        "id": "CVE-2026-78660",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: golang.org/x/net/http2: net/http: HTTP response smuggling via malformed HTTP/2 framing headers"
+      },
+      {
+        "id": "CVE-2026-78663",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: golang: flow control limit bypass via double refund in HTTP/2 server"
+      },
+      {
+        "id": "CVE-2026-94439",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: net/http: HTTP request smuggling via improper handling of HTTP/1 CONNECT responses"
+      },
+      {
+        "id": "CVE-2026-94440",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing"
+      },
+      {
+        "id": "CVE-2026-94448",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "html/template: golang: golang: cross-site scripting via consecutive expressions in JavaScript template literals"
+      },
+      {
+        "id": "CVE-2026-97030",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "html/template: golang: html/template: Cross-site scripting via improper escaping of yield keyword"
+      },
+      {
+        "id": "CVE-2026-97032",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "MEDIUM",
+        "title": "net/http: net/http/internal/http2: golang: golang.org/x/net/http2: net/http: Denial of Service via concurrent HPACK encoder modification"
+      },
+      {
+        "id": "CVE-2026-97054",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.11, 1.27.4",
+        "severity": "MEDIUM",
+        "title": "net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests"
+      },
+      {
+        "id": "CVE-2026-56857",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.9, 1.27.2",
+        "severity": "LOW",
+        "title": "os: golang: golang: Directory traversal via Windows junction handling"
+      },
+      {
+        "id": "CVE-2026-97044",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU consumption in IDNA processing in net/http"
+      },
+      {
+        "id": "CVE-2026-97047",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil"
+      },
+      {
+        "id": "CVE-2026-97048",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart"
+      },
+      {
+        "id": "CVE-2026-97049",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Small field names can pin large Content-Disposition headers in memory in mime/multipart"
+      },
+      {
+        "id": "CVE-2026-97050",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.27.5",
+        "severity": "UNKNOWN",
+        "title": "Excessive memory consumption from unused JSON errors in decoding in encoding/json"
+      },
+      {
+        "id": "CVE-2026-97053",
+        "pkg": "stdlib",
+        "installedVersion": "v1.25.14",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "UNKNOWN",
+        "title": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http"
       }
     ]
   }
