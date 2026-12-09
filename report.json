@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "summary": {
-    "generatedAt": "2026-12-08T11:38:31.361Z",
+    "generatedAt": "2026-12-09T05:45:38.182Z",
     "scanner": "Aqua Trivy",
     "supportWindowPolicy": "N-4 (Max 5 active versions)",
     "totalApplications": 17,
@@ -21,9 +21,86 @@
       "registry": "docker.io",
       "monitoredVersions": [
         {
+          "tag": "7.2.0-php8.3-fpm-alpine",
+          "fullRef": "library/wordpress:7.2.0-php8.3-fpm-alpine",
+          "rank": 1,
+          "lifecycleStatus": "LATEST",
+          "lifecycleBadge": "🟢",
+          "lifecycleAdvice": "Recommended active release",
+          "security": {
+            "runAsRoot": true,
+            "configuredUser": "root",
+            "uidLabel": "0 (root)"
+          },
+          "vulnerabilities": {
+            "upstream": {
+              "system": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "fixable": 0,
+                "total": 0
+              },
+              "app": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "fixable": 0,
+                "total": 0
+              }
+            },
+            "pfnapp": {
+              "scanned": true,
+              "system": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "fixable": 0,
+                "total": 0,
+                "topCves": [],
+                "allCves": []
+              },
+              "app": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "fixable": 0,
+                "total": 0,
+                "topCves": [],
+                "allCves": []
+              }
+            },
+            "reduction": {
+              "system": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "total": 0
+              },
+              "app": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "total": 0
+              }
+            }
+          },
+          "topAppCves": [],
+          "topSystemCves": [],
+          "posture": "NON-COMPLIANT (ROOT)",
+          "postureBadge": "🟡",
+          "scannedAt": "2026-12-09T05:45:38.182Z"
+        },
+        {
           "tag": "7.1.5-php8.3-fpm-alpine",
           "fullRef": "library/wordpress:7.1.5-php8.3-fpm-alpine",
-          "rank": 1,
+          "rank": 2,
           "lifecycleStatus": "LATEST",
           "lifecycleBadge": "🟢",
           "lifecycleAdvice": "Recommended active release",
@@ -98,7 +175,7 @@
         {
           "tag": "7.1.4-php8.3-fpm-alpine",
           "fullRef": "library/wordpress:7.1.4-php8.3-fpm-alpine",
-          "rank": 2,
+          "rank": 3,
           "lifecycleStatus": "SUPPORTED",
           "lifecycleBadge": "🟢",
           "lifecycleAdvice": "Actively maintained",
@@ -206,7 +283,7 @@
         {
           "tag": "7.1.3-php8.3-fpm-alpine",
           "fullRef": "library/wordpress:7.1.3-php8.3-fpm-alpine",
-          "rank": 3,
+          "rank": 4,
           "lifecycleStatus": "SUPPORTED",
           "lifecycleBadge": "🟢",
           "lifecycleAdvice": "Actively maintained",
@@ -732,7 +809,7 @@
         {
           "tag": "7.1.2-php8.3-fpm-alpine",
           "fullRef": "library/wordpress:7.1.2-php8.3-fpm-alpine",
-          "rank": 4,
+          "rank": 5,
           "lifecycleStatus": "AGING",
           "lifecycleBadge": "🟠",
           "lifecycleAdvice": "Plan upgrade to latest",
@@ -1814,1055 +1891,15 @@
           "posture": "NON-COMPLIANT (ROOT)",
           "postureBadge": "🟡",
           "scannedAt": "2026-12-08T11:38:31.361Z"
-        },
-        {
-          "tag": "7.1.1-php8.3-fpm-alpine",
-          "fullRef": "library/wordpress:7.1.1-php8.3-fpm-alpine",
-          "rank": 5,
-          "lifecycleStatus": "EOL SOON",
-          "lifecycleBadge": "🔴",
-          "lifecycleAdvice": "Next upstream release will deprecate this version",
-          "security": {
-            "runAsRoot": true,
-            "configuredUser": "root",
-            "uidLabel": "0 (root)"
-          },
-          "vulnerabilities": {
-            "upstream": {
-              "system": {
-                "critical": 1,
-                "high": 13,
-                "medium": 34,
-                "low": 63,
-                "fixable": 111,
-                "total": 111
-              },
-              "app": {
-                "critical": 0,
-                "high": 0,
-                "medium": 0,
-                "low": 0,
-                "fixable": 0,
-                "total": 0
-              }
-            },
-            "pfnapp": {
-              "scanned": true,
-              "system": {
-                "critical": 1,
-                "high": 13,
-                "medium": 34,
-                "low": 63,
-                "fixable": 111,
-                "total": 111,
-                "topCves": [
-                  {
-                    "id": "CVE-2026-111497",
-                    "pkg": "brotli-libs",
-                    "installedVersion": "1.2.0-r1",
-                    "fixedVersion": "1.2.1-r0",
-                    "severity": "CRITICAL",
-                    "title": "brotli: Out-of-Bounds Write in Google Brotli Decoder"
-                  },
-                  {
-                    "id": "CVE-2026-140044",
-                    "pkg": "busybox",
-                    "installedVersion": "1.37.0-r31",
-                    "fixedVersion": "1.37.0-r32",
-                    "severity": "HIGH",
-                    "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
-                  },
-                  {
-                    "id": "CVE-2026-140044",
-                    "pkg": "busybox-binsh",
-                    "installedVersion": "1.37.0-r31",
-                    "fixedVersion": "1.37.0-r32",
-                    "severity": "HIGH",
-                    "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
-                  },
-                  {
-                    "id": "CVE-2026-92392",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "HIGH",
-                    "title": "curl: curl: HTTP/2 upload Use-After-Free"
-                  },
-                  {
-                    "id": "CVE-2026-92392",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "HIGH",
-                    "title": "curl: curl: HTTP/2 upload Use-After-Free"
-                  }
-                ],
-                "allCves": [
-                  {
-                    "id": "CVE-2026-111497",
-                    "pkg": "brotli-libs",
-                    "installedVersion": "1.2.0-r1",
-                    "fixedVersion": "1.2.1-r0",
-                    "severity": "CRITICAL",
-                    "title": "brotli: Out-of-Bounds Write in Google Brotli Decoder"
-                  },
-                  {
-                    "id": "CVE-2026-140044",
-                    "pkg": "busybox",
-                    "installedVersion": "1.37.0-r31",
-                    "fixedVersion": "1.37.0-r32",
-                    "severity": "HIGH",
-                    "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
-                  },
-                  {
-                    "id": "CVE-2026-140044",
-                    "pkg": "busybox-binsh",
-                    "installedVersion": "1.37.0-r31",
-                    "fixedVersion": "1.37.0-r32",
-                    "severity": "HIGH",
-                    "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
-                  },
-                  {
-                    "id": "CVE-2026-92392",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "HIGH",
-                    "title": "curl: curl: HTTP/2 upload Use-After-Free"
-                  },
-                  {
-                    "id": "CVE-2026-92388",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "MEDIUM",
-                    "title": "curl: curl: FTP wildcard write callback mixup"
-                  },
-                  {
-                    "id": "CVE-2026-107928",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: info leak uploading over WebSockets with GnuTLS"
-                  },
-                  {
-                    "id": "CVE-2026-107929",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: local interface connection reuse mixup"
-                  },
-                  {
-                    "id": "CVE-2026-86409",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: stale SigV4 headers sent unintended"
-                  },
-                  {
-                    "id": "CVE-2026-86410",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: redirect to SFTP or SCP bypasses host verification"
-                  },
-                  {
-                    "id": "CVE-2026-86411",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: FTP connection reuse inherits client-certificate"
-                  },
-                  {
-                    "id": "CVE-2026-86412",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: server-set cookie erases cookie jar"
-                  },
-                  {
-                    "id": "CVE-2026-86413",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: Negotiate credentials sent to redirected origin"
-                  },
-                  {
-                    "id": "CVE-2026-86414",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: leaking host credentials to HTTP proxy"
-                  },
-                  {
-                    "id": "CVE-2026-86415",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: auto client cert connection reuse mixup"
-                  },
-                  {
-                    "id": "CVE-2026-87861",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: cross-origin reuse of a Negotiate connection"
-                  },
-                  {
-                    "id": "CVE-2026-87862",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: HSTS cache import drops longer-lived child"
-                  },
-                  {
-                    "id": "CVE-2026-87863",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: Hsts Response Erases Persisted Entries"
-                  },
-                  {
-                    "id": "CVE-2026-87864",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: IMAP APPEND plus CRLF conversion command injection"
-                  },
-                  {
-                    "id": "CVE-2026-87865",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: knownhost callback mismatches key as missing"
-                  },
-                  {
-                    "id": "CVE-2026-87866",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: wolfSSL public-key pinning bypass"
-                  },
-                  {
-                    "id": "CVE-2026-92386",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: server-set cookie aborts cookie jar load"
-                  },
-                  {
-                    "id": "CVE-2026-92387",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: never-ending loop via server response omission"
-                  },
-                  {
-                    "id": "CVE-2026-92389",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: TFTP direction confusion"
-                  },
-                  {
-                    "id": "CVE-2026-92390",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: -J no-clobber guarantee bypassed with 103 early hints"
-                  },
-                  {
-                    "id": "CVE-2026-92391",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: curl_mime_free stack overflow by recursion"
-                  },
-                  {
-                    "id": "CVE-2026-94265",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: Authorization: Negotiate sent to foreign origin"
-                  },
-                  {
-                    "id": "CVE-2026-94266",
-                    "pkg": "curl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: password leak in CURLINFO_EFFECTIVE_URL"
-                  },
-                  {
-                    "id": "CVE-2026-39919",
-                    "pkg": "ghostscript",
-                    "installedVersion": "10.07.1-r0",
-                    "fixedVersion": "10.08.0-r0",
-                    "severity": "MEDIUM",
-                    "title": "ghostscript: ghostscript: Heap buffer overflow via JPEG 2000 output adapter"
-                  },
-                  {
-                    "id": "CVE-2026-127039",
-                    "pkg": "gnutls",
-                    "installedVersion": "3.8.13-r0",
-                    "fixedVersion": "3.8.14-r0",
-                    "severity": "MEDIUM",
-                    "title": "The certificate authentication info handling in gnutls from 2.5.9 up t ..."
-                  },
-                  {
-                    "id": "CVE-2026-127040",
-                    "pkg": "gnutls",
-                    "installedVersion": "3.8.13-r0",
-                    "fixedVersion": "3.8.14-r0",
-                    "severity": "MEDIUM",
-                    "title": "The RSA-PSK ClientKeyExchange handler in gnutls before 3.8.14 does not ..."
-                  },
-                  {
-                    "id": "CVE-2026-127231",
-                    "pkg": "gnutls",
-                    "installedVersion": "3.8.13-r0",
-                    "fixedVersion": "3.8.14-r0",
-                    "severity": "MEDIUM",
-                    "title": "A double free in the X.509 name constraints enforcement of GnuTLS 3.8. ..."
-                  },
-                  {
-                    "id": "CVE-2026-107496",
-                    "pkg": "libcrypto3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "MEDIUM",
-                    "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
-                  },
-                  {
-                    "id": "CVE-2026-121482",
-                    "pkg": "libcrypto3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.10-r0",
-                    "severity": "MEDIUM",
-                    "title": "openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message"
-                  },
-                  {
-                    "id": "CVE-2026-84786",
-                    "pkg": "libcrypto3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.10-r0",
-                    "severity": "MEDIUM",
-                    "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
-                  },
-                  {
-                    "id": "CVE-2026-95691",
-                    "pkg": "libcrypto3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "MEDIUM",
-                    "title": "openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing"
-                  },
-                  {
-                    "id": "CVE-2026-95692",
-                    "pkg": "libcrypto3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "MEDIUM",
-                    "title": "openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV"
-                  },
-                  {
-                    "id": "CVE-2026-107493",
-                    "pkg": "libcrypto3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r2",
-                    "severity": "LOW",
-                    "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
-                  },
-                  {
-                    "id": "CVE-2026-120666",
-                    "pkg": "libcrypto3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.10-r0",
-                    "severity": "LOW",
-                    "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
-                  },
-                  {
-                    "id": "CVE-2026-84785",
-                    "pkg": "libcrypto3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.10-r0",
-                    "severity": "LOW",
-                    "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
-                  },
-                  {
-                    "id": "CVE-2026-88822",
-                    "pkg": "libcrypto3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "LOW",
-                    "title": "openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection"
-                  },
-                  {
-                    "id": "CVE-2026-88823",
-                    "pkg": "libcrypto3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "LOW",
-                    "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
-                  },
-                  {
-                    "id": "CVE-2026-92392",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "HIGH",
-                    "title": "curl: curl: HTTP/2 upload Use-After-Free"
-                  },
-                  {
-                    "id": "CVE-2026-92388",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "MEDIUM",
-                    "title": "curl: curl: FTP wildcard write callback mixup"
-                  },
-                  {
-                    "id": "CVE-2026-107928",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: info leak uploading over WebSockets with GnuTLS"
-                  },
-                  {
-                    "id": "CVE-2026-107929",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: local interface connection reuse mixup"
-                  },
-                  {
-                    "id": "CVE-2026-86409",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: stale SigV4 headers sent unintended"
-                  },
-                  {
-                    "id": "CVE-2026-86410",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: redirect to SFTP or SCP bypasses host verification"
-                  },
-                  {
-                    "id": "CVE-2026-86411",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: FTP connection reuse inherits client-certificate"
-                  },
-                  {
-                    "id": "CVE-2026-86412",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: server-set cookie erases cookie jar"
-                  },
-                  {
-                    "id": "CVE-2026-86413",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: Negotiate credentials sent to redirected origin"
-                  },
-                  {
-                    "id": "CVE-2026-86414",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: leaking host credentials to HTTP proxy"
-                  },
-                  {
-                    "id": "CVE-2026-86415",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: auto client cert connection reuse mixup"
-                  },
-                  {
-                    "id": "CVE-2026-87861",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: cross-origin reuse of a Negotiate connection"
-                  },
-                  {
-                    "id": "CVE-2026-87862",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: HSTS cache import drops longer-lived child"
-                  },
-                  {
-                    "id": "CVE-2026-87863",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: Hsts Response Erases Persisted Entries"
-                  },
-                  {
-                    "id": "CVE-2026-87864",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: IMAP APPEND plus CRLF conversion command injection"
-                  },
-                  {
-                    "id": "CVE-2026-87865",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: knownhost callback mismatches key as missing"
-                  },
-                  {
-                    "id": "CVE-2026-87866",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: wolfSSL public-key pinning bypass"
-                  },
-                  {
-                    "id": "CVE-2026-92386",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: server-set cookie aborts cookie jar load"
-                  },
-                  {
-                    "id": "CVE-2026-92387",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: never-ending loop via server response omission"
-                  },
-                  {
-                    "id": "CVE-2026-92389",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: TFTP direction confusion"
-                  },
-                  {
-                    "id": "CVE-2026-92390",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: -J no-clobber guarantee bypassed with 103 early hints"
-                  },
-                  {
-                    "id": "CVE-2026-92391",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: curl_mime_free stack overflow by recursion"
-                  },
-                  {
-                    "id": "CVE-2026-94265",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: Authorization: Negotiate sent to foreign origin"
-                  },
-                  {
-                    "id": "CVE-2026-94266",
-                    "pkg": "libcurl",
-                    "installedVersion": "8.22.0-r0",
-                    "fixedVersion": "8.23.0-r0",
-                    "severity": "LOW",
-                    "title": "curl: curl: password leak in CURLINFO_EFFECTIVE_URL"
-                  },
-                  {
-                    "id": "CVE-2026-77214",
-                    "pkg": "libexpat",
-                    "installedVersion": "2.8.4-r0",
-                    "fixedVersion": "2.9.0-r0",
-                    "severity": "HIGH",
-                    "title": "expat: expat: Information disclosure via heap buffer over-read in XML_ParseBuffer"
-                  },
-                  {
-                    "id": "CVE-2026-93990",
-                    "pkg": "libexpat",
-                    "installedVersion": "2.8.4-r0",
-                    "fixedVersion": "2.8.5-r0",
-                    "severity": "HIGH",
-                    "title": "expat: Expat: XML Injection via Malformed UTF-16 Input"
-                  },
-                  {
-                    "id": "CVE-2026-102633",
-                    "pkg": "libexpat",
-                    "installedVersion": "2.8.4-r0",
-                    "fixedVersion": "2.9.0-r0",
-                    "severity": "MEDIUM",
-                    "title": "expat: expat: Denial of Service via integer overflow in expat_realloc"
-                  },
-                  {
-                    "id": "CVE-2026-124317",
-                    "pkg": "libexpat",
-                    "installedVersion": "2.8.4-r0",
-                    "fixedVersion": "2.11.0-r0",
-                    "severity": "MEDIUM",
-                    "title": "libexpat through 2.10.0 contains an out-of-bounds read vulnerability i ..."
-                  },
-                  {
-                    "id": "CVE-2026-128241",
-                    "pkg": "libexpat",
-                    "installedVersion": "2.8.4-r0",
-                    "fixedVersion": "2.11.0-r0",
-                    "severity": "MEDIUM",
-                    "title": "expat: libexpat xmlwf through 2.10.0 Symlink Following via -d Output Directory"
-                  },
-                  {
-                    "id": "CVE-2026-134703",
-                    "pkg": "libexpat",
-                    "installedVersion": "2.8.4-r0",
-                    "fixedVersion": "2.11.0-r0",
-                    "severity": "MEDIUM",
-                    "title": "libexpat through 2.10.0 contains an improper Unicode handling vulnerab ..."
-                  },
-                  {
-                    "id": "CVE-2026-46675",
-                    "pkg": "libpng",
-                    "installedVersion": "1.6.58-r1",
-                    "fixedVersion": "1.6.59-r0",
-                    "severity": "MEDIUM",
-                    "title": "libpng: libpng: Use-after-free in sequential reader when png_read_end called without reading image rows"
-                  },
-                  {
-                    "id": "CVE-2026-107496",
-                    "pkg": "libssl3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "MEDIUM",
-                    "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
-                  },
-                  {
-                    "id": "CVE-2026-121482",
-                    "pkg": "libssl3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.10-r0",
-                    "severity": "MEDIUM",
-                    "title": "openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message"
-                  },
-                  {
-                    "id": "CVE-2026-84786",
-                    "pkg": "libssl3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.10-r0",
-                    "severity": "MEDIUM",
-                    "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
-                  },
-                  {
-                    "id": "CVE-2026-95691",
-                    "pkg": "libssl3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "MEDIUM",
-                    "title": "openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing"
-                  },
-                  {
-                    "id": "CVE-2026-95692",
-                    "pkg": "libssl3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "MEDIUM",
-                    "title": "openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV"
-                  },
-                  {
-                    "id": "CVE-2026-107493",
-                    "pkg": "libssl3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r2",
-                    "severity": "LOW",
-                    "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
-                  },
-                  {
-                    "id": "CVE-2026-120666",
-                    "pkg": "libssl3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.10-r0",
-                    "severity": "LOW",
-                    "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
-                  },
-                  {
-                    "id": "CVE-2026-84785",
-                    "pkg": "libssl3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.10-r0",
-                    "severity": "LOW",
-                    "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
-                  },
-                  {
-                    "id": "CVE-2026-88822",
-                    "pkg": "libssl3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "LOW",
-                    "title": "openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection"
-                  },
-                  {
-                    "id": "CVE-2026-88823",
-                    "pkg": "libssl3",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "LOW",
-                    "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
-                  },
-                  {
-                    "id": "CVE-2026-94283",
-                    "pkg": "libx11",
-                    "installedVersion": "1.8.13-r0",
-                    "fixedVersion": "1.8.14-r0",
-                    "severity": "MEDIUM",
-                    "title": "libX11: libX11: Denial of Service via out-of-bounds read in XIM attribute parser"
-                  },
-                  {
-                    "id": "CVE-2026-94284",
-                    "pkg": "libx11",
-                    "installedVersion": "1.8.13-r0",
-                    "fixedVersion": "1.8.14-r0",
-                    "severity": "MEDIUM",
-                    "title": "libX11: libX11: Denial of Service via out-of-bounds read in XIM trigger-key registration parser"
-                  },
-                  {
-                    "id": "CVE-2026-94285",
-                    "pkg": "libx11",
-                    "installedVersion": "1.8.13-r0",
-                    "fixedVersion": "1.8.14-r0",
-                    "severity": "MEDIUM",
-                    "title": "libX11: libX11: Denial of Service via out-of-bounds read in byte-oriented codeset parser"
-                  },
-                  {
-                    "id": "CVE-2026-11979",
-                    "pkg": "libxml2",
-                    "installedVersion": "2.13.9-r2",
-                    "fixedVersion": "2.13.9-r5",
-                    "severity": "HIGH",
-                    "title": "libxml2: libxml2: Arbitrary code execution in xmlcatalog utility via buffer overflow"
-                  },
-                  {
-                    "id": "CVE-2026-0990",
-                    "pkg": "libxml2",
-                    "installedVersion": "2.13.9-r2",
-                    "fixedVersion": "2.13.9-r4",
-                    "severity": "MEDIUM",
-                    "title": "libxml2: libxml2: Denial of Service via uncontrolled recursion in XML catalog processing"
-                  },
-                  {
-                    "id": "CVE-2026-1757",
-                    "pkg": "libxml2",
-                    "installedVersion": "2.13.9-r2",
-                    "fixedVersion": "2.13.9-r5",
-                    "severity": "MEDIUM",
-                    "title": "libxml2: Memory Leak Leading to Local Denial of Service in xmllint Interactive Shell"
-                  },
-                  {
-                    "id": "CVE-2026-86137",
-                    "pkg": "libxml2",
-                    "installedVersion": "2.13.9-r2",
-                    "fixedVersion": "2.13.9-r4",
-                    "severity": "MEDIUM",
-                    "title": "libxml2: libxml2: Denial of Service via out-of-bounds read in xmlFAParsePosCharGroup"
-                  },
-                  {
-                    "id": "CVE-2026-0989",
-                    "pkg": "libxml2",
-                    "installedVersion": "2.13.9-r2",
-                    "fixedVersion": "2.13.9-r5",
-                    "severity": "LOW",
-                    "title": "libxml2: Unbounded RelaxNG Include Recursion Leading to Stack Overflow"
-                  },
-                  {
-                    "id": "CVE-2026-0992",
-                    "pkg": "libxml2",
-                    "installedVersion": "2.13.9-r2",
-                    "fixedVersion": "2.13.9-r4",
-                    "severity": "LOW",
-                    "title": "libxml2: libxml2: Denial of Service via crafted XML catalogs"
-                  },
-                  {
-                    "id": "CVE-2026-86141",
-                    "pkg": "libxml2",
-                    "installedVersion": "2.13.9-r2",
-                    "fixedVersion": "2.13.9-r4",
-                    "severity": "LOW",
-                    "title": "libxml2: libxml2: Denial of Service due to NULL pointer dereference in xmlRegNewParserCtxt"
-                  },
-                  {
-                    "id": "CVE-2026-107891",
-                    "pkg": "musl",
-                    "installedVersion": "1.2.6-r2",
-                    "fixedVersion": "1.2.6-r3",
-                    "severity": "HIGH",
-                    "title": "musl: musl: Arbitrary code execution via integer overflow in regcomp"
-                  },
-                  {
-                    "id": "CVE-2026-107891",
-                    "pkg": "musl-utils",
-                    "installedVersion": "1.2.6-r2",
-                    "fixedVersion": "1.2.6-r3",
-                    "severity": "HIGH",
-                    "title": "musl: musl: Arbitrary code execution via integer overflow in regcomp"
-                  },
-                  {
-                    "id": "CVE-2026-58055",
-                    "pkg": "nghttp2-libs",
-                    "installedVersion": "1.69.0-r0",
-                    "fixedVersion": "1.70.0-r0",
-                    "severity": "MEDIUM",
-                    "title": "nghttp2: nghttp2: HTTP Request/Response Smuggling and Response-Queue Poisoning via ambiguous HTTP/1.1 Upgrade requests"
-                  },
-                  {
-                    "id": "CVE-2026-6192",
-                    "pkg": "openjpeg",
-                    "installedVersion": "2.5.4-r1",
-                    "fixedVersion": "2.5.4-r2",
-                    "severity": "LOW",
-                    "title": "uclouvain/openjpeg: OpenJPEG: Denial of Service via integer overflow in opj_pi_initialise_encode"
-                  },
-                  {
-                    "id": "CVE-2026-107496",
-                    "pkg": "openssl",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "MEDIUM",
-                    "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
-                  },
-                  {
-                    "id": "CVE-2026-121482",
-                    "pkg": "openssl",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.10-r0",
-                    "severity": "MEDIUM",
-                    "title": "openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message"
-                  },
-                  {
-                    "id": "CVE-2026-84786",
-                    "pkg": "openssl",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.10-r0",
-                    "severity": "MEDIUM",
-                    "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing"
-                  },
-                  {
-                    "id": "CVE-2026-95691",
-                    "pkg": "openssl",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "MEDIUM",
-                    "title": "openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing"
-                  },
-                  {
-                    "id": "CVE-2026-95692",
-                    "pkg": "openssl",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "MEDIUM",
-                    "title": "openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV"
-                  },
-                  {
-                    "id": "CVE-2026-107493",
-                    "pkg": "openssl",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r2",
-                    "severity": "LOW",
-                    "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
-                  },
-                  {
-                    "id": "CVE-2026-120666",
-                    "pkg": "openssl",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.10-r0",
-                    "severity": "LOW",
-                    "title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV"
-                  },
-                  {
-                    "id": "CVE-2026-84785",
-                    "pkg": "openssl",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.10-r0",
-                    "severity": "LOW",
-                    "title": "openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering"
-                  },
-                  {
-                    "id": "CVE-2026-88822",
-                    "pkg": "openssl",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "LOW",
-                    "title": "openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection"
-                  },
-                  {
-                    "id": "CVE-2026-88823",
-                    "pkg": "openssl",
-                    "installedVersion": "3.5.8-r0",
-                    "fixedVersion": "3.5.9-r1",
-                    "severity": "LOW",
-                    "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
-                  },
-                  {
-                    "id": "CVE-2026-103111",
-                    "pkg": "pcre2",
-                    "installedVersion": "10.48-r0",
-                    "fixedVersion": "10.49-r0",
-                    "severity": "HIGH",
-                    "title": "pcre2: pcre2: Out-of-bounds write via crafted regular expression"
-                  },
-                  {
-                    "id": "CVE-2026-140044",
-                    "pkg": "ssl_client",
-                    "installedVersion": "1.37.0-r31",
-                    "fixedVersion": "1.37.0-r32",
-                    "severity": "HIGH",
-                    "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
-                  },
-                  {
-                    "id": "CVE-2026-4775",
-                    "pkg": "tiff",
-                    "installedVersion": "4.7.1-r0",
-                    "fixedVersion": "4.7.2-r0",
-                    "severity": "HIGH",
-                    "title": "libtiff: libtiff: Arbitrary code execution or denial of service via signed integer overflow in TIFF file processing"
-                  },
-                  {
-                    "id": "CVE-2026-85091",
-                    "pkg": "zlib",
-                    "installedVersion": "1.3.2-r0",
-                    "fixedVersion": "1.3.2-r1",
-                    "severity": "HIGH",
-                    "title": "zlib: zlib: Heap buffer overflow in gz_vacate() allows arbitrary code execution"
-                  },
-                  {
-                    "id": "CVE-2026-4738",
-                    "pkg": "zlib",
-                    "installedVersion": "1.3.2-r0",
-                    "fixedVersion": "1.4-r0",
-                    "severity": "MEDIUM",
-                    "title": "Improper Restriction of Operations within the Bounds of a Memory Buffe ..."
-                  }
-                ]
-              },
-              "app": {
-                "critical": 0,
-                "high": 0,
-                "medium": 0,
-                "low": 0,
-                "fixable": 0,
-                "total": 0,
-                "topCves": [],
-                "allCves": []
-              }
-            },
-            "reduction": {
-              "system": {
-                "critical": 0,
-                "high": 0,
-                "medium": 0,
-                "low": 0,
-                "total": 0
-              },
-              "app": {
-                "critical": 0,
-                "high": 0,
-                "total": 0
-              }
-            }
-          },
-          "topAppCves": [],
-          "topSystemCves": [
-            {
-              "id": "CVE-2026-111497",
-              "pkg": "brotli-libs",
-              "installedVersion": "1.2.0-r1",
-              "fixedVersion": "1.2.1-r0",
-              "severity": "CRITICAL",
-              "title": "brotli: Out-of-Bounds Write in Google Brotli Decoder"
-            },
-            {
-              "id": "CVE-2026-140044",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r31",
-              "fixedVersion": "1.37.0-r32",
-              "severity": "HIGH",
-              "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
-            },
-            {
-              "id": "CVE-2026-140044",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r31",
-              "fixedVersion": "1.37.0-r32",
-              "severity": "HIGH",
-              "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
-            },
-            {
-              "id": "CVE-2026-92392",
-              "pkg": "curl",
-              "installedVersion": "8.22.0-r0",
-              "fixedVersion": "8.23.0-r0",
-              "severity": "HIGH",
-              "title": "curl: curl: HTTP/2 upload Use-After-Free"
-            },
-            {
-              "id": "CVE-2026-92392",
-              "pkg": "libcurl",
-              "installedVersion": "8.22.0-r0",
-              "fixedVersion": "8.23.0-r0",
-              "severity": "HIGH",
-              "title": "curl: curl: HTTP/2 upload Use-After-Free"
-            }
-          ],
-          "posture": "NON-COMPLIANT (ROOT)",
-          "postureBadge": "🟡",
-          "scannedAt": "2026-12-08T11:38:31.361Z"
         }
       ],
-      "deprecatedVersions": []
+      "deprecatedVersions": [
+        {
+          "tag": "7.1.1-php8.3-fpm-alpine",
+          "droppedAt": "2026-12-09",
+          "advisory": "UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 7.2.0-php8.3-fpm-alpine immediately."
+        }
+      ]
     },
     {
       "id": "uptime-kuma",
