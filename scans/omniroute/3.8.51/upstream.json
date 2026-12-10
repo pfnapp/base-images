@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-09T12:22:56.931Z",
+  "scannedAt": "2026-12-10T15:04:39.080Z",
   "system": {
-    "total": 280,
+    "total": 281,
     "cves": [
       {
         "id": "CVE-2026-109518",
@@ -521,7 +521,7 @@
         "installedVersion": "2.41-12+deb13u4",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "[Double free after allocation failure in regcomp and regexec]"
+        "title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ..."
       },
       {
         "id": "CVE-2026-146837",
@@ -529,7 +529,7 @@
         "installedVersion": "2.41-12+deb13u4",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "[catopen: Directory traversal via the LANG environment variable]"
+        "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
       },
       {
         "id": "CVE-2026-146838",
@@ -537,7 +537,7 @@
         "installedVersion": "2.41-12+deb13u4",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "[Potential buffer overflow in wcrtomb and wcsrtombs with the CP1255 charset]"
+        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2026-136270",
@@ -777,7 +777,7 @@
         "installedVersion": "2.41-12+deb13u4",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "[Double free after allocation failure in regcomp and regexec]"
+        "title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ..."
       },
       {
         "id": "CVE-2026-146837",
@@ -785,7 +785,7 @@
         "installedVersion": "2.41-12+deb13u4",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "[catopen: Directory traversal via the LANG environment variable]"
+        "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
       },
       {
         "id": "CVE-2026-146838",
@@ -793,7 +793,7 @@
         "installedVersion": "2.41-12+deb13u4",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "[Potential buffer overflow in wcrtomb and wcsrtombs with the CP1255 charset]"
+        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2026-102010",
@@ -1172,6 +1172,14 @@
         "title": "sqlite: sqlite: Denial of Service via stack exhaustion in countOfViewOptimization()"
       },
       {
+        "id": "CVE-2026-145576",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "SQLite 3.23.0 before 3.53.2 contains a heap buffer over-read vulnerabi ..."
+      },
+      {
         "id": "CVE-2026-50812",
         "pkg": "libsqlite3-0",
         "installedVersion": "3.46.1-7+deb13u2",
@@ -1210,14 +1218,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
-      },
-      {
-        "id": "CVE-2026-145576",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.46.1-7+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite 3.23.0 before 3.53.2 contains a heap buffer over-read vulnerabi ..."
       },
       {
         "id": "CVE-2026-145577",
@@ -2164,6 +2164,14 @@
         "title": "perl: File:: Temp insecure temporary file handling"
       },
       {
+        "id": "CVE-2026-148636",
+        "pkg": "perl-base",
+        "installedVersion": "5.40.1-6+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to ..."
+      },
+      {
         "id": "TEMP-0517018-A83CE6",
         "pkg": "sysvinit-utils",
         "installedVersion": "3.14-4",
@@ -2246,7 +2254,7 @@
     ]
   },
   "app": {
-    "total": 85,
+    "total": 87,
     "cves": [
       {
         "id": "CVE-2026-104850",
@@ -2567,6 +2575,22 @@
         "fixedVersion": "7.1.6, 6.1.5",
         "severity": "MEDIUM",
         "title": "postcss-selector-parser: postcss-selector-parser: Denial of Service via crafted CSS selectors"
+      },
+      {
+        "id": "CVE-2026-137194",
+        "pkg": "protobufjs",
+        "installedVersion": "7.6.5",
+        "fixedVersion": "8.8.0, 7.6.6",
+        "severity": "MEDIUM",
+        "title": "protobufjs: Unbounded recursion in Any.fromObject conversion"
+      },
+      {
+        "id": "CVE-2026-137193",
+        "pkg": "protobufjs",
+        "installedVersion": "7.6.5",
+        "fixedVersion": "8.8.0, 7.6.6",
+        "severity": "LOW",
+        "title": "protobufjs: Malformed protobuf input can be decoded across field and message boundaries"
       },
       {
         "id": "GHSA-wq5f-xc86-pv6w",
