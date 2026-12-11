@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-10T15:08:57.874Z",
+  "scannedAt": "2026-12-11T16:10:59.028Z",
   "system": {
     "total": 233,
     "cves": [
@@ -1870,7 +1870,7 @@
     ]
   },
   "app": {
-    "total": 79,
+    "total": 80,
     "cves": [
       {
         "id": "CVE-2026-45045",
@@ -1879,6 +1879,14 @@
         "fixedVersion": "2.52.14",
         "severity": "MEDIUM",
         "title": "GoFiber Vulnerable to X-Real-IP Spoofing via Header.Add() in BalancerForward"
+      },
+      {
+        "id": "CVE-2026-116591",
+        "pkg": "github.com/klauspost/compress",
+        "installedVersion": "v1.18.6",
+        "fixedVersion": "1.20.2",
+        "severity": "HIGH",
+        "title": "github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input"
       },
       {
         "id": "CVE-2026-63209",
@@ -2126,7 +2134,7 @@
         "installedVersion": "v0.56.0",
         "fixedVersion": "0.64.0",
         "severity": "UNKNOWN",
-        "title": "[x/net/idna, net/http: excessive CPU consumption in IDNA processing]"
+        "title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ..."
       },
       {
         "id": "CVE-2026-97047",
@@ -2134,7 +2142,7 @@
         "installedVersion": "v0.56.0",
         "fixedVersion": "0.64.0",
         "severity": "UNKNOWN",
-        "title": "[http2: avoid O(N^2) in trailer deduplication]"
+        "title": "A malicious backend returning a very large number of trailers could ca ..."
       },
       {
         "id": "CVE-2026-56851",
@@ -2358,7 +2366,7 @@
         "installedVersion": "v1.26.4",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[x/net/idna, net/http: excessive CPU consumption in IDNA processing]"
+        "title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ..."
       },
       {
         "id": "CVE-2026-97047",
@@ -2366,7 +2374,7 @@
         "installedVersion": "v1.26.4",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[http2: avoid O(N^2) in trailer deduplication]"
+        "title": "A malicious backend returning a very large number of trailers could ca ..."
       },
       {
         "id": "CVE-2026-97048",
@@ -2374,7 +2382,7 @@
         "installedVersion": "v1.26.4",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[all: avoid excessive allocations in MIME media type decoding]"
+        "title": "A maliciously-crafted Content-Type or Content-Disposition header could ..."
       },
       {
         "id": "CVE-2026-97049",
@@ -2382,7 +2390,7 @@
         "installedVersion": "v1.26.4",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[mime/multipart: don't pin a large content-disposition header]"
+        "title": "A Content-Disposition header containing a small field and/or file name ..."
       },
       {
         "id": "CVE-2026-97050",
@@ -2390,7 +2398,7 @@
         "installedVersion": "v1.26.4",
         "fixedVersion": "1.27.5",
         "severity": "UNKNOWN",
-        "title": "Excessive memory consumption from unused JSON errors in decoding in encoding/json"
+        "title": "When using the ReportErrorsWithLegacySemantics(true) option (always se ..."
       },
       {
         "id": "CVE-2026-97053",
@@ -2398,13 +2406,13 @@
         "installedVersion": "v1.26.4",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[net/http: avoid using HTTP/2 for proxy connections]"
+        "title": "Under certain circumstances, an HTTPS proxy could observe the content  ..."
       },
       {
         "id": "CVE-2026-135803",
         "pkg": "symfony/filesystem",
         "installedVersion": "v8.1.6",
-        "fixedVersion": "6.4.50, 7.4.0, 7.4.23, 8.1.0, 5.4.56, 6.1.0, 6.3.0, 6.4.0, 7.1.0, 7.2.0, 7.3.0, 8.1.11, 6.2.0",
+        "fixedVersion": "5.4.56, 6.2.0, 6.3.0, 6.4.0, 7.4.0, 7.4.23, 6.1.0, 6.4.50, 7.1.0, 7.2.0, 7.3.0, 8.1.0, 8.1.11",
         "severity": "UNKNOWN",
         "title": "Most methods of Symfony\\Component\\Filesystem\\Path rely on Path::split( ..."
       },
@@ -2412,7 +2420,7 @@
         "id": "CVE-2026-121971",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.7",
-        "fixedVersion": "5.1.0, 6.4.0, 7.4.0, 7.4.23, 8.1.0, 8.1.11, 4.4.0, 5.3.0, 6.3.0, 6.2.0, 7.1.0, 7.3.0, 5.0.0, 5.2.0, 5.4.0, 5.4.56, 6.1.0, 6.4.50, 7.2.0",
+        "fixedVersion": "4.4.0, 5.1.0, 5.3.0, 6.1.0, 6.3.0, 7.4.0, 8.1.0, 7.1.0, 5.4.0, 5.4.56, 6.2.0, 7.3.0, 8.1.11, 5.0.0, 5.2.0, 6.4.0, 6.4.50, 7.2.0, 7.4.23",
         "severity": "HIGH",
         "title": "The component ScopingHttpClientin Symfony HttpClientmerges the options ..."
       },
@@ -2420,7 +2428,7 @@
         "id": "CVE-2026-123119",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.7",
-        "fixedVersion": "7.1.0, 7.2.0, 7.3.0, 4.4.0, 5.4.56, 8.1.11, 5.2.0, 5.3.0, 6.3.0, 7.4.23, 8.1.0, 5.4.0, 6.2.0, 6.4.50, 7.4.0, 5.0.0, 5.1.0, 6.1.0, 6.4.0",
+        "fixedVersion": "6.4.50, 7.2.0, 7.4.0, 8.1.0, 8.1.11, 4.4.0, 5.0.0, 5.1.0, 5.3.0, 6.2.0, 7.3.0, 7.4.23, 5.2.0, 6.1.0, 5.4.0, 5.4.56, 6.3.0, 6.4.0, 7.1.0",
         "severity": "LOW",
         "title": "The Symfony HttpClient componentNoPrivateNetworkHttpClientdoes not pin ..."
       },
@@ -2428,7 +2436,7 @@
         "id": "CVE-2026-133750",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.7",
-        "fixedVersion": "7.4.24, 8.1.0, 8.1.12",
+        "fixedVersion": "8.1.0, 8.1.12, 7.4.24",
         "severity": "UNKNOWN",
         "title": "Since Symfony 7.4, CachingHttpClient can cache the responses of HTTP c ..."
       },
@@ -2436,7 +2444,7 @@
         "id": "CVE-2026-133757",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.7",
-        "fixedVersion": "7.4.24, 8.1.0, 8.1.12, 5.4.57, 6.4.51, 7.2.0, 7.3.0, 7.4.0",
+        "fixedVersion": "8.1.12, 5.4.57, 6.4.51, 7.2.0, 7.3.0, 7.4.0, 7.4.24, 8.1.0",
         "severity": "UNKNOWN",
         "title": "Since Symfony 5.4.48, 6.4.16, 7.1.9 and 7.2.0, NoPrivateNetworkHttpCli ..."
       },
@@ -2444,7 +2452,7 @@
         "id": "CVE-2026-133758",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.7",
-        "fixedVersion": "7.3.0, 7.4.0, 7.4.24, 8.1.0, 8.1.12, 5.4.57, 6.4.51, 7.2.0",
+        "fixedVersion": "7.2.0, 7.3.0, 7.4.0, 7.4.24, 8.1.0, 8.1.12, 5.4.57, 6.4.51",
         "severity": "UNKNOWN",
         "title": "Since Symfony 5.4.48, 6.4.16, 7.1.9 and 7.2.0, NoPrivateNetworkHttpCli ..."
       },
@@ -2452,7 +2460,7 @@
         "id": "CVE-2026-134792",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.7",
-        "fixedVersion": "6.2.0, 6.4.0, 7.1.0, 8.1.12, 7.4.0, 7.4.24, 5.1.0, 5.4.0, 6.3.0, 7.2.0, 7.3.0, 5.3.0, 5.4.57, 6.4.51, 8.1.0, 5.0.0, 5.2.0, 6.1.0",
+        "fixedVersion": "7.2.0, 5.4.57, 6.1.0, 6.3.0, 7.4.24, 6.4.51, 7.1.0, 7.3.0, 7.4.0, 8.1.12, 5.0.0, 5.2.0, 5.3.0, 6.2.0, 6.4.0, 5.1.0, 5.4.0, 8.1.0",
         "severity": "UNKNOWN",
         "title": "When the proxy option isn't set, HttpClient takes the proxy from envir ..."
       },
@@ -2460,7 +2468,7 @@
         "id": "CVE-2026-118514",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.7",
-        "fixedVersion": "6.4.50, 5.3.0, 6.1.0, 6.4.0, 7.3.0, 7.4.0, 4.0.0, 7.2.0, 8.1.11, 7.1.0, 3.0.0, 5.1.0, 5.2.0, 5.4.56, 6.2.0, 5.0.0, 5.4.0, 6.3.0, 7.4.23, 8.1.0",
+        "fixedVersion": "5.1.0, 5.4.0, 5.4.56, 6.3.0, 6.4.0, 7.2.0, 3.0.0, 4.0.0, 7.3.0, 7.4.23, 8.1.0, 5.2.0, 6.2.0, 7.4.0, 8.1.11, 5.3.0, 6.1.0, 6.4.50, 7.1.0, 5.0.0",
         "severity": "UNKNOWN",
         "title": "In Symfony http-foundation prior to versions 5.4.56, 6.4.50, 7.4.23, a ..."
       },
@@ -2476,7 +2484,7 @@
         "id": "CVE-2026-133748",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.7",
-        "fixedVersion": "3.0.0, 4.0.0, 5.0.0, 6.2.0, 5.2.0, 6.4.0, 8.1.0, 8.1.11, 6.3.0, 6.4.50, 7.1.0, 5.3.0, 5.4.0, 5.4.57, 6.1.0, 7.2.0, 5.1.0, 7.3.0, 7.4.0, 7.4.23",
+        "fixedVersion": "5.3.0, 7.1.0, 4.0.0, 5.4.57, 6.2.0, 6.4.0, 7.2.0, 7.3.0, 7.4.0, 3.0.0, 6.4.50, 8.1.0, 8.1.11, 5.0.0, 5.1.0, 5.2.0, 5.4.0, 6.1.0, 6.3.0, 7.4.23",
         "severity": "UNKNOWN",
         "title": "NoPrivateNetworkHttpClient accepts a list of subnets to block instead  ..."
       },
@@ -2484,7 +2492,7 @@
         "id": "CVE-2026-135801",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.7",
-        "fixedVersion": "6.4.50, 7.4.0, 7.4.23, 8.1.0, 8.1.11, 5.4.56",
+        "fixedVersion": "8.1.11, 5.4.56, 6.4.50, 7.4.0, 7.4.23, 8.1.0",
         "severity": "UNKNOWN",
         "title": "Since the fix for CVE-2025-64500, Request::getPathInfo() strips the sc ..."
       },
@@ -2492,7 +2500,7 @@
         "id": "CVE-2026-135802",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.7",
-        "fixedVersion": "6.4.0, 2.6.0, 2.8.0, 4.3.0, 2.4.0, 3.2.0, 4.4.0, 6.4.50, 7.2.0, 2.5.0, 3.0.0, 5.3.0, 6.3.0, 7.3.0, 2.1.0, 8.1.11, 5.4.56, 6.1.0, 2.2.0, 2.3.0, 2.7.0, 3.3.0, 5.2.0, 3.4.0, 5.4.0, 7.1.0, 7.4.0, 4.0.0, 4.1.0, 5.1.0, 6.2.0, 7.4.23, 8.1.0, 3.1.0, 4.2.0, 5.0.0",
+        "fixedVersion": "2.7.0, 3.2.0, 4.2.0, 5.4.56, 2.5.0, 4.3.0, 5.1.0, 6.1.0, 6.4.50, 8.1.0, 8.1.11, 2.4.0, 4.0.0, 4.4.0, 5.2.0, 7.1.0, 7.2.0, 2.6.0, 5.4.0, 2.1.0, 2.8.0, 4.1.0, 6.3.0, 6.4.0, 2.3.0, 3.0.0, 3.3.0, 3.4.0, 5.3.0, 7.3.0, 7.4.0, 2.2.0, 3.1.0, 5.0.0, 6.2.0, 7.4.23",
         "severity": "UNKNOWN",
         "title": "When Request::getBaseUrl() does not find the script name at the start  ..."
       },
@@ -2500,7 +2508,7 @@
         "id": "CVE-2026-123792",
         "pkg": "symfony/yaml",
         "installedVersion": "v8.1.6",
-        "fixedVersion": "5.0.0, 5.4.56, 6.1.0, 6.4.0, 7.2.0, 4.0.0, 5.2.0, 5.3.0, 6.3.0, 7.3.0, 8.1.0, 8.1.11, 3.0.0, 5.4.0, 6.2.0, 6.4.50, 7.1.0, 5.1.0, 7.4.0, 7.4.23",
+        "fixedVersion": "7.1.0, 5.0.0, 5.2.0, 5.4.0, 6.4.0, 7.2.0, 4.0.0, 6.4.50, 7.3.0, 7.4.0, 7.4.23, 8.1.0, 5.3.0, 6.1.0, 6.2.0, 8.1.11, 3.0.0, 5.1.0, 5.4.56, 6.3.0",
         "severity": "UNKNOWN",
         "title": "The Symfony Yaml componentsInlineandParser, parse some YAML documents  ..."
       }

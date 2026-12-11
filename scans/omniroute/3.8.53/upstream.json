@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-10T15:04:09.057Z",
+  "scannedAt": "2026-12-11T16:06:16.270Z",
   "system": {
     "total": 236,
     "cves": [
@@ -265,7 +265,7 @@
         "installedVersion": "2.41-12+deb13u4",
         "fixedVersion": "2.41-12+deb13u6",
         "severity": "HIGH",
-        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+        "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
         "id": "CVE-2026-115819",
@@ -521,7 +521,7 @@
         "installedVersion": "2.41-12+deb13u4",
         "fixedVersion": "2.41-12+deb13u6",
         "severity": "HIGH",
-        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+        "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
         "id": "CVE-2026-115819",
@@ -1132,6 +1132,14 @@
         "title": "SQLite 3.23.0 before 3.53.2 contains a heap buffer over-read vulnerabi ..."
       },
       {
+        "id": "CVE-2026-145577",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
+      },
+      {
         "id": "CVE-2026-50812",
         "pkg": "libsqlite3-0",
         "installedVersion": "3.46.1-7+deb13u2",
@@ -1170,14 +1178,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
-      },
-      {
-        "id": "CVE-2026-145577",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.46.1-7+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
       },
       {
         "id": "CVE-2026-107496",
@@ -2030,7 +2030,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression"
       },
       {
         "id": "CVE-2026-140230",
@@ -2054,7 +2054,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via improper NUL byte handling in archive names"
       },
       {
         "id": "CVE-2026-140235",
@@ -2086,7 +2086,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Arbitrary file read or write via improper PAX header linkpath validation"
       },
       {
         "id": "CVE-2026-140240",
@@ -2094,7 +2094,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.2",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via crafted archive path handling"
       },
       {
         "id": "CVE-2026-140241",
@@ -2110,7 +2110,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "7.5.24",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+        "title": "tar: node-tar: Denial of Service via non-finite PAX header size"
       },
       {
         "id": "CVE-2026-140244",
@@ -2198,7 +2198,7 @@
         "installedVersion": "8.21.3",
         "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
         "severity": "HIGH",
-        "title": "ws is an open source WebSocket client and server for Node.js. Prior to ..."
+        "title": "ws: ws: Denial of Service via unbounded Pong response buffering"
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-10T15:06:32.854Z",
+  "scannedAt": "2026-12-11T16:08:32.814Z",
   "system": {
     "total": 1030,
     "cves": [
@@ -2081,7 +2081,7 @@
         "installedVersion": "2.41-12+deb13u5",
         "fixedVersion": "2.41-12+deb13u6",
         "severity": "HIGH",
-        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+        "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
         "id": "CVE-2026-115819",
@@ -2225,7 +2225,7 @@
         "installedVersion": "2.41-12+deb13u5",
         "fixedVersion": "2.41-12+deb13u6",
         "severity": "HIGH",
-        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+        "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
         "id": "CVE-2026-115819",
@@ -2424,7 +2424,7 @@
         "pkg": "libcdio19t64",
         "installedVersion": "2.2.0-4.1~deb13u1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "GNU libcdio 0.93 through 2.4.0 contains a NULL pointer dereference vul ..."
       },
       {
@@ -2505,7 +2505,7 @@
         "installedVersion": "2.4.10-3+deb13u2",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "A flaw was found in CUPS. The cupsd service does not properly handle s ..."
+        "title": "cups: Denial of service through inadequate timeouts for stalled chunked HTTP requests"
       },
       {
         "id": "CVE-2026-27447",
@@ -3449,7 +3449,7 @@
         "installedVersion": "1.16.2-2",
         "fixedVersion": "1.16.6-0+deb13u1",
         "severity": "HIGH",
-        "title": "A flaw was found in libdbus. When a system service uses libdbus as its ..."
+        "title": "dbus: dbus: privilege escalation via forged replies in libdbus"
       },
       {
         "id": "CVE-2026-120749",
@@ -3481,7 +3481,7 @@
         "installedVersion": "1.16.2-2",
         "fixedVersion": "1.16.6-0+deb13u1",
         "severity": "MEDIUM",
-        "title": "[dbus-daemon denial of service via forged replies]"
+        "title": "dbus: dbus: dbus-daemon denial of service via forged replies"
       },
       {
         "id": "CVE-2026-128885",
@@ -5064,7 +5064,7 @@
         "pkg": "libpango-1.0-0",
         "installedVersion": "1.56.3-1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "Pango 1.49.1 before 1.58.3 contains an out-of-bounds write in the attr ..."
       },
       {
@@ -5072,7 +5072,7 @@
         "pkg": "libpango-1.0-0",
         "installedVersion": "1.56.3-1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "Pango 1.49.3 before 1.58.3 contains a stack-based buffer overflow in p ..."
       },
       {
@@ -5080,7 +5080,7 @@
         "pkg": "libpangocairo-1.0-0",
         "installedVersion": "1.56.3-1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "Pango 1.49.1 before 1.58.3 contains an out-of-bounds write in the attr ..."
       },
       {
@@ -5088,7 +5088,7 @@
         "pkg": "libpangocairo-1.0-0",
         "installedVersion": "1.56.3-1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "Pango 1.49.3 before 1.58.3 contains a stack-based buffer overflow in p ..."
       },
       {
@@ -5096,7 +5096,7 @@
         "pkg": "libpangoft2-1.0-0",
         "installedVersion": "1.56.3-1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "Pango 1.49.1 before 1.58.3 contains an out-of-bounds write in the attr ..."
       },
       {
@@ -5104,7 +5104,7 @@
         "pkg": "libpangoft2-1.0-0",
         "installedVersion": "1.56.3-1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "Pango 1.49.3 before 1.58.3 contains a stack-based buffer overflow in p ..."
       },
       {
@@ -5884,6 +5884,14 @@
         "title": "SQLite 3.23.0 before 3.53.2 contains a heap buffer over-read vulnerabi ..."
       },
       {
+        "id": "CVE-2026-145577",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
+      },
+      {
         "id": "CVE-2026-50812",
         "pkg": "libsqlite3-0",
         "installedVersion": "3.46.1-7+deb13u2",
@@ -5922,14 +5930,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
-      },
-      {
-        "id": "CVE-2026-145577",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.46.1-7+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
       },
       {
         "id": "CVE-2026-95690",
@@ -8318,7 +8318,7 @@
         "installedVersion": "8.3.0",
         "fixedVersion": "7.18.3, 8.3.1",
         "severity": "HIGH",
-        "title": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling"
+        "title": "react-router: react-router: Denial of Service via regular expression route matching"
       },
       {
         "id": "CVE-2026-139994",
@@ -8374,7 +8374,7 @@
         "installedVersion": "8.21.1",
         "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
         "severity": "HIGH",
-        "title": "ws is an open source WebSocket client and server for Node.js. Prior to ..."
+        "title": "ws: ws: Denial of Service via unbounded Pong response buffering"
       },
       {
         "id": "GHSA-xmj3-9gf7-h52w",

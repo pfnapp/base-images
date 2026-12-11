@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-10T15:08:52.420Z",
+  "scannedAt": "2026-12-11T16:10:52.224Z",
   "system": {
     "total": 32,
     "cves": [
@@ -262,8 +262,16 @@
     ]
   },
   "app": {
-    "total": 16,
+    "total": 17,
     "cves": [
+      {
+        "id": "CVE-2026-116591",
+        "pkg": "github.com/klauspost/compress",
+        "installedVersion": "v1.20.1",
+        "fixedVersion": "1.20.2",
+        "severity": "HIGH",
+        "title": "github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input"
+      },
       {
         "id": "GO-2026-5932",
         "pkg": "golang.org/x/crypto",
@@ -294,7 +302,7 @@
         "installedVersion": "v0.60.0",
         "fixedVersion": "0.64.0",
         "severity": "UNKNOWN",
-        "title": "[x/net/idna, net/http: excessive CPU consumption in IDNA processing]"
+        "title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ..."
       },
       {
         "id": "CVE-2026-97047",
@@ -302,7 +310,7 @@
         "installedVersion": "v0.60.0",
         "fixedVersion": "0.64.0",
         "severity": "UNKNOWN",
-        "title": "[http2: avoid O(N^2) in trailer deduplication]"
+        "title": "A malicious backend returning a very large number of trailers could ca ..."
       },
       {
         "id": "CVE-2026-97054",
@@ -318,7 +326,7 @@
         "installedVersion": "v1.27.3",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[x/net/idna, net/http: excessive CPU consumption in IDNA processing]"
+        "title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ..."
       },
       {
         "id": "CVE-2026-97047",
@@ -326,7 +334,7 @@
         "installedVersion": "v1.27.3",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[http2: avoid O(N^2) in trailer deduplication]"
+        "title": "A malicious backend returning a very large number of trailers could ca ..."
       },
       {
         "id": "CVE-2026-97048",
@@ -334,7 +342,7 @@
         "installedVersion": "v1.27.3",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[all: avoid excessive allocations in MIME media type decoding]"
+        "title": "A maliciously-crafted Content-Type or Content-Disposition header could ..."
       },
       {
         "id": "CVE-2026-97049",
@@ -342,7 +350,7 @@
         "installedVersion": "v1.27.3",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[mime/multipart: don't pin a large content-disposition header]"
+        "title": "A Content-Disposition header containing a small field and/or file name ..."
       },
       {
         "id": "CVE-2026-97050",
@@ -350,7 +358,7 @@
         "installedVersion": "v1.27.3",
         "fixedVersion": "1.27.5",
         "severity": "UNKNOWN",
-        "title": "Excessive memory consumption from unused JSON errors in decoding in encoding/json"
+        "title": "When using the ReportErrorsWithLegacySemantics(true) option (always se ..."
       },
       {
         "id": "CVE-2026-97053",
@@ -358,13 +366,13 @@
         "installedVersion": "v1.27.3",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[net/http: avoid using HTTP/2 for proxy connections]"
+        "title": "Under certain circumstances, an HTTPS proxy could observe the content  ..."
       },
       {
         "id": "CVE-2026-133750",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.11",
-        "fixedVersion": "7.4.24, 8.1.0, 8.1.12",
+        "fixedVersion": "8.1.0, 8.1.12, 7.4.24",
         "severity": "UNKNOWN",
         "title": "Since Symfony 7.4, CachingHttpClient can cache the responses of HTTP c ..."
       },
@@ -372,7 +380,7 @@
         "id": "CVE-2026-133757",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.11",
-        "fixedVersion": "7.4.24, 8.1.0, 8.1.12, 5.4.57, 6.4.51, 7.2.0, 7.3.0, 7.4.0",
+        "fixedVersion": "8.1.12, 5.4.57, 6.4.51, 7.2.0, 7.3.0, 7.4.0, 7.4.24, 8.1.0",
         "severity": "UNKNOWN",
         "title": "Since Symfony 5.4.48, 6.4.16, 7.1.9 and 7.2.0, NoPrivateNetworkHttpCli ..."
       },
@@ -380,7 +388,7 @@
         "id": "CVE-2026-133758",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.11",
-        "fixedVersion": "7.3.0, 7.4.0, 7.4.24, 8.1.0, 8.1.12, 5.4.57, 6.4.51, 7.2.0",
+        "fixedVersion": "7.2.0, 7.3.0, 7.4.0, 7.4.24, 8.1.0, 8.1.12, 5.4.57, 6.4.51",
         "severity": "UNKNOWN",
         "title": "Since Symfony 5.4.48, 6.4.16, 7.1.9 and 7.2.0, NoPrivateNetworkHttpCli ..."
       },
@@ -388,7 +396,7 @@
         "id": "CVE-2026-134792",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.11",
-        "fixedVersion": "6.2.0, 6.4.0, 7.1.0, 8.1.12, 7.4.0, 7.4.24, 5.1.0, 5.4.0, 6.3.0, 7.2.0, 7.3.0, 5.3.0, 5.4.57, 6.4.51, 8.1.0, 5.0.0, 5.2.0, 6.1.0",
+        "fixedVersion": "7.2.0, 5.4.57, 6.1.0, 6.3.0, 7.4.24, 6.4.51, 7.1.0, 7.3.0, 7.4.0, 8.1.12, 5.0.0, 5.2.0, 5.3.0, 6.2.0, 6.4.0, 5.1.0, 5.4.0, 8.1.0",
         "severity": "UNKNOWN",
         "title": "When the proxy option isn't set, HttpClient takes the proxy from envir ..."
       }

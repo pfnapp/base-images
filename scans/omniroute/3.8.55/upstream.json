@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-10T15:03:39.962Z",
+  "scannedAt": "2026-12-11T16:05:56.474Z",
   "system": {
-    "total": 27,
+    "total": 44,
     "cves": [
       {
         "id": "CVE-2026-140118",
@@ -25,7 +25,7 @@
         "installedVersion": "13.1.0-r2",
         "fixedVersion": "13.2.0-r0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression"
       },
       {
         "id": "CVE-2026-140230",
@@ -49,7 +49,7 @@
         "installedVersion": "13.1.0-r2",
         "fixedVersion": "13.2.0-r0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via improper NUL byte handling in archive names"
       },
       {
         "id": "CVE-2026-140235",
@@ -81,7 +81,7 @@
         "installedVersion": "13.1.0-r2",
         "fixedVersion": "13.2.0-r0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Arbitrary file read or write via improper PAX header linkpath validation"
       },
       {
         "id": "CVE-2026-140240",
@@ -89,7 +89,7 @@
         "installedVersion": "13.1.0-r2",
         "fixedVersion": "13.2.0-r0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via crafted archive path handling"
       },
       {
         "id": "CVE-2026-140241",
@@ -105,7 +105,7 @@
         "installedVersion": "13.1.0-r2",
         "fixedVersion": "13.1.0-r3",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+        "title": "tar: node-tar: Denial of Service via non-finite PAX header size"
       },
       {
         "id": "CVE-2026-140244",
@@ -188,12 +188,148 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
       },
       {
+        "id": "CVE-2026-143941",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "HIGH",
+        "title": "nodejs: Node.js: Denial of Service via use-after-free in HTTP/2 stream resets"
+      },
+      {
+        "id": "CVE-2026-143942",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "HIGH",
+        "title": "nodejs: Node.js: User impersonation via incomplete TLS renegotiation certificate validation"
+      },
+      {
+        "id": "CVE-2026-143943",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "HIGH",
+        "title": "nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification"
+      },
+      {
+        "id": "CVE-2026-143948",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "HIGH",
+        "title": "nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing"
+      },
+      {
+        "id": "CVE-2026-143884",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "MEDIUM",
+        "title": "nodejs: Node.js: Denial of Service via improper HTTP/2 session teardown"
+      },
+      {
+        "id": "CVE-2026-143936",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "MEDIUM",
+        "title": "nodejs: Node.js: Denial of Service via improper HTTP/2 session memory accounting"
+      },
+      {
+        "id": "CVE-2026-143937",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "MEDIUM",
+        "title": "nodejs: Node.js: Unauthorized access via improper TLS session resumption"
+      },
+      {
+        "id": "CVE-2026-143938",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "MEDIUM",
+        "title": "nodejs: Node.js: Mutual TLS authentication bypass via improper SNI trust store handling"
+      },
+      {
+        "id": "CVE-2026-143940",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "MEDIUM",
+        "title": "nodejs: Node.js: Client certificate revocation bypass via certificate-less SNI context handling"
+      },
+      {
+        "id": "CVE-2026-143946",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "MEDIUM",
+        "title": "nodejs: Node.js: Unauthorized file access via Permission Model race condition"
+      },
+      {
+        "id": "CVE-2026-143947",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "MEDIUM",
+        "title": "nodejs: Node.js: Client certificate authorization bypass via TLS session resumption"
+      },
+      {
+        "id": "CVE-2026-143949",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "MEDIUM",
+        "title": "nodejs: nodejs: Authorization bypass via omitted network block list during server transfer to worker threads"
+      },
+      {
+        "id": "CVE-2026-144275",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "MEDIUM",
+        "title": "nodejs: Node.js: Information disclosure via improper proxy credential sanitization"
+      },
+      {
+        "id": "CVE-2026-144276",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "MEDIUM",
+        "title": "nodejs: nodejs: Information disclosure via TLS certificate validation bypass"
+      },
+      {
+        "id": "CVE-2026-144277",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "MEDIUM",
+        "title": "nodejs: Node.js: Information disclosure via TLS session resumption hostname verification bypass"
+      },
+      {
+        "id": "CVE-2026-144283",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "MEDIUM",
+        "title": "nodejs: nodejs: Authorization bypass via improper socket handling during TLS connection rejection"
+      },
+      {
+        "id": "CVE-2026-123873",
+        "pkg": "nodejs-26",
+        "installedVersion": "26.14.0-r0",
+        "fixedVersion": "26.15.0-r0",
+        "severity": "LOW",
+        "title": "nodejs: Node.js: Information disclosure via Permission Model heap snapshot bypass"
+      },
+      {
         "id": "CVE-2026-140242",
         "pkg": "npm-12",
         "installedVersion": "12.2.3-r2",
         "fixedVersion": "12.2.3-r5",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+        "title": "tar: node-tar: Denial of Service via non-finite PAX header size"
       },
       {
         "id": "CVE-2026-140006",

@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-10T15:04:49.126Z",
+  "scannedAt": "2026-12-11T16:07:06.879Z",
   "system": {
     "total": 479,
     "cves": [
@@ -2708,6 +2708,14 @@
         "title": "SQLite 3.23.0 before 3.53.2 contains a heap buffer over-read vulnerabi ..."
       },
       {
+        "id": "CVE-2026-145577",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
+      },
+      {
         "id": "CVE-2026-50812",
         "pkg": "libsqlite3-0",
         "installedVersion": "3.46.1-7+deb13u2",
@@ -2746,14 +2754,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
-      },
-      {
-        "id": "CVE-2026-145577",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.46.1-7+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
       },
       {
         "id": "CVE-2026-95690",
@@ -3838,7 +3838,7 @@
     ]
   },
   "app": {
-    "total": 69,
+    "total": 45,
     "cves": [
       {
         "id": "CVE-2026-126210",
@@ -3879,22 +3879,6 @@
         "fixedVersion": "8.1.0",
         "severity": "MEDIUM",
         "title": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)"
-      },
-      {
-        "id": "CVE-2026-144292",
-        "pkg": "dompurify",
-        "installedVersion": "3.4.17",
-        "fixedVersion": "3.5.0",
-        "severity": "HIGH",
-        "title": "DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathM ..."
-      },
-      {
-        "id": "CVE-2026-140391",
-        "pkg": "dompurify",
-        "installedVersion": "3.4.17",
-        "fixedVersion": "3.4.18",
-        "severity": "MEDIUM",
-        "title": "DOMPurify before 3.4.18 contains a SAFE_FOR_TEMPLATES bypass that allo ..."
       },
       {
         "id": "CVE-2026-141469",
@@ -4025,22 +4009,6 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
       },
       {
-        "id": "CVE-2026-140118",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140119",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
         "id": "CVE-2026-140119",
         "pkg": "tar",
         "installedVersion": "7.5.22",
@@ -4054,23 +4022,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140229",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140230",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path"
+        "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression"
       },
       {
         "id": "CVE-2026-140230",
@@ -4089,36 +4041,12 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
       },
       {
-        "id": "CVE-2026-140231",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
         "id": "CVE-2026-140234",
         "pkg": "tar",
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140234",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140235",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ..."
+        "title": "tar: node-tar: Denial of Service via improper NUL byte handling in archive names"
       },
       {
         "id": "CVE-2026-140235",
@@ -4130,22 +4058,6 @@
       },
       {
         "id": "CVE-2026-140236",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140236",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140238",
         "pkg": "tar",
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
@@ -4166,15 +4078,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140239",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Arbitrary file read or write via improper PAX header linkpath validation"
       },
       {
         "id": "CVE-2026-140240",
@@ -4182,23 +4086,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.2",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140240",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.2",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140241",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+        "title": "tar: node-tar: Denial of Service via crafted archive path handling"
       },
       {
         "id": "CVE-2026-140241",
@@ -4214,23 +4102,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "7.5.24",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
-      },
-      {
-        "id": "CVE-2026-140242",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "7.5.24",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
-      },
-      {
-        "id": "CVE-2026-140244",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via non-finite PAX header size"
       },
       {
         "id": "CVE-2026-140244",
@@ -4249,31 +4121,7 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
       },
       {
-        "id": "CVE-2026-140245",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
-      },
-      {
         "id": "CVE-2026-140246",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140246",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
-      },
-      {
-        "id": "CVE-2026-140247",
         "pkg": "tar",
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
@@ -4297,31 +4145,7 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
       },
       {
-        "id": "CVE-2026-140248",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
-      },
-      {
         "id": "CVE-2026-140249",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
-      },
-      {
-        "id": "CVE-2026-140249",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
-      },
-      {
-        "id": "CVE-2026-140250",
         "pkg": "tar",
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
@@ -4345,22 +4169,6 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
       },
       {
-        "id": "CVE-2026-140251",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
-      },
-      {
-        "id": "CVE-2026-140252",
-        "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
-      },
-      {
         "id": "CVE-2026-140252",
         "pkg": "tar",
         "installedVersion": "7.5.22",
@@ -4377,12 +4185,12 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
       },
       {
-        "id": "CVE-2026-140237",
+        "id": "CVE-2026-140240",
         "pkg": "tar",
-        "installedVersion": "7.5.22",
-        "fixedVersion": "8.0.0",
-        "severity": "MEDIUM",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+        "installedVersion": "8.0.0",
+        "fixedVersion": "8.0.2",
+        "severity": "HIGH",
+        "title": "tar: node-tar: Denial of Service via crafted archive path handling"
       },
       {
         "id": "CVE-2026-140009",
@@ -4390,7 +4198,7 @@
         "installedVersion": "8.22.0",
         "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
         "severity": "HIGH",
-        "title": "ws is an open source WebSocket client and server for Node.js. Prior to ..."
+        "title": "ws: ws: Denial of Service via unbounded Pong response buffering"
       }
     ]
   }

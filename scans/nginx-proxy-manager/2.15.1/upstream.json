@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-10T15:08:49.598Z",
+  "scannedAt": "2026-12-11T16:10:48.685Z",
   "system": {
-    "total": 9313,
+    "total": 9319,
     "cves": [
       {
         "id": "CVE-2026-119618",
@@ -12,12 +12,52 @@
         "title": "httpd:2.4/mod_http2: mod_http2: httpd: Remote code execution in mod_http2"
       },
       {
+        "id": "CVE-2026-137827",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "CRITICAL",
+        "title": "mod_http2: mod_http2: race condition in host name lookups can lead to heap corruption and possible RCE"
+      },
+      {
         "id": "CVE-2026-106023",
         "pkg": "apache2-utils",
         "installedVersion": "2.4.67-1~deb13u2",
         "fixedVersion": "2.4.71-1~deb13u1",
         "severity": "HIGH",
         "title": "mod_md: httpd: Denial of Service via NULL pointer dereference in mod_md"
+      },
+      {
+        "id": "CVE-2026-121991",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "HIGH",
+        "title": "httpd: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient"
+      },
+      {
+        "id": "CVE-2026-130807",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "HIGH",
+        "title": "httpd: mod_ssl UAF in connection shutdown with HTTP/2"
+      },
+      {
+        "id": "CVE-2026-138782",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "HIGH",
+        "title": "mod_http2: mod_http2 method pseudo-header NULL pointer dereference"
+      },
+      {
+        "id": "CVE-2026-141404",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "HIGH",
+        "title": "mod_http2: mod_http2 assertion in stream setup"
       },
       {
         "id": "CVE-2026-34355",
@@ -116,12 +156,44 @@
         "title": "httpd: httpd: Authentication bypass via credential replay in mod_auth_digest"
       },
       {
+        "id": "CVE-2026-106165",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "MEDIUM",
+        "title": "httpd: mod_ssl HTTP/2 per-location authentication bypass"
+      },
+      {
         "id": "CVE-2026-109163",
         "pkg": "apache2-utils",
         "installedVersion": "2.4.67-1~deb13u2",
         "fixedVersion": "2.4.71-1~deb13u1",
         "severity": "MEDIUM",
         "title": "httpd: httpd: Denial of Service via stack-based buffer overflow in mod_vhost_alias"
+      },
+      {
+        "id": "CVE-2026-128881",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "MEDIUM",
+        "title": "httpd: mod_authn_socache race conditions"
+      },
+      {
+        "id": "CVE-2026-136280",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "MEDIUM",
+        "title": "httpd: event MPM defer_linger_chain UAF"
+      },
+      {
+        "id": "CVE-2026-137884",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "MEDIUM",
+        "title": "mod_http2: mod_http2 mmap() use-after-free"
       },
       {
         "id": "CVE-2026-29170",
@@ -308,6 +380,38 @@
         "title": "httpd: mod_negotiation CRLF injection via untrusted file names in directories with MultiViews enabled"
       },
       {
+        "id": "CVE-2026-130902",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "LOW",
+        "title": "httpd: htcacheclean escalations of privileges"
+      },
+      {
+        "id": "CVE-2026-135118",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "LOW",
+        "title": "httpd: mod_authnz_ldap incorrect authorization with \"AuthLDAPCompareDNOnServer  ON\" and \"Require ldap-dn\""
+      },
+      {
+        "id": "CVE-2026-138785",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "LOW",
+        "title": "mod_http2: mod_http2 race condition in allocator"
+      },
+      {
+        "id": "CVE-2026-140065",
+        "pkg": "apache2-utils",
+        "installedVersion": "2.4.67-1~deb13u2",
+        "fixedVersion": "2.4.72-1~deb13u1",
+        "severity": "LOW",
+        "title": "httpd: mod_ssl per-directory SSLVerifyDepth bypass"
+      },
+      {
         "id": "CVE-2026-29167",
         "pkg": "apache2-utils",
         "installedVersion": "2.4.67-1~deb13u2",
@@ -348,116 +452,12 @@
         "title": "httpd: httpd: Denial of Service via crafted HTTP response bodies in mod_proxy_html"
       },
       {
-        "id": "CVE-2026-106165",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-121991",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-128881",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-130807",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-130902",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-135118",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-136280",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-137827",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-137884",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-138782",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-138785",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-140065",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-141404",
-        "pkg": "apache2-utils",
-        "installedVersion": "2.4.67-1~deb13u2",
-        "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
-      },
-      {
         "id": "CVE-2026-58577",
         "pkg": "apache2-utils",
         "installedVersion": "2.4.67-1~deb13u2",
         "fixedVersion": "2.4.72-1~deb13u1",
-        "severity": "UNKNOWN",
-        "title": "Title Not Available"
+        "severity": "LOW",
+        "title": "mod_http2: mod_http2 Use-After-Free in nghttp2 user_data"
       },
       {
         "id": "CVE-2026-109518",
@@ -4649,7 +4649,7 @@
         "installedVersion": "2.41-12+deb13u3",
         "fixedVersion": "2.41-12+deb13u6",
         "severity": "HIGH",
-        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+        "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
         "id": "CVE-2026-115819",
@@ -4921,7 +4921,7 @@
         "installedVersion": "2.41-12+deb13u3",
         "fixedVersion": "2.41-12+deb13u6",
         "severity": "HIGH",
-        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+        "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
         "id": "CVE-2026-115819",
@@ -5193,7 +5193,7 @@
         "installedVersion": "2.41-12+deb13u3",
         "fixedVersion": "2.41-12+deb13u6",
         "severity": "HIGH",
-        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+        "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
         "id": "CVE-2026-115819",
@@ -5465,7 +5465,7 @@
         "installedVersion": "2.41-12+deb13u3",
         "fixedVersion": "2.41-12+deb13u6",
         "severity": "HIGH",
-        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+        "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
         "id": "CVE-2026-115819",
@@ -11916,6 +11916,14 @@
         "title": "SQLite 3.23.0 before 3.53.2 contains a heap buffer over-read vulnerabi ..."
       },
       {
+        "id": "CVE-2026-145577",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
+      },
+      {
         "id": "CVE-2026-50812",
         "pkg": "libsqlite3-0",
         "installedVersion": "3.46.1-7+deb13u1",
@@ -11954,14 +11962,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
-      },
-      {
-        "id": "CVE-2026-145577",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.46.1-7+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
       },
       {
         "id": "CVE-2026-55199",
@@ -12946,14 +12946,6 @@
         "fixedVersion": "None",
         "severity": "CRITICAL",
         "title": "kernel: kernel: ksmbd: Unauthorized file access via improper access control evaluation"
-      },
-      {
-        "id": "CVE-2026-143150",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.90-2",
-        "fixedVersion": "6.12.121-1",
-        "severity": "CRITICAL",
-        "title": "kernel: kernel: Denial of service via use-after-free in TCP Fast Open accept processing"
       },
       {
         "id": "CVE-2026-98432",
@@ -13956,6 +13948,14 @@
         "title": "kernel: kernel: Denial of Service via unvalidated packet routing state in SRv6 Netfilter processing"
       },
       {
+        "id": "CVE-2026-143150",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "6.12.121-1",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Denial of service via use-after-free in TCP Fast Open accept processing"
+      },
+      {
         "id": "CVE-2026-143152",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.90-2",
@@ -14066,6 +14066,14 @@
         "fixedVersion": "6.12.121-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Denial of service or arbitrary code execution via TCP socket use-after-free"
+      },
+      {
+        "id": "CVE-2026-143204",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "6.12.121-1",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Denial of service via invalid TCP socket state transitions"
       },
       {
         "id": "CVE-2026-143205",
@@ -14380,6 +14388,14 @@
         "title": "kernel: kernel: bnxt_re: Denial of service via unvalidated SRQ parameters"
       },
       {
+        "id": "CVE-2026-143466",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "6.12.121-1",
+        "severity": "HIGH",
+        "title": "kernel: kernel: Denial of Service via IPV6_ADDRFORM socket option handling"
+      },
+      {
         "id": "CVE-2026-143467",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.90-2",
@@ -14474,6 +14490,14 @@
         "fixedVersion": "6.12.121-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Data corruption via unrevoked pNFS file layouts during XFS extent swapping"
+      },
+      {
+        "id": "CVE-2026-143532",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "6.12.121-1",
+        "severity": "HIGH",
+        "title": "kernel: kernel: unauthorized port binding via SO_REUSEPORT cache validation flaw"
       },
       {
         "id": "CVE-2026-143534",
@@ -14633,7 +14657,7 @@
         "installedVersion": "6.12.90-2",
         "fixedVersion": "6.12.121-1",
         "severity": "HIGH",
-        "title": "kernel: kernel: Denial of service via use-after-free in vmwgfx driver"
+        "title": "kernel: ZDI-CAN-31271:Linux vmwgfx DRM Driver Improper Update of Reference Count Local Privilege Escalation Vulnerability"
       },
       {
         "id": "CVE-2026-143645",
@@ -14882,6 +14906,14 @@
         "fixedVersion": "6.12.94-1",
         "severity": "HIGH",
         "title": "kernel: net/sched: act_pedit: extend the writable skb range per key"
+      },
+      {
+        "id": "CVE-2026-52910",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "6.12.94-1",
+        "severity": "HIGH",
+        "title": "kernel: bpf: Free reuseport cBPF prog after RCU grace period"
       },
       {
         "id": "CVE-2026-52911",
@@ -18042,6 +18074,14 @@
         "fixedVersion": "6.12.111-1",
         "severity": "HIGH",
         "title": "kernel: scsi: mpt3sas: Avoid out-of-bounds cpumask_of_node() call in _base_assign_reply_queues()"
+      },
+      {
+        "id": "CVE-2026-98096",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "6.12.111-1",
+        "severity": "HIGH",
+        "title": "kernel: ipv6: sr: restore network header before routing and forwarding"
       },
       {
         "id": "CVE-2026-98103",
@@ -26556,14 +26596,6 @@
         "title": "kernel: kernel: Acceptance of forged network packets via TCP Fast Open connection deferral"
       },
       {
-        "id": "CVE-2026-143204",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.90-2",
-        "fixedVersion": "6.12.121-1",
-        "severity": "MEDIUM",
-        "title": "kernel: kernel: Denial of service via invalid TCP socket state transitions"
-      },
-      {
         "id": "CVE-2026-143206",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.90-2",
@@ -27732,14 +27764,6 @@
         "title": "kernel: kernel: Denial of Service via memory leak in network packet segmentation error handling"
       },
       {
-        "id": "CVE-2026-143466",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.90-2",
-        "fixedVersion": "6.12.121-1",
-        "severity": "MEDIUM",
-        "title": "kernel: kernel: Denial of Service via IPV6_ADDRFORM socket option handling"
-      },
-      {
         "id": "CVE-2026-143472",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.90-2",
@@ -28042,14 +28066,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "kernel: kernel: denial of service via userfaultfd state inconsistency during process fork"
-      },
-      {
-        "id": "CVE-2026-143532",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.90-2",
-        "fixedVersion": "6.12.121-1",
-        "severity": "MEDIUM",
-        "title": "kernel: kernel: unauthorized port binding via SO_REUSEPORT cache validation flaw"
       },
       {
         "id": "CVE-2026-143533",
@@ -29300,6 +29316,38 @@
         "title": "kernel: kernel: Denial of service via race condition in page allocation during memory hot-plugging"
       },
       {
+        "id": "CVE-2026-145923",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via use-after-free in Xen event channel handling"
+      },
+      {
+        "id": "CVE-2026-145926",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: Kernel: Denial of Service via stale network hash configuration in Xen netback driver"
+      },
+      {
+        "id": "CVE-2026-145927",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service in Xen block backend driver via premature device release"
+      },
+      {
+        "id": "CVE-2026-145928",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "6.12.121-1",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via out-of-bounds write in smscufx driver"
+      },
+      {
         "id": "CVE-2026-23007",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.90-2",
@@ -30402,14 +30450,6 @@
         "fixedVersion": "6.12.94-1",
         "severity": "MEDIUM",
         "title": "kernel: ip6_vti: set netns_immutable on the fallback device"
-      },
-      {
-        "id": "CVE-2026-52910",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.90-2",
-        "fixedVersion": "6.12.94-1",
-        "severity": "MEDIUM",
-        "title": "kernel: bpf: Free reuseport cBPF prog after RCU grace period"
       },
       {
         "id": "CVE-2026-52913",
@@ -53372,14 +53412,6 @@
         "title": "kernel: af_packet: Don't cast tpacket_hdr.tp_len to int in tpacket_parse_header()"
       },
       {
-        "id": "CVE-2026-98096",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.90-2",
-        "fixedVersion": "6.12.111-1",
-        "severity": "MEDIUM",
-        "title": "kernel: ipv6: sr: restore network header before routing and forwarding"
-      },
-      {
         "id": "CVE-2026-98097",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.90-2",
@@ -71724,6 +71756,22 @@
         "title": "[Kernel: Unprivileged user can freeze journald]"
       },
       {
+        "id": "CVE-2026-145924",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
+      },
+      {
+        "id": "CVE-2026-145925",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.90-2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
+      },
+      {
         "id": "CVE-2026-53612",
         "pkg": "login",
         "installedVersion": "1:4.16.0-2+really2.41-5",
@@ -75014,7 +75062,7 @@
         "installedVersion": "7.5.11",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression"
       },
       {
         "id": "CVE-2026-140230",
@@ -75038,7 +75086,7 @@
         "installedVersion": "7.5.11",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via improper NUL byte handling in archive names"
       },
       {
         "id": "CVE-2026-140235",
@@ -75070,7 +75118,7 @@
         "installedVersion": "7.5.11",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Arbitrary file read or write via improper PAX header linkpath validation"
       },
       {
         "id": "CVE-2026-140240",
@@ -75078,7 +75126,7 @@
         "installedVersion": "7.5.11",
         "fixedVersion": "8.0.2",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via crafted archive path handling"
       },
       {
         "id": "CVE-2026-140242",
@@ -75086,7 +75134,7 @@
         "installedVersion": "7.5.11",
         "fixedVersion": "7.5.24",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+        "title": "tar: node-tar: Denial of Service via non-finite PAX header size"
       },
       {
         "id": "CVE-2026-140244",
@@ -75214,7 +75262,7 @@
         "installedVersion": "7.5.15",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression"
       },
       {
         "id": "CVE-2026-140230",
@@ -75238,7 +75286,7 @@
         "installedVersion": "7.5.15",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via improper NUL byte handling in archive names"
       },
       {
         "id": "CVE-2026-140235",
@@ -75270,7 +75318,7 @@
         "installedVersion": "7.5.15",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Arbitrary file read or write via improper PAX header linkpath validation"
       },
       {
         "id": "CVE-2026-140240",
@@ -75278,7 +75326,7 @@
         "installedVersion": "7.5.15",
         "fixedVersion": "8.0.2",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via crafted archive path handling"
       },
       {
         "id": "CVE-2026-140242",
@@ -75286,7 +75334,7 @@
         "installedVersion": "7.5.15",
         "fixedVersion": "7.5.24",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+        "title": "tar: node-tar: Denial of Service via non-finite PAX header size"
       },
       {
         "id": "CVE-2026-140244",
@@ -75518,7 +75566,7 @@
         "installedVersion": "2026.5.20",
         "fixedVersion": "2026.10.18",
         "severity": "CRITICAL",
-        "title": "certifi: Certifi: Removal of emSign root cerificate"
+        "title": "python-certifi: Certifi: Distrust eMudhra intermediate CA certificates due to security concerns"
       },
       {
         "id": "CVE-2026-69247",

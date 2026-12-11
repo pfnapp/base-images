@@ -1,11 +1,11 @@
 {
-  "scannedAt": "2026-12-10T15:07:11.015Z",
+  "scannedAt": "2026-12-11T16:09:15.558Z",
   "system": {
     "total": 0,
     "cves": []
   },
   "app": {
-    "total": 4,
+    "total": 5,
     "cves": [
       {
         "id": "CVE-2023-36308",
@@ -14,6 +14,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "disintegration Imaging 1.6.2 allows attackers to cause a panic (becaus ..."
+      },
+      {
+        "id": "CVE-2026-116591",
+        "pkg": "github.com/klauspost/compress",
+        "installedVersion": "v1.19.1",
+        "fixedVersion": "1.20.2",
+        "severity": "HIGH",
+        "title": "github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input"
       },
       {
         "id": "GO-2026-5932",
@@ -29,7 +37,7 @@
         "installedVersion": "v0.62.0",
         "fixedVersion": "0.64.0",
         "severity": "UNKNOWN",
-        "title": "[x/net/idna, net/http: excessive CPU consumption in IDNA processing]"
+        "title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ..."
       },
       {
         "id": "CVE-2026-97047",
@@ -37,7 +45,7 @@
         "installedVersion": "v0.62.0",
         "fixedVersion": "0.64.0",
         "severity": "UNKNOWN",
-        "title": "[http2: avoid O(N^2) in trailer deduplication]"
+        "title": "A malicious backend returning a very large number of trailers could ca ..."
       }
     ]
   }

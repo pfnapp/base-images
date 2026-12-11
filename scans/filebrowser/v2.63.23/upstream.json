@@ -1,11 +1,11 @@
 {
-  "scannedAt": "2026-12-10T15:07:11.015Z",
+  "scannedAt": "2026-12-11T16:09:15.558Z",
   "system": {
     "total": 0,
     "cves": []
   },
   "app": {
-    "total": 40,
+    "total": 41,
     "cves": [
       {
         "id": "CVE-2023-36308",
@@ -14,6 +14,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "disintegration Imaging 1.6.2 allows attackers to cause a panic (becaus ..."
+      },
+      {
+        "id": "CVE-2026-116591",
+        "pkg": "github.com/klauspost/compress",
+        "installedVersion": "v1.19.1",
+        "fixedVersion": "1.20.2",
+        "severity": "HIGH",
+        "title": "github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input"
       },
       {
         "id": "CVE-2026-56854",
@@ -109,7 +117,7 @@
         "installedVersion": "v0.57.0",
         "fixedVersion": "0.64.0",
         "severity": "UNKNOWN",
-        "title": "[x/net/idna, net/http: excessive CPU consumption in IDNA processing]"
+        "title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ..."
       },
       {
         "id": "CVE-2026-97047",
@@ -117,7 +125,7 @@
         "installedVersion": "v0.57.0",
         "fixedVersion": "0.64.0",
         "severity": "UNKNOWN",
-        "title": "[http2: avoid O(N^2) in trailer deduplication]"
+        "title": "A malicious backend returning a very large number of trailers could ca ..."
       },
       {
         "id": "CVE-2026-56851",
@@ -285,7 +293,7 @@
         "installedVersion": "v1.26.5",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[x/net/idna, net/http: excessive CPU consumption in IDNA processing]"
+        "title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ..."
       },
       {
         "id": "CVE-2026-97047",
@@ -293,7 +301,7 @@
         "installedVersion": "v1.26.5",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[http2: avoid O(N^2) in trailer deduplication]"
+        "title": "A malicious backend returning a very large number of trailers could ca ..."
       },
       {
         "id": "CVE-2026-97048",
@@ -301,7 +309,7 @@
         "installedVersion": "v1.26.5",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[all: avoid excessive allocations in MIME media type decoding]"
+        "title": "A maliciously-crafted Content-Type or Content-Disposition header could ..."
       },
       {
         "id": "CVE-2026-97049",
@@ -309,7 +317,7 @@
         "installedVersion": "v1.26.5",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[mime/multipart: don't pin a large content-disposition header]"
+        "title": "A Content-Disposition header containing a small field and/or file name ..."
       },
       {
         "id": "CVE-2026-97050",
@@ -317,7 +325,7 @@
         "installedVersion": "v1.26.5",
         "fixedVersion": "1.27.5",
         "severity": "UNKNOWN",
-        "title": "Excessive memory consumption from unused JSON errors in decoding in encoding/json"
+        "title": "When using the ReportErrorsWithLegacySemantics(true) option (always se ..."
       },
       {
         "id": "CVE-2026-97053",
@@ -325,7 +333,7 @@
         "installedVersion": "v1.26.5",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "UNKNOWN",
-        "title": "[net/http: avoid using HTTP/2 for proxy connections]"
+        "title": "Under certain circumstances, an HTTPS proxy could observe the content  ..."
       }
     ]
   }

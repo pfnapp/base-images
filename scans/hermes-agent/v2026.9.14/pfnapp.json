@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-10T15:06:54.730Z",
+  "scannedAt": "2026-12-11T16:08:53.940Z",
   "system": {
     "total": 2665,
     "cves": [
@@ -9761,7 +9761,7 @@
         "installedVersion": "2.41-12+deb13u4",
         "fixedVersion": "2.41-12+deb13u6",
         "severity": "HIGH",
-        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+        "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
         "id": "CVE-2026-115819",
@@ -10017,7 +10017,7 @@
         "installedVersion": "2.41-12+deb13u4",
         "fixedVersion": "2.41-12+deb13u6",
         "severity": "HIGH",
-        "title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ..."
+        "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
         "id": "CVE-2026-115819",
@@ -10328,7 +10328,7 @@
         "pkg": "libcdio19t64",
         "installedVersion": "2.2.0-4.1~deb13u1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "GNU libcdio 0.93 through 2.4.0 contains a NULL pointer dereference vul ..."
       },
       {
@@ -10409,7 +10409,7 @@
         "installedVersion": "2.4.10-3+deb13u2",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "A flaw was found in CUPS. The cupsd service does not properly handle s ..."
+        "title": "cups: Denial of service through inadequate timeouts for stalled chunked HTTP requests"
       },
       {
         "id": "CVE-2026-27447",
@@ -11385,7 +11385,7 @@
         "installedVersion": "1.16.2-2",
         "fixedVersion": "1.16.6-0+deb13u1",
         "severity": "HIGH",
-        "title": "A flaw was found in libdbus. When a system service uses libdbus as its ..."
+        "title": "dbus: dbus: privilege escalation via forged replies in libdbus"
       },
       {
         "id": "CVE-2026-120749",
@@ -11417,7 +11417,7 @@
         "installedVersion": "1.16.2-2",
         "fixedVersion": "1.16.6-0+deb13u1",
         "severity": "MEDIUM",
-        "title": "[dbus-daemon denial of service via forged replies]"
+        "title": "dbus: dbus: dbus-daemon denial of service via forged replies"
       },
       {
         "id": "CVE-2026-128885",
@@ -13672,7 +13672,7 @@
         "pkg": "libpango-1.0-0",
         "installedVersion": "1.56.3-1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "Pango 1.49.1 before 1.58.3 contains an out-of-bounds write in the attr ..."
       },
       {
@@ -13680,7 +13680,7 @@
         "pkg": "libpango-1.0-0",
         "installedVersion": "1.56.3-1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "Pango 1.49.3 before 1.58.3 contains a stack-based buffer overflow in p ..."
       },
       {
@@ -13688,7 +13688,7 @@
         "pkg": "libpangocairo-1.0-0",
         "installedVersion": "1.56.3-1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "Pango 1.49.1 before 1.58.3 contains an out-of-bounds write in the attr ..."
       },
       {
@@ -13696,7 +13696,7 @@
         "pkg": "libpangocairo-1.0-0",
         "installedVersion": "1.56.3-1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "Pango 1.49.3 before 1.58.3 contains a stack-based buffer overflow in p ..."
       },
       {
@@ -13704,7 +13704,7 @@
         "pkg": "libpangoft2-1.0-0",
         "installedVersion": "1.56.3-1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "Pango 1.49.1 before 1.58.3 contains an out-of-bounds write in the attr ..."
       },
       {
@@ -13712,7 +13712,7 @@
         "pkg": "libpangoft2-1.0-0",
         "installedVersion": "1.56.3-1",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "Pango 1.49.3 before 1.58.3 contains a stack-based buffer overflow in p ..."
       },
       {
@@ -15788,6 +15788,14 @@
         "title": "SQLite 3.23.0 before 3.53.2 contains a heap buffer over-read vulnerabi ..."
       },
       {
+        "id": "CVE-2026-145577",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
+      },
+      {
         "id": "CVE-2026-50812",
         "pkg": "libsqlite3-0",
         "installedVersion": "3.46.1-7+deb13u2",
@@ -15826,14 +15834,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
-      },
-      {
-        "id": "CVE-2026-145577",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.46.1-7+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
       },
       {
         "id": "CVE-2026-84782",
@@ -21622,7 +21622,7 @@
         "installedVersion": "8.3.0",
         "fixedVersion": "7.18.3, 8.3.1",
         "severity": "HIGH",
-        "title": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling"
+        "title": "react-router: react-router: Denial of Service via regular expression route matching"
       },
       {
         "id": "CVE-2026-139994",
@@ -21710,7 +21710,7 @@
         "installedVersion": "7.5.16",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression"
       },
       {
         "id": "CVE-2026-140230",
@@ -21734,7 +21734,7 @@
         "installedVersion": "7.5.16",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via improper NUL byte handling in archive names"
       },
       {
         "id": "CVE-2026-140235",
@@ -21766,7 +21766,7 @@
         "installedVersion": "7.5.16",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Arbitrary file read or write via improper PAX header linkpath validation"
       },
       {
         "id": "CVE-2026-140240",
@@ -21774,7 +21774,7 @@
         "installedVersion": "7.5.16",
         "fixedVersion": "8.0.2",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via crafted archive path handling"
       },
       {
         "id": "CVE-2026-140242",
@@ -21782,7 +21782,7 @@
         "installedVersion": "7.5.16",
         "fixedVersion": "7.5.24",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+        "title": "tar: node-tar: Denial of Service via non-finite PAX header size"
       },
       {
         "id": "CVE-2026-140244",
@@ -22166,7 +22166,7 @@
         "installedVersion": "8.21.1",
         "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
         "severity": "HIGH",
-        "title": "ws is an open source WebSocket client and server for Node.js. Prior to ..."
+        "title": "ws: ws: Denial of Service via unbounded Pong response buffering"
       },
       {
         "id": "CVE-2026-102268",
@@ -22454,7 +22454,7 @@
         "installedVersion": "2026.5.20",
         "fixedVersion": "2026.10.18",
         "severity": "CRITICAL",
-        "title": "certifi: Certifi: Removal of emSign root cerificate"
+        "title": "python-certifi: Certifi: Distrust eMudhra intermediate CA certificates due to security concerns"
       },
       {
         "id": "CVE-2026-84381",

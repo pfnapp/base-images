@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-10T15:05:52.602Z",
+  "scannedAt": "2026-12-11T16:08:02.484Z",
   "system": {
     "total": 30,
     "cves": [
@@ -246,7 +246,7 @@
     ]
   },
   "app": {
-    "total": 117,
+    "total": 119,
     "cves": [
       {
         "id": "CVE-2026-118663",
@@ -558,7 +558,7 @@
         "installedVersion": "3.0.7",
         "fixedVersion": "4.2.1, 3.0.10, 2.0.11",
         "severity": "MEDIUM",
-        "title": "http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival"
+        "title": "http-proxy-middleware: http-proxy-middleware: HTTP request smuggling via improper request body handling"
       },
       {
         "id": "CVE-2026-101910",
@@ -681,6 +681,14 @@
         "title": "mongodb: MongoDB Node.js driver: Information disclosure via premature connection pool reuse"
       },
       {
+        "id": "CVE-2026-126835",
+        "pkg": "mongodb",
+        "installedVersion": "6.11.0",
+        "fixedVersion": "7.9.0",
+        "severity": "MEDIUM",
+        "title": "mongodb: MongoDB Node.js driver: Information disclosure via improper permitted-host validation during OIDC authentication"
+      },
+      {
         "id": "CVE-2026-126837",
         "pkg": "mongodb",
         "installedVersion": "6.21.0",
@@ -695,6 +703,14 @@
         "fixedVersion": "6.22.0, 7.8.0",
         "severity": "HIGH",
         "title": "mongodb: MongoDB Node.js driver: Information disclosure via premature connection pool reuse"
+      },
+      {
+        "id": "CVE-2026-126835",
+        "pkg": "mongodb",
+        "installedVersion": "6.21.0",
+        "fixedVersion": "7.9.0",
+        "severity": "MEDIUM",
+        "title": "mongodb: MongoDB Node.js driver: Information disclosure via improper permitted-host validation during OIDC authentication"
       },
       {
         "id": "CVE-2026-104844",
@@ -806,7 +822,7 @@
         "installedVersion": "7.5.21",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression"
       },
       {
         "id": "CVE-2026-140230",
@@ -830,7 +846,7 @@
         "installedVersion": "7.5.21",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via improper NUL byte handling in archive names"
       },
       {
         "id": "CVE-2026-140235",
@@ -862,7 +878,7 @@
         "installedVersion": "7.5.21",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Arbitrary file read or write via improper PAX header linkpath validation"
       },
       {
         "id": "CVE-2026-140240",
@@ -870,7 +886,7 @@
         "installedVersion": "7.5.21",
         "fixedVersion": "8.0.2",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via crafted archive path handling"
       },
       {
         "id": "CVE-2026-140242",
@@ -878,7 +894,7 @@
         "installedVersion": "7.5.21",
         "fixedVersion": "7.5.24",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+        "title": "tar: node-tar: Denial of Service via non-finite PAX header size"
       },
       {
         "id": "CVE-2026-140244",
@@ -958,7 +974,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression"
       },
       {
         "id": "CVE-2026-140230",
@@ -982,7 +998,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via improper NUL byte handling in archive names"
       },
       {
         "id": "CVE-2026-140235",
@@ -1014,7 +1030,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.0",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Arbitrary file read or write via improper PAX header linkpath validation"
       },
       {
         "id": "CVE-2026-140240",
@@ -1022,7 +1038,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.2",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+        "title": "tar: node-tar: Denial of Service via crafted archive path handling"
       },
       {
         "id": "CVE-2026-140241",
@@ -1038,7 +1054,7 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "7.5.24",
         "severity": "HIGH",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+        "title": "tar: node-tar: Denial of Service via non-finite PAX header size"
       },
       {
         "id": "CVE-2026-140244",
@@ -1182,7 +1198,7 @@
         "installedVersion": "8.21.1",
         "fixedVersion": "5.2.8, 6.2.7, 7.5.14, 8.23.0",
         "severity": "HIGH",
-        "title": "ws is an open source WebSocket client and server for Node.js. Prior to ..."
+        "title": "ws: ws: Denial of Service via unbounded Pong response buffering"
       }
     ]
   }
