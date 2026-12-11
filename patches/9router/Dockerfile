@@ -1,4 +1,4 @@
-ARG TAG=0.5.131
+ARG TAG=0.6.1
 
 FROM docker.io/decolua/9router:${TAG}
 
