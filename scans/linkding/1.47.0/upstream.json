@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-14T15:22:47.112Z",
+  "scannedAt": "2026-12-15T20:05:07.034Z",
   "system": {
-    "total": 6509,
+    "total": 6545,
     "cves": [
       {
         "id": "CVE-2026-109518",
@@ -153,23 +153,7 @@
         "installedVersion": "8.14.1-2+deb13u4",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "pause UAF from within callback"
-      },
-      {
-        "id": "CVE-2026-111481",
-        "pkg": "curl",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "server-set cookie still aborts cookie jar load"
-      },
-      {
-        "id": "CVE-2026-111482",
-        "pkg": "curl",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "libssh2 known hosts prefix match"
+        "title": "curl: curl_easy_pause UAF from within callback - #653"
       },
       {
         "id": "CVE-2026-111878",
@@ -177,23 +161,7 @@
         "installedVersion": "8.14.1-2+deb13u4",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "OpenSSL provider UAF on TLS shutdown"
-      },
-      {
-        "id": "CVE-2026-111950",
-        "pkg": "curl",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "TLS session cache diff scheme reuse"
-      },
-      {
-        "id": "CVE-2026-111951",
-        "pkg": "curl",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "curl -OJ truncate without filename"
+        "title": "curl: OpenSSL provider UAF on TLS shutdown"
       },
       {
         "id": "CVE-2026-111952",
@@ -201,7 +169,7 @@
         "installedVersion": "8.14.1-2+deb13u4",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "OpenSSL provider use-after-free again"
+        "title": "curl: OpenSSL provider use-after-free again"
       },
       {
         "id": "CVE-2026-111954",
@@ -209,7 +177,7 @@
         "installedVersion": "8.14.1-2+deb13u4",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "upload reader failed redirect UAF"
+        "title": "curl: upload reader failed redirect UAF"
       },
       {
         "id": "CVE-2026-11856",
@@ -220,28 +188,12 @@
         "title": "curl: curl: Information disclosure via incorrect Digest authentication header reuse"
       },
       {
-        "id": "CVE-2026-124333",
-        "pkg": "curl",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "pinning bypass with TLS early data"
-      },
-      {
-        "id": "CVE-2026-124334",
-        "pkg": "curl",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "SCP upload failure ignored"
-      },
-      {
         "id": "CVE-2026-125700",
         "pkg": "curl",
         "installedVersion": "8.14.1-2+deb13u4",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "borrowed header list duphandle UAF"
+        "title": "curl: borrowed header list duphandle UAF"
       },
       {
         "id": "CVE-2026-19931",
@@ -356,12 +308,68 @@
         "title": "curl: curl: local interface connection reuse mixup"
       },
       {
+        "id": "CVE-2026-111481",
+        "pkg": "curl",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: server-set cookie still aborts cookie jar load - #654"
+      },
+      {
+        "id": "CVE-2026-111482",
+        "pkg": "curl",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: libssh2 known hosts prefix match"
+      },
+      {
+        "id": "CVE-2026-111950",
+        "pkg": "curl",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: TLS session cache diff scheme reuse"
+      },
+      {
+        "id": "CVE-2026-111951",
+        "pkg": "curl",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: curl -OJ truncate without filename"
+      },
+      {
         "id": "CVE-2026-115528",
         "pkg": "curl",
         "installedVersion": "8.14.1-2+deb13u4",
         "fixedVersion": "None",
         "severity": "LOW",
-        "title": "wolfSSL TLS connect without cert"
+        "title": "curl: wolfSSL TLS connect without cert"
+      },
+      {
+        "id": "CVE-2026-124333",
+        "pkg": "curl",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: pinning bypass with TLS early data"
+      },
+      {
+        "id": "CVE-2026-124334",
+        "pkg": "curl",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: SCP upload failure ignored"
+      },
+      {
+        "id": "CVE-2026-124335",
+        "pkg": "curl",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin - #683"
       },
       {
         "id": "CVE-2026-13608",
@@ -540,14 +548,6 @@
         "title": "curl: curl: Man-in-the-middle attack via SSH host key bypass"
       },
       {
-        "id": "CVE-2026-124335",
-        "pkg": "curl",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "schannel refcount UAF"
-      },
-      {
         "id": "CVE-2026-102473",
         "pkg": "dash",
         "installedVersion": "0.5.12-12",
@@ -572,20 +572,20 @@
         "title": "diffutils: heap‑based buffer overflow due to multiple signed integer overflows in line‑mapping calculations"
       },
       {
+        "id": "CVE-2026-91094",
+        "pkg": "dpkg",
+        "installedVersion": "1.22.21",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "dpkg: dpkg: Arbitrary file modification or deletion via symlink traversal in quilt packages"
+      },
+      {
         "id": "CVE-2026-2219",
         "pkg": "dpkg",
         "installedVersion": "1.22.21",
         "fixedVersion": "1.22.22",
         "severity": "MEDIUM",
         "title": "It was discovered that dpkg-deb (a component of dpkg, the Debian packa ..."
-      },
-      {
-        "id": "CVE-2026-91094",
-        "pkg": "dpkg",
-        "installedVersion": "1.22.21",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "A directory traversal bug was discovered when unpacking 3.0 (quilt) so ..."
       },
       {
         "id": "CVE-2026-102010",
@@ -836,6 +836,62 @@
         "title": "krb5: Memory leak at /krb5/src/lib/gssapi/krb5/k5sealv3.c"
       },
       {
+        "id": "CVE-2026-131917",
+        "pkg": "krb5-locales",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "krb5-locales",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
+      },
+      {
+        "id": "CVE-2026-137717",
+        "pkg": "krb5-locales",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "krb5-locales",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144713",
+        "pkg": "krb5-locales",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "krb5-locales",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "krb5-locales",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
         "id": "CVE-2026-54370",
         "pkg": "libacl1",
         "installedVersion": "2.3.2-2+b1",
@@ -988,6 +1044,14 @@
         "title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ..."
       },
       {
+        "id": "CVE-2026-148716",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u3",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "glibc: glibc: Denial of Service via malformed DNS response handling"
+      },
+      {
         "id": "CVE-2026-18374",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u3",
@@ -1210,14 +1274,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
-      },
-      {
-        "id": "CVE-2026-148716",
-        "pkg": "libc-bin",
-        "installedVersion": "2.41-12+deb13u3",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "An application processing a crafted response from a compromised DNS se ..."
       },
       {
         "id": "CVE-2026-136270",
@@ -1268,6 +1324,14 @@
         "title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ..."
       },
       {
+        "id": "CVE-2026-148716",
+        "pkg": "libc-dev-bin",
+        "installedVersion": "2.41-12+deb13u3",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "glibc: glibc: Denial of Service via malformed DNS response handling"
+      },
+      {
         "id": "CVE-2026-18374",
         "pkg": "libc-dev-bin",
         "installedVersion": "2.41-12+deb13u3",
@@ -1490,14 +1554,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
-      },
-      {
-        "id": "CVE-2026-148716",
-        "pkg": "libc-dev-bin",
-        "installedVersion": "2.41-12+deb13u3",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "An application processing a crafted response from a compromised DNS se ..."
       },
       {
         "id": "CVE-2026-136270",
@@ -1548,6 +1604,14 @@
         "title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ..."
       },
       {
+        "id": "CVE-2026-148716",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u3",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "glibc: glibc: Denial of Service via malformed DNS response handling"
+      },
+      {
         "id": "CVE-2026-18374",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u3",
@@ -1770,14 +1834,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
-      },
-      {
-        "id": "CVE-2026-148716",
-        "pkg": "libc6",
-        "installedVersion": "2.41-12+deb13u3",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "An application processing a crafted response from a compromised DNS se ..."
       },
       {
         "id": "CVE-2026-136270",
@@ -1828,6 +1884,14 @@
         "title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ..."
       },
       {
+        "id": "CVE-2026-148716",
+        "pkg": "libc6-dev",
+        "installedVersion": "2.41-12+deb13u3",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "glibc: glibc: Denial of Service via malformed DNS response handling"
+      },
+      {
         "id": "CVE-2026-18374",
         "pkg": "libc6-dev",
         "installedVersion": "2.41-12+deb13u3",
@@ -2050,14 +2114,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
-      },
-      {
-        "id": "CVE-2026-148716",
-        "pkg": "libc6-dev",
-        "installedVersion": "2.41-12+deb13u3",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "An application processing a crafted response from a compromised DNS se ..."
       },
       {
         "id": "CVE-2026-4878",
@@ -2089,23 +2145,7 @@
         "installedVersion": "8.14.1-2+deb13u4",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "pause UAF from within callback"
-      },
-      {
-        "id": "CVE-2026-111481",
-        "pkg": "libcurl4t64",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "server-set cookie still aborts cookie jar load"
-      },
-      {
-        "id": "CVE-2026-111482",
-        "pkg": "libcurl4t64",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "libssh2 known hosts prefix match"
+        "title": "curl: curl_easy_pause UAF from within callback - #653"
       },
       {
         "id": "CVE-2026-111878",
@@ -2113,23 +2153,7 @@
         "installedVersion": "8.14.1-2+deb13u4",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "OpenSSL provider UAF on TLS shutdown"
-      },
-      {
-        "id": "CVE-2026-111950",
-        "pkg": "libcurl4t64",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "TLS session cache diff scheme reuse"
-      },
-      {
-        "id": "CVE-2026-111951",
-        "pkg": "libcurl4t64",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "curl -OJ truncate without filename"
+        "title": "curl: OpenSSL provider UAF on TLS shutdown"
       },
       {
         "id": "CVE-2026-111952",
@@ -2137,7 +2161,7 @@
         "installedVersion": "8.14.1-2+deb13u4",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "OpenSSL provider use-after-free again"
+        "title": "curl: OpenSSL provider use-after-free again"
       },
       {
         "id": "CVE-2026-111954",
@@ -2145,7 +2169,7 @@
         "installedVersion": "8.14.1-2+deb13u4",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "upload reader failed redirect UAF"
+        "title": "curl: upload reader failed redirect UAF"
       },
       {
         "id": "CVE-2026-11856",
@@ -2156,28 +2180,12 @@
         "title": "curl: curl: Information disclosure via incorrect Digest authentication header reuse"
       },
       {
-        "id": "CVE-2026-124333",
-        "pkg": "libcurl4t64",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "pinning bypass with TLS early data"
-      },
-      {
-        "id": "CVE-2026-124334",
-        "pkg": "libcurl4t64",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "SCP upload failure ignored"
-      },
-      {
         "id": "CVE-2026-125700",
         "pkg": "libcurl4t64",
         "installedVersion": "8.14.1-2+deb13u4",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "borrowed header list duphandle UAF"
+        "title": "curl: borrowed header list duphandle UAF"
       },
       {
         "id": "CVE-2026-19931",
@@ -2292,12 +2300,68 @@
         "title": "curl: curl: local interface connection reuse mixup"
       },
       {
+        "id": "CVE-2026-111481",
+        "pkg": "libcurl4t64",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: server-set cookie still aborts cookie jar load - #654"
+      },
+      {
+        "id": "CVE-2026-111482",
+        "pkg": "libcurl4t64",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: libssh2 known hosts prefix match"
+      },
+      {
+        "id": "CVE-2026-111950",
+        "pkg": "libcurl4t64",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: TLS session cache diff scheme reuse"
+      },
+      {
+        "id": "CVE-2026-111951",
+        "pkg": "libcurl4t64",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: curl -OJ truncate without filename"
+      },
+      {
         "id": "CVE-2026-115528",
         "pkg": "libcurl4t64",
         "installedVersion": "8.14.1-2+deb13u4",
         "fixedVersion": "None",
         "severity": "LOW",
-        "title": "wolfSSL TLS connect without cert"
+        "title": "curl: wolfSSL TLS connect without cert"
+      },
+      {
+        "id": "CVE-2026-124333",
+        "pkg": "libcurl4t64",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: pinning bypass with TLS early data"
+      },
+      {
+        "id": "CVE-2026-124334",
+        "pkg": "libcurl4t64",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: SCP upload failure ignored"
+      },
+      {
+        "id": "CVE-2026-124335",
+        "pkg": "libcurl4t64",
+        "installedVersion": "8.14.1-2+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin - #683"
       },
       {
         "id": "CVE-2026-13608",
@@ -2474,14 +2538,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "curl: curl: Man-in-the-middle attack via SSH host key bypass"
-      },
-      {
-        "id": "CVE-2026-124335",
-        "pkg": "libcurl4t64",
-        "installedVersion": "8.14.1-2+deb13u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "schannel refcount UAF"
       },
       {
         "id": "CVE-2026-102010",
@@ -2796,6 +2852,62 @@
         "title": "krb5: Memory leak at /krb5/src/lib/gssapi/krb5/k5sealv3.c"
       },
       {
+        "id": "CVE-2026-131917",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
+      },
+      {
+        "id": "CVE-2026-137717",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144713",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
         "id": "CVE-2026-107364",
         "pkg": "libk5crypto3",
         "installedVersion": "1.21.3-5+deb13u1",
@@ -2980,6 +3092,62 @@
         "title": "krb5: Memory leak at /krb5/src/lib/gssapi/krb5/k5sealv3.c"
       },
       {
+        "id": "CVE-2026-131917",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
+      },
+      {
+        "id": "CVE-2026-137717",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144713",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
         "id": "CVE-2026-107364",
         "pkg": "libkrb5-3",
         "installedVersion": "1.21.3-5+deb13u1",
@@ -3164,6 +3332,62 @@
         "title": "krb5: Memory leak at /krb5/src/lib/gssapi/krb5/k5sealv3.c"
       },
       {
+        "id": "CVE-2026-131917",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
+      },
+      {
+        "id": "CVE-2026-137717",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144713",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
         "id": "CVE-2026-107364",
         "pkg": "libkrb5support0",
         "installedVersion": "1.21.3-5+deb13u1",
@@ -3346,6 +3570,62 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "krb5: Memory leak at /krb5/src/lib/gssapi/krb5/k5sealv3.c"
+      },
+      {
+        "id": "CVE-2026-131917",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
+      },
+      {
+        "id": "CVE-2026-137717",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144713",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-53612",
@@ -6116,6 +6396,14 @@
         "title": "kernel: kernel: ksmbd: Unauthorized file access via improper access control evaluation"
       },
       {
+        "id": "CVE-2026-145924",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.101-1",
+        "fixedVersion": "None",
+        "severity": "CRITICAL",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
+      },
+      {
         "id": "CVE-2026-98432",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -6570,14 +6858,6 @@
         "fixedVersion": "6.12.121-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Use-after-free in eBPF subsystem via race condition during network device unregistration"
-      },
-      {
-        "id": "CVE-2026-139310",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "None",
-        "severity": "HIGH",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
       },
       {
         "id": "CVE-2026-139316",
@@ -7540,14 +7820,6 @@
         "title": "kernel: kernel: Denial of Service via IPV6_ADDRFORM socket option handling"
       },
       {
-        "id": "CVE-2026-143467",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "None",
-        "severity": "HIGH",
-        "title": "kernel: kernel: Memory corruption via out-of-bounds write in vhost subsystem"
-      },
-      {
         "id": "CVE-2026-143470",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -7882,6 +8154,14 @@
         "fixedVersion": "6.12.121-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Denial of service via repeated I/O cancellation in pNFS flexfiles layout"
+      },
+      {
+        "id": "CVE-2026-145925",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.101-1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
       },
       {
         "id": "CVE-2026-23102",
@@ -9956,14 +10236,6 @@
         "title": "kernel: kernel: Denial of Service via out-of-bounds read in libceph"
       },
       {
-        "id": "CVE-2026-99906",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "None",
-        "severity": "HIGH",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  K ..."
-      },
-      {
         "id": "CVE-2026-99915",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -11660,6 +11932,14 @@
         "title": "kernel: kernel: Denial of Service via NULL pointer dereference on uninitialized controls in uvcvideo"
       },
       {
+        "id": "CVE-2026-138925",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.101-1",
+        "fixedVersion": "6.12.117-1",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Potential data loss in dm-writecache via improper metadata flushing"
+      },
+      {
         "id": "CVE-2026-138926",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -11986,6 +12266,14 @@
         "fixedVersion": "6.12.117-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via divide-by-zero error in IR Toy driver"
+      },
+      {
+        "id": "CVE-2026-138994",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.101-1",
+        "fixedVersion": "6.12.118-1",
+        "severity": "MEDIUM",
+        "title": "kernel: media: serial_ir: Fix race condition where timer can be re-armed"
       },
       {
         "id": "CVE-2026-138995",
@@ -13068,6 +13356,14 @@
         "title": "kernel: kernel: Denial of Service in ibmveth driver via malformed packet headers"
       },
       {
+        "id": "CVE-2026-139236",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.101-1",
+        "fixedVersion": "6.12.121-1",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via race condition in the ibmveth driver"
+      },
+      {
         "id": "CVE-2026-139237",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -13434,6 +13730,14 @@
         "fixedVersion": "6.12.121-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via kernel stack overflow in BPF subsystem"
+      },
+      {
+        "id": "CVE-2026-139310",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.101-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via use-after-free in BPF socket storage iterator"
       },
       {
         "id": "CVE-2026-139311",
@@ -14524,6 +14828,14 @@
         "title": "kernel: kernel: Denial of Service via register access during Rockchip USBDP PHY re-initialization"
       },
       {
+        "id": "CVE-2026-139546",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.101-1",
+        "fixedVersion": "6.12.121-1",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via missing memory barrier in ARM SMMUv3 driver"
+      },
+      {
         "id": "CVE-2026-139548",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -14964,6 +15276,14 @@
         "title": "kernel: kernel: Denial of Service via malformed ACPI CPPC package header"
       },
       {
+        "id": "CVE-2026-139666",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.101-1",
+        "fixedVersion": "6.12.121-1",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via use-after-free in Exynos interconnect driver"
+      },
+      {
         "id": "CVE-2026-139667",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -15065,7 +15385,7 @@
         "installedVersion": "6.12.101-1",
         "fixedVersion": "6.12.121-1",
         "severity": "MEDIUM",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+        "title": "kernel: kernel: rtw88: information disclosure via uninitialized SDIO transfer padding"
       },
       {
         "id": "CVE-2026-139690",
@@ -31148,14 +31468,6 @@
         "title": "kernel: RDMA/rvt: Return NULL after port allocation failure"
       },
       {
-        "id": "CVE-2026-93105",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "6.12.115-2",
-        "severity": "MEDIUM",
-        "title": "kernel: esp: do not unref managed frag pages in esp_ssg_unref()"
-      },
-      {
         "id": "CVE-2026-93107",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -33332,14 +33644,6 @@
         "title": "kernel: configfs: pin the symlink target's dirent instead of chasing ->ci_dentry"
       },
       {
-        "id": "CVE-2026-97951",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "6.12.111-1",
-        "severity": "MEDIUM",
-        "title": "kernel: scsi: target: iscsi: Fix hang for aborted WRITE_PENDING commands"
-      },
-      {
         "id": "CVE-2026-97952",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -34794,14 +35098,6 @@
         "fixedVersion": "6.12.113-1",
         "severity": "MEDIUM",
         "title": "kernel: xfrm: use hlist_del_init_rcu for state_cache and state_cache_input"
-      },
-      {
-        "id": "CVE-2026-98231",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "6.12.113-1",
-        "severity": "MEDIUM",
-        "title": "kernel: xfrm: serialize state GC with device state flush"
       },
       {
         "id": "CVE-2026-98236",
@@ -37620,14 +37916,6 @@
         "title": "kernel: wifi: ath9k_htc: bound TX aggregation to MAX_TX_BUF_SIZE"
       },
       {
-        "id": "CVE-2026-98828",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "6.12.113-1",
-        "severity": "MEDIUM",
-        "title": "kernel: wifi: ath9k: reject short WMI command responses"
-      },
-      {
         "id": "CVE-2026-98829",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -37962,14 +38250,6 @@
         "fixedVersion": "6.12.111-1",
         "severity": "MEDIUM",
         "title": "kernel: wifi: iwlwifi: mvm: fix sched scan IE sizing"
-      },
-      {
-        "id": "CVE-2026-98890",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "6.12.111-1",
-        "severity": "MEDIUM",
-        "title": "kernel: wifi: libertas: reject short monitor TX frames"
       },
       {
         "id": "CVE-2026-98891",
@@ -38394,14 +38674,6 @@
         "fixedVersion": "6.12.113-1",
         "severity": "MEDIUM",
         "title": "kernel: namespace: refuse an automount below a mount that is in no namespace"
-      },
-      {
-        "id": "CVE-2026-98980",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "6.12.113-1",
-        "severity": "MEDIUM",
-        "title": "kernel: namei: don't reveal overmounted entries in refwalk"
       },
       {
         "id": "CVE-2026-98981",
@@ -42204,6 +42476,14 @@
         "title": "kernel: kernel: Denial of Service via USB disconnect in 9P gadget transport"
       },
       {
+        "id": "CVE-2026-99782",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.101-1",
+        "fixedVersion": "6.12.118-1",
+        "severity": "MEDIUM",
+        "title": "kernel: net/9p/usbg: also disable endpoints on p9_usbg_close"
+      },
+      {
         "id": "CVE-2026-99783",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -42521,7 +42801,7 @@
         "installedVersion": "6.12.101-1",
         "fixedVersion": "6.12.118-1",
         "severity": "MEDIUM",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+        "title": "kernel: kernel: Denial of Service via priority inversion in nvme-tcp"
       },
       {
         "id": "CVE-2026-99854",
@@ -42633,7 +42913,7 @@
         "installedVersion": "6.12.101-1",
         "fixedVersion": "6.12.117-1",
         "severity": "MEDIUM",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  L ..."
+        "title": "kernel: kernel: Denial of Service via unconditional SIGTRAP signal delivery in LoongArch"
       },
       {
         "id": "CVE-2026-99878",
@@ -42788,6 +43068,14 @@
         "title": "kernel: kernel: Denial of Service via deadlock during concurrent readahead and truncate in Ceph"
       },
       {
+        "id": "CVE-2026-99906",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.101-1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Information disclosure in KVM arm64 via improper CPU register switching"
+      },
+      {
         "id": "CVE-2026-99909",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -42873,7 +43161,7 @@
         "installedVersion": "6.12.101-1",
         "fixedVersion": "6.12.118-1",
         "severity": "MEDIUM",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+        "title": "kernel: kernel: Denial of Service via incorrect address calculation in hugetlb unmapping"
       },
       {
         "id": "CVE-2026-99930",
@@ -43932,14 +44220,6 @@
         "title": "kernel: kernel: ba431: Information disclosure via incorrect byte count calculation"
       },
       {
-        "id": "CVE-2026-138925",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "6.12.117-1",
-        "severity": "LOW",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
-      },
-      {
         "id": "CVE-2026-138927",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -44002,14 +44282,6 @@
         "fixedVersion": "6.12.117-1",
         "severity": "LOW",
         "title": "kernel: kernel: Information disclosure via uninitialized migration buffer in Intel QAT driver"
-      },
-      {
-        "id": "CVE-2026-138994",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "6.12.118-1",
-        "severity": "LOW",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
       },
       {
         "id": "CVE-2026-138996",
@@ -44308,14 +44580,6 @@
         "title": "kernel: kernel: ionic: Denial of Service via memory leak during probe failure"
       },
       {
-        "id": "CVE-2026-139236",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "6.12.121-1",
-        "severity": "LOW",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
-      },
-      {
         "id": "CVE-2026-139245",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -44532,14 +44796,6 @@
         "title": "kernel: kernel: unexpected USB 3.0 mode activation via PHY re-initialization in Rockchip driver"
       },
       {
-        "id": "CVE-2026-139546",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "6.12.121-1",
-        "severity": "LOW",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
-      },
-      {
         "id": "CVE-2026-139549",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -44642,14 +44898,6 @@
         "fixedVersion": "6.12.121-1",
         "severity": "LOW",
         "title": "kernel: kernel: Denial of Service via list corruption in RDMA core"
-      },
-      {
-        "id": "CVE-2026-139666",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "6.12.121-1",
-        "severity": "LOW",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
       },
       {
         "id": "CVE-2026-139668",
@@ -50748,14 +50996,6 @@
         "title": "kernel: kernel: Denial of Service via memory leak in 9P USB gadget transport"
       },
       {
-        "id": "CVE-2026-99782",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "6.12.118-1",
-        "severity": "LOW",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
-      },
-      {
         "id": "CVE-2026-99811",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.101-1",
@@ -51012,22 +51252,6 @@
         "title": "[Kernel: Unprivileged user can freeze journald]"
       },
       {
-        "id": "CVE-2026-145924",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
-      },
-      {
-        "id": "CVE-2026-145925",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.101-1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
-      },
-      {
         "id": "CVE-2026-53612",
         "pkg": "login",
         "installedVersion": "1:4.16.0-2+really2.41-5",
@@ -51114,6 +51338,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "[more related to CVE-2005-4890]"
+      },
+      {
+        "id": "CVE-2026-150246",
+        "pkg": "login.defs",
+        "installedVersion": "1:4.17.4-2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-150246"
       },
       {
         "id": "CVE-2026-53612",
@@ -51796,6 +52028,14 @@
         "title": "[more related to CVE-2005-4890]"
       },
       {
+        "id": "CVE-2026-150246",
+        "pkg": "passwd",
+        "installedVersion": "1:4.17.4-2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-150246"
+      },
+      {
         "id": "CVE-2026-13221",
         "pkg": "perl-base",
         "installedVersion": "5.40.1-6",
@@ -51946,6 +52186,54 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "perl: File:: Temp insecure temporary file handling"
+      },
+      {
+        "id": "CVE-2026-139841",
+        "pkg": "perl-base",
+        "installedVersion": "5.40.1-6",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "File::Path versions before 2.21 for Perl change the mode or owner of a ..."
+      },
+      {
+        "id": "CVE-2026-139842",
+        "pkg": "perl-base",
+        "installedVersion": "5.40.1-6",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "File::Path versions before 2.21 for Perl allow CPU and memory exhausti ..."
+      },
+      {
+        "id": "CVE-2026-139843",
+        "pkg": "perl-base",
+        "installedVersion": "5.40.1-6",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "File::Path versions before 2.21 for Perl allow memory exhaustion via a ..."
+      },
+      {
+        "id": "CVE-2026-139845",
+        "pkg": "perl-base",
+        "installedVersion": "5.40.1-6",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinit ..."
+      },
+      {
+        "id": "CVE-2026-151128",
+        "pkg": "perl-base",
+        "installedVersion": "5.40.1-6",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Module::Load versions before 0.40 for Perl allow code injection throug ..."
+      },
+      {
+        "id": "CVE-2026-151129",
+        "pkg": "perl-base",
+        "installedVersion": "5.40.1-6",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outsi ..."
       },
       {
         "id": "CVE-2026-5958",
