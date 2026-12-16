@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-15T20:03:48.497Z",
+  "scannedAt": "2026-12-16T12:08:43.364Z",
   "system": {
-    "total": 1354,
+    "total": 1358,
     "cves": [
       {
         "id": "CVE-2011-3374",
@@ -628,6 +628,46 @@
         "title": "ffmpeg: ffmpeg: Unauthorized media manipulation via insecure ZeroMQ socket binding"
       },
       {
+        "id": "CVE-2026-151034",
+        "pkg": "ffmpeg",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in showvolume filter"
+      },
+      {
+        "id": "CVE-2026-151036",
+        "pkg": "ffmpeg",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in waveform filter"
+      },
+      {
+        "id": "CVE-2026-151040",
+        "pkg": "ffmpeg",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in headphone filter"
+      },
+      {
+        "id": "CVE-2026-151041",
+        "pkg": "ffmpeg",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: arbitrary code execution via heap buffer overflow in DCT denoising filter"
+      },
+      {
+        "id": "CVE-2026-151042",
+        "pkg": "ffmpeg",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in video filter"
+      },
+      {
         "id": "CVE-2026-38350",
         "pkg": "ffmpeg",
         "installedVersion": "7:7.1.6-0+deb13u1",
@@ -828,28 +868,12 @@
         "title": "FFmpeg through 9.1 contains a heap out-of-bounds read vulnerability in ..."
       },
       {
-        "id": "CVE-2026-151034",
-        "pkg": "ffmpeg",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
         "id": "CVE-2026-151035",
         "pkg": "ffmpeg",
         "installedVersion": "7:7.1.6-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains an access of uninitialized pointer vulnera ..."
-      },
-      {
-        "id": "CVE-2026-151036",
-        "pkg": "ffmpeg",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151037",
@@ -874,30 +898,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains a NULL pointer dereference vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151040",
-        "pkg": "ffmpeg",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151041",
-        "pkg": "ffmpeg",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151042",
-        "pkg": "ffmpeg",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151043",
@@ -1324,6 +1324,14 @@
         "title": "avahi: Avahi: Denial of Service via crafted domain name over D-Bus"
       },
       {
+        "id": "CVE-2026-152646",
+        "pkg": "libavahi-client3",
+        "installedVersion": "0.8-16",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Avahi through 0.9-rc5 contains an improper verification of communicati ..."
+      },
+      {
         "id": "CVE-2024-52615",
         "pkg": "libavahi-common-data",
         "installedVersion": "0.8-16",
@@ -1412,6 +1420,14 @@
         "title": "avahi: Avahi: Denial of Service via crafted domain name over D-Bus"
       },
       {
+        "id": "CVE-2026-152646",
+        "pkg": "libavahi-common-data",
+        "installedVersion": "0.8-16",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Avahi through 0.9-rc5 contains an improper verification of communicati ..."
+      },
+      {
         "id": "CVE-2024-52615",
         "pkg": "libavahi-common3",
         "installedVersion": "0.8-16",
@@ -1500,6 +1516,14 @@
         "title": "avahi: Avahi: Denial of Service via crafted domain name over D-Bus"
       },
       {
+        "id": "CVE-2026-152646",
+        "pkg": "libavahi-common3",
+        "installedVersion": "0.8-16",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Avahi through 0.9-rc5 contains an improper verification of communicati ..."
+      },
+      {
         "id": "CVE-2026-107675",
         "pkg": "libavcodec61",
         "installedVersion": "7:7.1.6-0+deb13u1",
@@ -1610,6 +1634,46 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "ffmpeg: ffmpeg: Unauthorized media manipulation via insecure ZeroMQ socket binding"
+      },
+      {
+        "id": "CVE-2026-151034",
+        "pkg": "libavcodec61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in showvolume filter"
+      },
+      {
+        "id": "CVE-2026-151036",
+        "pkg": "libavcodec61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in waveform filter"
+      },
+      {
+        "id": "CVE-2026-151040",
+        "pkg": "libavcodec61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in headphone filter"
+      },
+      {
+        "id": "CVE-2026-151041",
+        "pkg": "libavcodec61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: arbitrary code execution via heap buffer overflow in DCT denoising filter"
+      },
+      {
+        "id": "CVE-2026-151042",
+        "pkg": "libavcodec61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in video filter"
       },
       {
         "id": "CVE-2026-38350",
@@ -1812,28 +1876,12 @@
         "title": "FFmpeg through 9.1 contains a heap out-of-bounds read vulnerability in ..."
       },
       {
-        "id": "CVE-2026-151034",
-        "pkg": "libavcodec61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
         "id": "CVE-2026-151035",
         "pkg": "libavcodec61",
         "installedVersion": "7:7.1.6-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains an access of uninitialized pointer vulnera ..."
-      },
-      {
-        "id": "CVE-2026-151036",
-        "pkg": "libavcodec61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151037",
@@ -1858,30 +1906,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains a NULL pointer dereference vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151040",
-        "pkg": "libavcodec61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151041",
-        "pkg": "libavcodec61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151042",
-        "pkg": "libavcodec61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151043",
@@ -2020,6 +2044,46 @@
         "title": "ffmpeg: ffmpeg: Unauthorized media manipulation via insecure ZeroMQ socket binding"
       },
       {
+        "id": "CVE-2026-151034",
+        "pkg": "libavdevice61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in showvolume filter"
+      },
+      {
+        "id": "CVE-2026-151036",
+        "pkg": "libavdevice61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in waveform filter"
+      },
+      {
+        "id": "CVE-2026-151040",
+        "pkg": "libavdevice61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in headphone filter"
+      },
+      {
+        "id": "CVE-2026-151041",
+        "pkg": "libavdevice61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: arbitrary code execution via heap buffer overflow in DCT denoising filter"
+      },
+      {
+        "id": "CVE-2026-151042",
+        "pkg": "libavdevice61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in video filter"
+      },
+      {
         "id": "CVE-2026-38350",
         "pkg": "libavdevice61",
         "installedVersion": "7:7.1.6-0+deb13u1",
@@ -2220,28 +2284,12 @@
         "title": "FFmpeg through 9.1 contains a heap out-of-bounds read vulnerability in ..."
       },
       {
-        "id": "CVE-2026-151034",
-        "pkg": "libavdevice61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
         "id": "CVE-2026-151035",
         "pkg": "libavdevice61",
         "installedVersion": "7:7.1.6-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains an access of uninitialized pointer vulnera ..."
-      },
-      {
-        "id": "CVE-2026-151036",
-        "pkg": "libavdevice61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151037",
@@ -2266,30 +2314,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains a NULL pointer dereference vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151040",
-        "pkg": "libavdevice61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151041",
-        "pkg": "libavdevice61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151042",
-        "pkg": "libavdevice61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151043",
@@ -2428,6 +2452,46 @@
         "title": "ffmpeg: ffmpeg: Unauthorized media manipulation via insecure ZeroMQ socket binding"
       },
       {
+        "id": "CVE-2026-151034",
+        "pkg": "libavfilter10",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in showvolume filter"
+      },
+      {
+        "id": "CVE-2026-151036",
+        "pkg": "libavfilter10",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in waveform filter"
+      },
+      {
+        "id": "CVE-2026-151040",
+        "pkg": "libavfilter10",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in headphone filter"
+      },
+      {
+        "id": "CVE-2026-151041",
+        "pkg": "libavfilter10",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: arbitrary code execution via heap buffer overflow in DCT denoising filter"
+      },
+      {
+        "id": "CVE-2026-151042",
+        "pkg": "libavfilter10",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in video filter"
+      },
+      {
         "id": "CVE-2026-38350",
         "pkg": "libavfilter10",
         "installedVersion": "7:7.1.6-0+deb13u1",
@@ -2628,28 +2692,12 @@
         "title": "FFmpeg through 9.1 contains a heap out-of-bounds read vulnerability in ..."
       },
       {
-        "id": "CVE-2026-151034",
-        "pkg": "libavfilter10",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
         "id": "CVE-2026-151035",
         "pkg": "libavfilter10",
         "installedVersion": "7:7.1.6-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains an access of uninitialized pointer vulnera ..."
-      },
-      {
-        "id": "CVE-2026-151036",
-        "pkg": "libavfilter10",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151037",
@@ -2674,30 +2722,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains a NULL pointer dereference vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151040",
-        "pkg": "libavfilter10",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151041",
-        "pkg": "libavfilter10",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151042",
-        "pkg": "libavfilter10",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151043",
@@ -2836,6 +2860,46 @@
         "title": "ffmpeg: ffmpeg: Unauthorized media manipulation via insecure ZeroMQ socket binding"
       },
       {
+        "id": "CVE-2026-151034",
+        "pkg": "libavformat61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in showvolume filter"
+      },
+      {
+        "id": "CVE-2026-151036",
+        "pkg": "libavformat61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in waveform filter"
+      },
+      {
+        "id": "CVE-2026-151040",
+        "pkg": "libavformat61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in headphone filter"
+      },
+      {
+        "id": "CVE-2026-151041",
+        "pkg": "libavformat61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: arbitrary code execution via heap buffer overflow in DCT denoising filter"
+      },
+      {
+        "id": "CVE-2026-151042",
+        "pkg": "libavformat61",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in video filter"
+      },
+      {
         "id": "CVE-2026-38350",
         "pkg": "libavformat61",
         "installedVersion": "7:7.1.6-0+deb13u1",
@@ -3036,28 +3100,12 @@
         "title": "FFmpeg through 9.1 contains a heap out-of-bounds read vulnerability in ..."
       },
       {
-        "id": "CVE-2026-151034",
-        "pkg": "libavformat61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
         "id": "CVE-2026-151035",
         "pkg": "libavformat61",
         "installedVersion": "7:7.1.6-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains an access of uninitialized pointer vulnera ..."
-      },
-      {
-        "id": "CVE-2026-151036",
-        "pkg": "libavformat61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151037",
@@ -3082,30 +3130,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains a NULL pointer dereference vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151040",
-        "pkg": "libavformat61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151041",
-        "pkg": "libavformat61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151042",
-        "pkg": "libavformat61",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151043",
@@ -3244,6 +3268,46 @@
         "title": "ffmpeg: ffmpeg: Unauthorized media manipulation via insecure ZeroMQ socket binding"
       },
       {
+        "id": "CVE-2026-151034",
+        "pkg": "libavutil59",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in showvolume filter"
+      },
+      {
+        "id": "CVE-2026-151036",
+        "pkg": "libavutil59",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in waveform filter"
+      },
+      {
+        "id": "CVE-2026-151040",
+        "pkg": "libavutil59",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in headphone filter"
+      },
+      {
+        "id": "CVE-2026-151041",
+        "pkg": "libavutil59",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: arbitrary code execution via heap buffer overflow in DCT denoising filter"
+      },
+      {
+        "id": "CVE-2026-151042",
+        "pkg": "libavutil59",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in video filter"
+      },
+      {
         "id": "CVE-2026-38350",
         "pkg": "libavutil59",
         "installedVersion": "7:7.1.6-0+deb13u1",
@@ -3444,28 +3508,12 @@
         "title": "FFmpeg through 9.1 contains a heap out-of-bounds read vulnerability in ..."
       },
       {
-        "id": "CVE-2026-151034",
-        "pkg": "libavutil59",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
         "id": "CVE-2026-151035",
         "pkg": "libavutil59",
         "installedVersion": "7:7.1.6-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains an access of uninitialized pointer vulnera ..."
-      },
-      {
-        "id": "CVE-2026-151036",
-        "pkg": "libavutil59",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151037",
@@ -3490,30 +3538,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains a NULL pointer dereference vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151040",
-        "pkg": "libavutil59",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151041",
-        "pkg": "libavutil59",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151042",
-        "pkg": "libavutil59",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151043",
@@ -4913,7 +4937,7 @@
         "installedVersion": "0.17030-1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-119252"
+        "title": "Error versions before 0.17032 for Perl allow CPU exhaustion via quadra ..."
       },
       {
         "id": "CVE-2026-137992",
@@ -6932,6 +6956,46 @@
         "title": "ffmpeg: ffmpeg: Unauthorized media manipulation via insecure ZeroMQ socket binding"
       },
       {
+        "id": "CVE-2026-151034",
+        "pkg": "libpostproc58",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in showvolume filter"
+      },
+      {
+        "id": "CVE-2026-151036",
+        "pkg": "libpostproc58",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in waveform filter"
+      },
+      {
+        "id": "CVE-2026-151040",
+        "pkg": "libpostproc58",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in headphone filter"
+      },
+      {
+        "id": "CVE-2026-151041",
+        "pkg": "libpostproc58",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: arbitrary code execution via heap buffer overflow in DCT denoising filter"
+      },
+      {
+        "id": "CVE-2026-151042",
+        "pkg": "libpostproc58",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in video filter"
+      },
+      {
         "id": "CVE-2026-38350",
         "pkg": "libpostproc58",
         "installedVersion": "7:7.1.6-0+deb13u1",
@@ -7132,28 +7196,12 @@
         "title": "FFmpeg through 9.1 contains a heap out-of-bounds read vulnerability in ..."
       },
       {
-        "id": "CVE-2026-151034",
-        "pkg": "libpostproc58",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
         "id": "CVE-2026-151035",
         "pkg": "libpostproc58",
         "installedVersion": "7:7.1.6-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains an access of uninitialized pointer vulnera ..."
-      },
-      {
-        "id": "CVE-2026-151036",
-        "pkg": "libpostproc58",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151037",
@@ -7178,30 +7226,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains a NULL pointer dereference vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151040",
-        "pkg": "libpostproc58",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151041",
-        "pkg": "libpostproc58",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151042",
-        "pkg": "libpostproc58",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151043",
@@ -7300,6 +7324,14 @@
         "title": "python: Python: Unauthorized cross-domain cookie deletion via expired Set-Cookie headers"
       },
       {
+        "id": "CVE-2026-147483",
+        "pkg": "libpython3.13-minimal",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "When http.client parsed a server response with multiple Content-Length ..."
+      },
+      {
         "id": "CVE-2026-15310",
         "pkg": "libpython3.13-minimal",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -7394,14 +7426,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "python: Python pkgutil.get_data(): Path Traversal via improper resource argument validation"
-      },
-      {
-        "id": "CVE-2026-147483",
-        "pkg": "libpython3.13-minimal",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "When http.client parsed a server response with multiple Content-Length ..."
       },
       {
         "id": "CVE-2025-12781",
@@ -7476,6 +7500,14 @@
         "title": "python: Python: Unauthorized cross-domain cookie deletion via expired Set-Cookie headers"
       },
       {
+        "id": "CVE-2026-147483",
+        "pkg": "libpython3.13-stdlib",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "When http.client parsed a server response with multiple Content-Length ..."
+      },
+      {
         "id": "CVE-2026-15310",
         "pkg": "libpython3.13-stdlib",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -7570,14 +7602,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "python: Python pkgutil.get_data(): Path Traversal via improper resource argument validation"
-      },
-      {
-        "id": "CVE-2026-147483",
-        "pkg": "libpython3.13-stdlib",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "When http.client parsed a server response with multiple Content-Length ..."
       },
       {
         "id": "CVE-2026-107161",
@@ -7738,6 +7762,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "speex: speex: Denial of Service via out-of-bounds write"
+      },
+      {
+        "id": "CVE-2026-119586",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "sqlite: sqlite: Arbitrary command execution via .recover command"
       },
       {
         "id": "CVE-2026-119371",
@@ -8028,6 +8060,46 @@
         "title": "ffmpeg: ffmpeg: Unauthorized media manipulation via insecure ZeroMQ socket binding"
       },
       {
+        "id": "CVE-2026-151034",
+        "pkg": "libswresample5",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in showvolume filter"
+      },
+      {
+        "id": "CVE-2026-151036",
+        "pkg": "libswresample5",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in waveform filter"
+      },
+      {
+        "id": "CVE-2026-151040",
+        "pkg": "libswresample5",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in headphone filter"
+      },
+      {
+        "id": "CVE-2026-151041",
+        "pkg": "libswresample5",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: arbitrary code execution via heap buffer overflow in DCT denoising filter"
+      },
+      {
+        "id": "CVE-2026-151042",
+        "pkg": "libswresample5",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in video filter"
+      },
+      {
         "id": "CVE-2026-38350",
         "pkg": "libswresample5",
         "installedVersion": "7:7.1.6-0+deb13u1",
@@ -8228,28 +8300,12 @@
         "title": "FFmpeg through 9.1 contains a heap out-of-bounds read vulnerability in ..."
       },
       {
-        "id": "CVE-2026-151034",
-        "pkg": "libswresample5",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
         "id": "CVE-2026-151035",
         "pkg": "libswresample5",
         "installedVersion": "7:7.1.6-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains an access of uninitialized pointer vulnera ..."
-      },
-      {
-        "id": "CVE-2026-151036",
-        "pkg": "libswresample5",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151037",
@@ -8274,30 +8330,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains a NULL pointer dereference vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151040",
-        "pkg": "libswresample5",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151041",
-        "pkg": "libswresample5",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151042",
-        "pkg": "libswresample5",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151043",
@@ -8436,6 +8468,46 @@
         "title": "ffmpeg: ffmpeg: Unauthorized media manipulation via insecure ZeroMQ socket binding"
       },
       {
+        "id": "CVE-2026-151034",
+        "pkg": "libswscale8",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in showvolume filter"
+      },
+      {
+        "id": "CVE-2026-151036",
+        "pkg": "libswscale8",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in waveform filter"
+      },
+      {
+        "id": "CVE-2026-151040",
+        "pkg": "libswscale8",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in headphone filter"
+      },
+      {
+        "id": "CVE-2026-151041",
+        "pkg": "libswscale8",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: arbitrary code execution via heap buffer overflow in DCT denoising filter"
+      },
+      {
+        "id": "CVE-2026-151042",
+        "pkg": "libswscale8",
+        "installedVersion": "7:7.1.6-0+deb13u1",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "ffmpeg: FFmpeg: Arbitrary code execution via heap out-of-bounds write in video filter"
+      },
+      {
         "id": "CVE-2026-38350",
         "pkg": "libswscale8",
         "installedVersion": "7:7.1.6-0+deb13u1",
@@ -8636,28 +8708,12 @@
         "title": "FFmpeg through 9.1 contains a heap out-of-bounds read vulnerability in ..."
       },
       {
-        "id": "CVE-2026-151034",
-        "pkg": "libswscale8",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
         "id": "CVE-2026-151035",
         "pkg": "libswscale8",
         "installedVersion": "7:7.1.6-0+deb13u1",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains an access of uninitialized pointer vulnera ..."
-      },
-      {
-        "id": "CVE-2026-151036",
-        "pkg": "libswscale8",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151037",
@@ -8682,30 +8738,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "FFmpeg through 9.1 contains a NULL pointer dereference vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151040",
-        "pkg": "libswscale8",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151041",
-        "pkg": "libswscale8",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
-      },
-      {
-        "id": "CVE-2026-151042",
-        "pkg": "libswscale8",
-        "installedVersion": "7:7.1.6-0+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability i ..."
       },
       {
         "id": "CVE-2026-151043",
@@ -9332,6 +9364,14 @@
         "title": "util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline"
       },
       {
+        "id": "CVE-2026-150246",
+        "pkg": "login.defs",
+        "installedVersion": "1:4.17.4-2+deb13u1",
+        "fixedVersion": "1:4.17.5-0+deb13u1",
+        "severity": "HIGH",
+        "title": "shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root"
+      },
+      {
         "id": "CVE-2007-5686",
         "pkg": "login.defs",
         "installedVersion": "1:4.17.4-2+deb13u1",
@@ -9354,14 +9394,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "[more related to CVE-2005-4890]"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "pkg": "login.defs",
-        "installedVersion": "1:4.17.4-2+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "CVE-2026-150246"
       },
       {
         "id": "CVE-2023-45913",
@@ -9652,6 +9684,14 @@
         "title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()"
       },
       {
+        "id": "CVE-2026-150246",
+        "pkg": "passwd",
+        "installedVersion": "1:4.17.4-2+deb13u1",
+        "fixedVersion": "1:4.17.5-0+deb13u1",
+        "severity": "HIGH",
+        "title": "shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root"
+      },
+      {
         "id": "CVE-2007-5686",
         "pkg": "passwd",
         "installedVersion": "1:4.17.4-2+deb13u1",
@@ -9674,14 +9714,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "[more related to CVE-2005-4890]"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "pkg": "passwd",
-        "installedVersion": "1:4.17.4-2+deb13u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "CVE-2026-150246"
       },
       {
         "id": "CVE-2026-148636",
@@ -10084,6 +10116,14 @@
         "title": "python: Python: Unauthorized cross-domain cookie deletion via expired Set-Cookie headers"
       },
       {
+        "id": "CVE-2026-147483",
+        "pkg": "python3.13",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "When http.client parsed a server response with multiple Content-Length ..."
+      },
+      {
         "id": "CVE-2026-15310",
         "pkg": "python3.13",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -10178,14 +10218,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "python: Python pkgutil.get_data(): Path Traversal via improper resource argument validation"
-      },
-      {
-        "id": "CVE-2026-147483",
-        "pkg": "python3.13",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "When http.client parsed a server response with multiple Content-Length ..."
       },
       {
         "id": "CVE-2025-12781",
@@ -10260,6 +10292,14 @@
         "title": "python: Python: Unauthorized cross-domain cookie deletion via expired Set-Cookie headers"
       },
       {
+        "id": "CVE-2026-147483",
+        "pkg": "python3.13-minimal",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "When http.client parsed a server response with multiple Content-Length ..."
+      },
+      {
         "id": "CVE-2026-15310",
         "pkg": "python3.13-minimal",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -10354,14 +10394,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "python: Python pkgutil.get_data(): Path Traversal via improper resource argument validation"
-      },
-      {
-        "id": "CVE-2026-147483",
-        "pkg": "python3.13-minimal",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "When http.client parsed a server response with multiple Content-Length ..."
       },
       {
         "id": "CVE-2025-12781",
@@ -10436,6 +10468,14 @@
         "title": "python: Python: Unauthorized cross-domain cookie deletion via expired Set-Cookie headers"
       },
       {
+        "id": "CVE-2026-147483",
+        "pkg": "python3.13-venv",
+        "installedVersion": "3.13.5-2+deb13u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "When http.client parsed a server response with multiple Content-Length ..."
+      },
+      {
         "id": "CVE-2026-15310",
         "pkg": "python3.13-venv",
         "installedVersion": "3.13.5-2+deb13u5",
@@ -10530,14 +10570,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "python: Python pkgutil.get_data(): Path Traversal via improper resource argument validation"
-      },
-      {
-        "id": "CVE-2026-147483",
-        "pkg": "python3.13-venv",
-        "installedVersion": "3.13.5-2+deb13u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "When http.client parsed a server response with multiple Content-Length ..."
       },
       {
         "id": "TEMP-0517018-A83CE6",
@@ -10838,7 +10870,7 @@
     ]
   },
   "app": {
-    "total": 19,
+    "total": 20,
     "cves": [
       {
         "id": "CVE-2026-141399",
@@ -10959,6 +10991,14 @@
         "fixedVersion": "2.18.0",
         "severity": "LOW",
         "title": "sanitize-html: sanitize-html: arbitrary script execution via namespace-prefixed SVG animation elements"
+      },
+      {
+        "id": "CVE-2026-137201",
+        "pkg": "semver",
+        "installedVersion": "7.8.5",
+        "fixedVersion": "5.7.3, 6.3.2, 7.8.6",
+        "severity": "MEDIUM",
+        "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
       },
       {
         "id": "CVE-2026-140009",

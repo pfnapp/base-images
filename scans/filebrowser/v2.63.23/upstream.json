@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-15T20:04:20.869Z",
+  "scannedAt": "2026-12-16T12:09:28.075Z",
   "system": {
     "total": 0,
     "cves": []
@@ -72,6 +72,22 @@
         "title": "golang.org/x/net/html: golang.org/x/net/html: Denial of Service via crafted HTML input"
       },
       {
+        "id": "CVE-2026-97044",
+        "pkg": "golang.org/x/net",
+        "installedVersion": "v0.57.0",
+        "fixedVersion": "0.64.0",
+        "severity": "HIGH",
+        "title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ..."
+      },
+      {
+        "id": "CVE-2026-97047",
+        "pkg": "golang.org/x/net",
+        "installedVersion": "v0.57.0",
+        "fixedVersion": "0.64.0",
+        "severity": "HIGH",
+        "title": "A malicious backend returning a very large number of trailers could ca ..."
+      },
+      {
         "id": "CVE-2026-78659",
         "pkg": "golang.org/x/net",
         "installedVersion": "v0.57.0",
@@ -110,22 +126,6 @@
         "fixedVersion": "0.62.0",
         "severity": "MEDIUM",
         "title": "golang.org/x/net/html: golang.org/x/net/html: Cross-Site Scripting via improper namespace handling during HTML rendering"
-      },
-      {
-        "id": "CVE-2026-97044",
-        "pkg": "golang.org/x/net",
-        "installedVersion": "v0.57.0",
-        "fixedVersion": "0.64.0",
-        "severity": "UNKNOWN",
-        "title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ..."
-      },
-      {
-        "id": "CVE-2026-97047",
-        "pkg": "golang.org/x/net",
-        "installedVersion": "v0.57.0",
-        "fixedVersion": "0.64.0",
-        "severity": "UNKNOWN",
-        "title": "A malicious backend returning a very large number of trailers could ca ..."
       },
       {
         "id": "CVE-2026-56851",
@@ -198,6 +198,46 @@
         "fixedVersion": "1.25.13, 1.26.6, 1.27.0-rc.3",
         "severity": "HIGH",
         "title": "crypto/tls: golang: Golang crypto/tls: Denial of Service via indefinite KeyUpdate messages"
+      },
+      {
+        "id": "CVE-2026-97044",
+        "pkg": "stdlib",
+        "installedVersion": "v1.26.5",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ..."
+      },
+      {
+        "id": "CVE-2026-97047",
+        "pkg": "stdlib",
+        "installedVersion": "v1.26.5",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "title": "A malicious backend returning a very large number of trailers could ca ..."
+      },
+      {
+        "id": "CVE-2026-97048",
+        "pkg": "stdlib",
+        "installedVersion": "v1.26.5",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "title": "A maliciously-crafted Content-Type or Content-Disposition header could ..."
+      },
+      {
+        "id": "CVE-2026-97049",
+        "pkg": "stdlib",
+        "installedVersion": "v1.26.5",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "title": "A Content-Disposition header containing a small field and/or file name ..."
+      },
+      {
+        "id": "CVE-2026-97053",
+        "pkg": "stdlib",
+        "installedVersion": "v1.26.5",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "title": "Under certain circumstances, an HTTPS proxy could observe the content  ..."
       },
       {
         "id": "CVE-2026-56866",
@@ -286,46 +326,6 @@
         "fixedVersion": "1.26.9, 1.27.2",
         "severity": "LOW",
         "title": "os: golang: golang: Directory traversal via Windows junction handling"
-      },
-      {
-        "id": "CVE-2026-97044",
-        "pkg": "stdlib",
-        "installedVersion": "v1.26.5",
-        "fixedVersion": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ..."
-      },
-      {
-        "id": "CVE-2026-97047",
-        "pkg": "stdlib",
-        "installedVersion": "v1.26.5",
-        "fixedVersion": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "title": "A malicious backend returning a very large number of trailers could ca ..."
-      },
-      {
-        "id": "CVE-2026-97048",
-        "pkg": "stdlib",
-        "installedVersion": "v1.26.5",
-        "fixedVersion": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "title": "A maliciously-crafted Content-Type or Content-Disposition header could ..."
-      },
-      {
-        "id": "CVE-2026-97049",
-        "pkg": "stdlib",
-        "installedVersion": "v1.26.5",
-        "fixedVersion": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "title": "A Content-Disposition header containing a small field and/or file name ..."
-      },
-      {
-        "id": "CVE-2026-97053",
-        "pkg": "stdlib",
-        "installedVersion": "v1.26.5",
-        "fixedVersion": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "title": "Under certain circumstances, an HTTPS proxy could observe the content  ..."
       }
     ]
   }
