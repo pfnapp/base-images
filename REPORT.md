@@ -2,17 +2,17 @@
 
 > Automated audit of upstream application templates evaluating non-root execution, privilege posture, and CVE metrics.
 > **Policy:** Active Support Window = **Latest 5 Versions (N-4)**. Older versions are automatically marked **DEPRECATED**.
-> **Last Scan:** 2026-12-16T12:04:23.736Z | **Scanner:** Aqua Trivy
+> **Last Scan:** 2026-12-17T06:52:33.548Z | **Scanner:** Aqua Trivy
 
 ### 📊 Governance Summary
 
 - **Applications Monitored:** `17`
 - **Active Versions Audited:** `64`
 - **Images Running As Root:** `43` / `64` (⚠️ **67%** non-compliant)
-- **App Critical CVEs** _(upstream, unfixable by us)_**:** `120`
-- **App High CVEs** _(upstream, unfixable by us)_**:** `2015`
-- **PFNApp Images Scanned:** `53` / `64`
-- **Total System CVE Reduction:** `182`
+- **App Critical CVEs** _(upstream, unfixable by us)_**:** `124`
+- **App High CVEs** _(upstream, unfixable by us)_**:** `2031`
+- **PFNApp Images Scanned:** `56` / `64`
+- **Total System CVE Reduction:** `185`
 
 > **CVE split:** `system` = OS packages fixable via `apk upgrade` / `apt-get upgrade`. `app` = upstream app dependencies, only the maintainer can fix.
 
@@ -22,17 +22,17 @@
 
 | Application | Category | Version | Lifecycle | Root? | Upstream Sys (C/H/M/L) | Upstream App (C/H/M/L) | PFNApp Sys (C/H/M/L) | PFNApp App (C/H/M/L) | Reduction (Sys C/H) | Posture |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **WordPress (PHP-FPM)** | _CMS & Publishing_ | `7.2.0-php8.3-fpm-alpine` | 🟢 **LATEST** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | 0/0/15/12 | 0/0/0/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `7.1.5-php8.3-fpm-alpine` | 🟢 **SUPPORTED** | ⚠️ YES | 0/1/16/12 | 0/0/0/0 | 0/1/16/12 | 0/0/0/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `7.1.4-php8.3-fpm-alpine` | 🟢 **SUPPORTED** | ⚠️ YES | 0/5/35/19 | 0/0/0/0 | 0/1/11/1 | 0/0/0/0 | 0/-4 | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `7.1.3-php8.3-fpm-alpine` | 🟠 **AGING** | ⚠️ YES | 1/7/45/63 | 0/0/0/0 | 0/5/36/19 | 0/0/0/0 | -1/-2 | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `7.1.2-php8.3-fpm-alpine` | 🔴 **EOL SOON** | ⚠️ YES | 1/13/52/64 | 0/0/0/0 | 1/13/51/64 | 0/0/0/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
-| **Uptime Kuma** | _Monitoring & Status_ | `2.5.13` | 🟢 **LATEST** | ⚠️ YES | 9/1077/880/585 | 9/114/121/10 | 5/111/466/362 | 2/36/14/2 | -4/-966 | 🔴 APP CRITICAL RISK |
-|  |  | `2.5.12` | 🟢 **SUPPORTED** | ⚠️ YES | 9/1077/880/585 | 9/115/124/10 | 5/454/554/375 | 2/42/14/2 | -4/-623 | 🔴 APP CRITICAL RISK |
-|  |  | `2.5.11` | 🟢 **SUPPORTED** | ⚠️ YES | 9/1077/880/585 | 9/118/126/10 | 9/1077/880/585 | 2/44/16/2 | 0/0 | 🔴 APP CRITICAL RISK |
-|  |  | `2.5.10` | 🟠 **AGING** | ⚠️ YES | 9/1077/880/585 | 7/120/125/10 | ⏳ | ⏳ | ⏳ | 🔴 APP CRITICAL RISK |
-|  |  | `2.5.9` | 🔴 **EOL SOON** | ⚠️ YES | 10/1713/938/591 | 7/123/128/10 | 9/1077/880/585 | 2/45/19/2 | -1/-636 | 🔴 APP CRITICAL RISK |
-| **9Router** | _AI Gateways & Proxies_ | `0.6.3` | 🟢 **LATEST** | ⚠️ YES | 0/3/11/10 | 1/24/16/1 | ⏳ | ⏳ | ⏳ | 🔴 APP CRITICAL RISK |
+| **WordPress (PHP-FPM)** | _CMS & Publishing_ | `7.2.0-php8.3-fpm-alpine` | 🟢 **LATEST** | ⚠️ YES | 0/1/3/0 | 0/0/0/0 | 0/0/0/0 | 0/0/0/0 | 0/-1 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `7.1.5-php8.3-fpm-alpine` | 🟢 **SUPPORTED** | ⚠️ YES | 0/2/19/12 | 0/0/0/0 | 0/2/19/12 | 0/0/0/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `7.1.4-php8.3-fpm-alpine` | 🟢 **SUPPORTED** | ⚠️ YES | 0/6/35/19 | 0/0/0/0 | 0/2/11/1 | 0/0/0/0 | 0/-4 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `7.1.3-php8.3-fpm-alpine` | 🟠 **AGING** | ⚠️ YES | 1/8/45/63 | 0/0/0/0 | 0/6/36/19 | 0/0/0/0 | -1/-2 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `7.1.2-php8.3-fpm-alpine` | 🔴 **EOL SOON** | ⚠️ YES | 1/14/52/64 | 0/0/0/0 | 1/14/51/64 | 0/0/0/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
+| **Uptime Kuma** | _Monitoring & Status_ | `2.5.13` | 🟢 **LATEST** | ⚠️ YES | 9/1085/898/587 | 9/115/121/10 | 5/117/484/364 | 2/37/14/2 | -4/-968 | 🔴 APP CRITICAL RISK |
+|  |  | `2.5.12` | 🟢 **SUPPORTED** | ⚠️ YES | 9/1085/898/587 | 9/116/124/10 | 5/462/572/377 | 2/44/14/2 | -4/-623 | 🔴 APP CRITICAL RISK |
+|  |  | `2.5.11` | 🟢 **SUPPORTED** | ⚠️ YES | 9/1085/898/587 | 9/119/126/10 | 9/1085/898/587 | 2/46/16/2 | 0/0 | 🔴 APP CRITICAL RISK |
+|  |  | `2.5.10` | 🟠 **AGING** | ⚠️ YES | 9/1085/898/587 | 7/121/125/10 | ⏳ | ⏳ | ⏳ | 🔴 APP CRITICAL RISK |
+|  |  | `2.5.9` | 🔴 **EOL SOON** | ⚠️ YES | 10/1721/956/593 | 7/124/128/10 | 9/1085/898/587 | 2/47/19/2 | -1/-636 | 🔴 APP CRITICAL RISK |
+| **9Router** | _AI Gateways & Proxies_ | `0.6.3` | 🟢 **LATEST** | ⚠️ YES | 0/3/11/10 | 1/24/16/1 | 0/0/0/0 | 0/0/0/0 | 0/-3 | 🔴 APP CRITICAL RISK |
 |  |  | `0.6.2` | 🟢 **SUPPORTED** | ⚠️ YES | 0/3/11/10 | 1/24/16/1 | 0/0/0/0 | 0/0/0/0 | 0/-3 | 🔴 APP CRITICAL RISK |
 |  |  | `0.6.1` | 🟢 **SUPPORTED** | ⚠️ YES | 0/3/11/10 | 1/24/16/1 | 0/0/0/0 | 0/0/0/0 | 0/-3 | 🔴 APP CRITICAL RISK |
 |  |  | `0.5.131` | 🟠 **AGING** | ⚠️ YES | 0/4/16/10 | 1/24/16/1 | 0/1/5/0 | 0/0/0/0 | 0/-3 | 🔴 APP CRITICAL RISK |
@@ -42,50 +42,50 @@
 |  |  | `3.8.53` | 🟢 **SUPPORTED** | ✅ NO | 0/8/125/94 | 0/23/17/1 | 0/7/124/94 | 0/1/11/1 | 0/-1 | 🟠 APP HIGH RISK |
 |  |  | `3.8.52` | 🟠 **AGING** | ✅ NO | 0/10/125/94 | 2/25/27/3 | 0/10/125/94 | 2/2/13/3 | 0/0 | 🔴 APP CRITICAL RISK |
 |  |  | `3.8.51` | 🔴 **EOL SOON** | ✅ NO | 0/14/155/100 | 3/34/46/8 | 4/27/172/101 | 6/42/63/12 | 4/13 | 🔴 APP CRITICAL RISK |
-| **OpenClaw 2** | _AI Agents & Automation_ | `2026.12.13` | 🟢 **LATEST** | ✅ NO | 0/3/235/245 | 0/66/26/1 | ⏳ | ⏳ | ⏳ | 🟠 APP HIGH RISK |
-|  |  | `2026.12.12` | 🟢 **SUPPORTED** | ✅ NO | 0/5/235/245 | 0/66/26/1 | 0/3/229/239 | 0/23/18/1 | 0/-2 | 🟠 APP HIGH RISK |
-|  |  | `2026.12.11` | 🟢 **SUPPORTED** | ✅ NO | 0/5/235/245 | 0/66/26/1 | 0/5/229/239 | 0/23/18/1 | 0/0 | 🟠 APP HIGH RISK |
-|  |  | `2026.12.10` | 🟠 **AGING** | ✅ NO | 0/5/235/245 | 0/66/26/1 | 0/5/229/239 | 0/23/18/1 | 0/0 | 🟠 APP HIGH RISK |
-|  |  | `2026.12.8` | 🔴 **EOL SOON** | ✅ NO | 0/5/235/245 | 0/68/31/2 | 0/5/229/239 | 0/24/22/2 | 0/0 | 🟠 APP HIGH RISK |
-| **n8n** | _AI Agents & Automation_ | `3.7.1` | 🟢 **LATEST** | ✅ NO | 0/0/0/0 | 0/0/1/0 | ⏳ | ⏳ | ⏳ | 🟢 COMPLIANT |
+| **OpenClaw 2** | _AI Agents & Automation_ | `2026.12.13` | 🟢 **LATEST** | ✅ NO | 0/7/255/245 | 0/66/26/1 | 0/7/249/239 | 0/23/18/1 | 0/0 | 🟠 APP HIGH RISK |
+|  |  | `2026.12.12` | 🟢 **SUPPORTED** | ✅ NO | 0/9/255/245 | 0/66/26/1 | 0/7/249/239 | 0/23/18/1 | 0/-2 | 🟠 APP HIGH RISK |
+|  |  | `2026.12.11` | 🟢 **SUPPORTED** | ✅ NO | 0/9/255/245 | 0/66/26/1 | 0/9/249/239 | 0/23/18/1 | 0/0 | 🟠 APP HIGH RISK |
+|  |  | `2026.12.10` | 🟠 **AGING** | ✅ NO | 0/9/255/245 | 0/66/26/1 | 0/9/249/239 | 0/23/18/1 | 0/0 | 🟠 APP HIGH RISK |
+|  |  | `2026.12.8` | 🔴 **EOL SOON** | ✅ NO | 0/9/255/245 | 0/68/31/2 | 0/9/249/239 | 0/24/22/2 | 0/0 | 🟠 APP HIGH RISK |
+| **n8n** | _AI Agents & Automation_ | `3.7.1` | 🟢 **LATEST** | ✅ NO | 0/0/0/0 | 0/0/1/0 | 0/1/16/13 | 3/53/62/4 | 0/1 | 🟢 COMPLIANT |
 |  |  | `3.7.0` | 🟢 **SUPPORTED** | ✅ NO | 0/0/0/0 | 0/0/1/0 | 0/1/16/13 | 3/53/62/4 | 0/1 | 🟢 COMPLIANT |
 |  |  | `3.6.4` | 🟢 **SUPPORTED** | ✅ NO | 0/0/0/0 | 2/49/49/3 | 0/1/16/13 | 3/53/62/4 | 0/1 | 🔴 APP CRITICAL RISK |
 |  |  | `3.6.3` | 🟠 **AGING** | ✅ NO | 0/0/0/0 | 2/49/49/3 | 0/1/16/13 | 3/53/62/4 | 0/1 | 🔴 APP CRITICAL RISK |
 |  |  | `3.6.2` | 🔴 **EOL SOON** | ✅ NO | 0/0/0/0 | 2/49/49/3 | 0/1/16/13 | 3/53/62/4 | 0/1 | 🔴 APP CRITICAL RISK |
-| **Hermes Agent** | _AI Agents & Automation_ | `v2026.9.24` | 🟢 **LATEST** | ⚠️ YES | 23/739/5846/2318 | 13/95/123/29 | 2/6/621/406 | 0/4/13/3 | -21/-733 | 🔴 APP CRITICAL RISK |
-|  |  | `v2026.9.21` | 🟢 **SUPPORTED** | ⚠️ YES | 23/739/5846/2318 | 13/95/123/29 | 3/235/1679/751 | 13/97/126/28 | -20/-504 | 🔴 APP CRITICAL RISK |
-|  |  | `v2026.9.14` | 🟢 **SUPPORTED** | ⚠️ YES | 23/739/5846/2318 | 13/97/126/28 | 3/235/1679/751 | 13/97/126/28 | -20/-504 | 🔴 APP CRITICAL RISK |
-| **Vaultwarden (Bitwarden)** | _Security & Identity_ | `1.37.5` | 🟢 **LATEST** | ⚠️ YES | 0/108/234/191 | 0/0/0/0 | 0/10/123/164 | 0/0/0/0 | 0/-98 | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `1.37.4` | 🟢 **SUPPORTED** | ⚠️ YES | 1/111/236/191 | 0/0/0/0 | 0/108/234/191 | 0/0/0/0 | -1/-3 | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `1.37.3` | 🟢 **SUPPORTED** | ⚠️ YES | 4/121/281/198 | 0/0/0/0 | 1/114/266/197 | 0/0/0/0 | -3/-7 | 🟡 NON-COMPLIANT (ROOT) |
-| **Memos** | _Knowledge & Notes_ | `26.11.3` | 🟢 **LATEST** | ⚠️ YES | 0/3/1/0 | 0/7/1/1 | 0/0/0/0 | 0/2/1/1 | 0/-3 | 🟠 APP HIGH RISK |
-|  |  | `26.11.2` | 🟢 **SUPPORTED** | ⚠️ YES | 0/3/1/0 | 0/7/1/1 | 0/3/0/0 | 0/7/1/1 | 0/0 | 🟠 APP HIGH RISK |
-|  |  | `26.11.1` | 🟢 **SUPPORTED** | ⚠️ YES | 0/3/1/0 | 0/7/1/1 | ⏳ | ⏳ | ⏳ | 🟠 APP HIGH RISK |
-|  |  | `26.11` | 🟠 **AGING** | ⚠️ YES | 0/3/1/0 | 0/7/1/1 | ⏳ | ⏳ | ⏳ | 🟠 APP HIGH RISK |
-|  |  | `26.10` | 🔴 **EOL SOON** | ⚠️ YES | 0/3/1/0 | 0/8/3/1 | ⏳ | ⏳ | ⏳ | 🟠 APP HIGH RISK |
+| **Hermes Agent** | _AI Agents & Automation_ | `v2026.9.24` | 🟢 **LATEST** | ⚠️ YES | 23/743/5902/2320 | 14/95/123/29 | 2/10/677/408 | 0/4/13/3 | -21/-733 | 🔴 APP CRITICAL RISK |
+|  |  | `v2026.9.21` | 🟢 **SUPPORTED** | ⚠️ YES | 23/743/5902/2320 | 14/95/123/29 | 3/239/1735/753 | 14/97/126/28 | -20/-504 | 🔴 APP CRITICAL RISK |
+|  |  | `v2026.9.14` | 🟢 **SUPPORTED** | ⚠️ YES | 23/743/5902/2320 | 14/97/126/28 | 3/239/1735/753 | 14/97/126/28 | -20/-504 | 🔴 APP CRITICAL RISK |
+| **Vaultwarden (Bitwarden)** | _Security & Identity_ | `1.37.5` | 🟢 **LATEST** | ⚠️ YES | 0/112/254/191 | 0/0/0/0 | 0/14/143/164 | 0/0/0/0 | 0/-98 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `1.37.4` | 🟢 **SUPPORTED** | ⚠️ YES | 1/115/256/191 | 0/0/0/0 | 0/112/254/191 | 0/0/0/0 | -1/-3 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `1.37.3` | 🟢 **SUPPORTED** | ⚠️ YES | 4/125/301/198 | 0/0/0/0 | 1/118/286/197 | 0/0/0/0 | -3/-7 | 🟡 NON-COMPLIANT (ROOT) |
+| **Memos** | _Knowledge & Notes_ | `26.11.3` | 🟢 **LATEST** | ⚠️ YES | 0/3/1/0 | 0/8/1/1 | 0/0/0/0 | 0/2/1/1 | 0/-3 | 🟠 APP HIGH RISK |
+|  |  | `26.11.2` | 🟢 **SUPPORTED** | ⚠️ YES | 0/3/1/0 | 0/8/1/1 | 0/3/0/0 | 0/8/1/1 | 0/0 | 🟠 APP HIGH RISK |
+|  |  | `26.11.1` | 🟢 **SUPPORTED** | ⚠️ YES | 0/3/1/0 | 0/8/1/1 | ⏳ | ⏳ | ⏳ | 🟠 APP HIGH RISK |
+|  |  | `26.11` | 🟠 **AGING** | ⚠️ YES | 0/3/1/0 | 0/8/1/1 | ⏳ | ⏳ | ⏳ | 🟠 APP HIGH RISK |
+|  |  | `26.10` | 🔴 **EOL SOON** | ⚠️ YES | 0/3/1/0 | 0/9/3/1 | ⏳ | ⏳ | ⏳ | 🟠 APP HIGH RISK |
 | **File Browser** | _Storage & Files_ | `v2.63.23` | 🟢 **LATEST** | ✅ NO | 0/0/0/0 | 0/20/17/2 | 0/0/0/0 | 0/3/0/1 | 0/0 | 🟠 APP HIGH RISK |
-| **Stirling-PDF** | _Utilities & Tools_ | `3.6.1` | 🟢 **LATEST** | ⚠️ YES | 0/3/654/23 | 0/0/1/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `3.6.0` | 🟢 **SUPPORTED** | ⚠️ YES | 0/3/654/23 | 0/0/1/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `3.5.0` | 🟢 **SUPPORTED** | ⚠️ YES | 0/12/809/56 | 0/0/1/0 | 0/10/653/51 | 0/0/1/0 | 0/-2 | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `3.4.0` | 🟠 **AGING** | ⚠️ YES | 0/12/809/56 | 0/0/1/0 | 0/10/785/56 | 0/0/1/0 | 0/-2 | 🟡 NON-COMPLIANT (ROOT) |
-|  |  | `3.3.0` | 🔴 **EOL SOON** | ⚠️ YES | 0/12/809/56 | 0/0/1/0 | 0/10/789/56 | 0/0/1/0 | 0/-2 | 🟡 NON-COMPLIANT (ROOT) |
-| **PocketBase** | _Backend-as-a-Service_ | `0.40.5` | 🟢 **LATEST** | ⚠️ YES | 0/6/11/10 | 0/8/6/1 | 0/3/4/6 | 0/2/0/1 | 0/-3 | 🟠 APP HIGH RISK |
-| **Linkding** | _Bookmarks & Archiving_ | `1.47.0` | 🟢 **LATEST** | ⚠️ YES | 10/702/4516/1256 | 3/13/27/1 | 0/2/106/175 | 0/0/5/1 | -10/-700 | 🔴 APP CRITICAL RISK |
-| **Nginx Proxy Manager** | _Networking & Proxy_ | `2.17.1` | 🟢 **LATEST** | ⚠️ YES | 2/52/697/1022 | 0/45/11/1 | 2/41/650/926 | 0/22/3/0 | 0/-11 | 🟠 APP HIGH RISK |
-|  |  | `2.17.0` | 🟢 **SUPPORTED** | ⚠️ YES | 5/359/2318/1350 | 0/45/27/27 | 4/298/1812/1163 | 0/22/8/25 | -1/-61 | 🟠 APP HIGH RISK |
-|  |  | `2.16.0` | 🟢 **SUPPORTED** | ⚠️ YES | 9/547/4355/1872 | 5/53/60/32 | 6/360/2322/1350 | 1/26/21/27 | -3/-187 | 🔴 APP CRITICAL RISK |
-|  |  | `2.15.1` | 🟠 **AGING** | ⚠️ YES | 22/926/6154/2190 | 5/67/72/33 | 9/547/4355/1872 | 5/67/72/33 | -13/-379 | 🔴 APP CRITICAL RISK |
-| **Shlink** | _Networking & Shorteners_ | `5.2.0` | 🟢 **LATEST** | ✅ NO | 0/4/3/3 | 0/0/0/0 | 0/0/6/1 | 0/3/4/5 | 0/-4 | 🟢 COMPLIANT |
-|  |  | `5.1.9` | 🟢 **SUPPORTED** | ✅ NO | 0/4/15/13 | 0/9/2/0 | 0/0/6/1 | 0/3/4/5 | 0/-4 | 🟠 APP HIGH RISK |
-|  |  | `5.1.8` | 🟢 **SUPPORTED** | ✅ NO | 1/136/68/69 | 0/10/2/1 | 0/4/15/13 | 0/11/5/6 | -1/-132 | 🟠 APP HIGH RISK |
-|  |  | `5.1.7` | 🟠 **AGING** | ✅ NO | 0/126/79/28 | 3/34/23/7 | 0/125/77/28 | 0/11/6/6 | 0/-1 | 🔴 APP CRITICAL RISK |
-|  |  | `5.1.6` | 🔴 **EOL SOON** | ✅ NO | 0/126/79/28 | 3/35/23/7 | ⏳ | ⏳ | ⏳ | 🔴 APP CRITICAL RISK |
-| **Homepage Dashboard** | _Dashboards & Homelab_ | `v2.4.0` | 🟢 **LATEST** | ⚠️ YES | 0/8/17/22 | 5/36/53/10 | 0/0/0/0 | 0/1/10/2 | 0/-8 | 🔴 APP CRITICAL RISK |
+| **Stirling-PDF** | _Utilities & Tools_ | `3.6.1` | 🟢 **LATEST** | ⚠️ YES | 0/5/656/26 | 0/0/1/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `3.6.0` | 🟢 **SUPPORTED** | ⚠️ YES | 0/5/656/26 | 0/0/1/0 | ⏳ | ⏳ | ⏳ | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `3.5.0` | 🟢 **SUPPORTED** | ⚠️ YES | 0/14/813/59 | 0/0/1/0 | 0/12/657/54 | 0/0/1/0 | 0/-2 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `3.4.0` | 🟠 **AGING** | ⚠️ YES | 0/14/813/59 | 0/0/1/0 | 0/12/789/59 | 0/0/1/0 | 0/-2 | 🟡 NON-COMPLIANT (ROOT) |
+|  |  | `3.3.0` | 🔴 **EOL SOON** | ⚠️ YES | 0/14/813/59 | 0/0/1/0 | 0/12/793/59 | 0/0/1/0 | 0/-2 | 🟡 NON-COMPLIANT (ROOT) |
+| **PocketBase** | _Backend-as-a-Service_ | `0.40.5` | 🟢 **LATEST** | ⚠️ YES | 0/6/11/10 | 0/9/6/1 | 0/3/4/6 | 0/2/0/1 | 0/-3 | 🟠 APP HIGH RISK |
+| **Linkding** | _Bookmarks & Archiving_ | `1.47.0` | 🟢 **LATEST** | ⚠️ YES | 10/707/4541/1256 | 3/13/27/1 | 0/7/131/175 | 0/0/5/1 | -10/-700 | 🔴 APP CRITICAL RISK |
+| **Nginx Proxy Manager** | _Networking & Proxy_ | `2.17.1` | 🟢 **LATEST** | ⚠️ YES | 2/56/717/1022 | 0/45/11/1 | 1/29/581/909 | 0/22/3/0 | -1/-27 | 🟠 APP HIGH RISK |
+|  |  | `2.17.0` | 🟢 **SUPPORTED** | ⚠️ YES | 5/363/2338/1350 | 0/45/27/27 | 4/302/1832/1163 | 0/22/8/25 | -1/-61 | 🟠 APP HIGH RISK |
+|  |  | `2.16.0` | 🟢 **SUPPORTED** | ⚠️ YES | 9/551/4375/1872 | 5/53/60/32 | 6/364/2342/1350 | 1/26/21/27 | -3/-187 | 🔴 APP CRITICAL RISK |
+|  |  | `2.15.1` | 🟠 **AGING** | ⚠️ YES | 22/930/6174/2190 | 5/67/72/33 | 9/551/4375/1872 | 5/67/72/33 | -13/-379 | 🔴 APP CRITICAL RISK |
+| **Shlink** | _Networking & Shorteners_ | `5.2.0` | 🟢 **LATEST** | ✅ NO | 0/6/8/3 | 0/0/0/0 | 0/0/0/0 | 0/3/4/5 | 0/-6 | 🟢 COMPLIANT |
+|  |  | `5.1.9` | 🟢 **SUPPORTED** | ✅ NO | 0/6/20/13 | 0/10/2/0 | 0/2/11/1 | 0/3/4/5 | 0/-4 | 🟠 APP HIGH RISK |
+|  |  | `5.1.8` | 🟢 **SUPPORTED** | ✅ NO | 1/138/73/69 | 0/11/2/1 | 0/6/20/13 | 0/12/5/6 | -1/-132 | 🟠 APP HIGH RISK |
+|  |  | `5.1.7` | 🟠 **AGING** | ✅ NO | 0/126/88/29 | 3/34/23/7 | 0/125/86/29 | 0/12/6/6 | 0/-1 | 🔴 APP CRITICAL RISK |
+|  |  | `5.1.6` | 🔴 **EOL SOON** | ✅ NO | 0/126/88/29 | 3/35/23/7 | ⏳ | ⏳ | ⏳ | 🔴 APP CRITICAL RISK |
+| **Homepage Dashboard** | _Dashboards & Homelab_ | `v2.4.0` | 🟢 **LATEST** | ⚠️ YES | 0/8/17/22 | 6/36/53/10 | 0/0/0/0 | 0/1/10/2 | 0/-8 | 🔴 APP CRITICAL RISK |
 | **Dozzle** | _Operations & Logs_ | `v11.6.3` | 🟢 **LATEST** | ⚠️ YES | 0/0/0/0 | 0/0/0/0 | 0/0/0/0 | 0/2/1/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
 |  |  | `v11.6.2` | 🟢 **SUPPORTED** | ⚠️ YES | 0/0/0/0 | 0/2/0/0 | 0/0/0/0 | 0/2/1/0 | 0/0 | 🟠 APP HIGH RISK |
-|  |  | `v11.6.1` | 🟢 **SUPPORTED** | ⚠️ YES | 0/0/0/0 | 0/7/0/0 | 0/0/0/0 | 0/2/1/0 | 0/0 | 🟠 APP HIGH RISK |
-|  |  | `v11.6.0` | 🟠 **AGING** | ⚠️ YES | 0/0/0/0 | 0/7/0/0 | 0/0/0/0 | 0/7/1/0 | 0/0 | 🟠 APP HIGH RISK |
-|  |  | `v11.5.0` | 🔴 **EOL SOON** | ⚠️ YES | 0/0/0/0 | 0/7/0/0 | 0/0/0/0 | 0/7/1/0 | 0/0 | 🟠 APP HIGH RISK |
+|  |  | `v11.6.1` | 🟢 **SUPPORTED** | ⚠️ YES | 0/0/0/0 | 0/8/0/0 | 0/0/0/0 | 0/2/1/0 | 0/0 | 🟠 APP HIGH RISK |
+|  |  | `v11.6.0` | 🟠 **AGING** | ⚠️ YES | 0/0/0/0 | 0/8/0/0 | 0/0/0/0 | 0/8/1/0 | 0/0 | 🟠 APP HIGH RISK |
+|  |  | `v11.5.0` | 🔴 **EOL SOON** | ⚠️ YES | 0/0/0/0 | 0/8/0/0 | 0/0/0/0 | 0/8/1/0 | 0/0 | 🟠 APP HIGH RISK |
 
 ---
 
@@ -210,7 +210,7 @@
 ## 🔍 Actionable Vulnerability Details per Latest Release
 
 <details>
-<summary><b>WordPress (PHP-FPM) (<code>7.2.0-php8.3-fpm-alpine</code>) — App: 0 Critical, 0 High | System: 0 Critical, 0 High</b></summary>
+<summary><b>WordPress (PHP-FPM) (<code>7.2.0-php8.3-fpm-alpine</code>) — App: 0 Critical, 0 High | System: 0 Critical, 1 High</b></summary>
 
 - **Full Reference:** `library/wordpress:7.2.0-php8.3-fpm-alpine`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -222,19 +222,21 @@ _No Critical or High app-level vulnerabilities detected._
 
 #### 🟡 System CVEs _(OS packages — mitigable via `apk upgrade` / `apt-get upgrade`)_
 
-_No Critical or High system-level vulnerabilities detected._
+| CVE ID | Severity | Package | Installed | Fixed Version |
+| :--- | :---: | :--- | :--- | :--- |
+| `CVE-2026-119586` | **HIGH** | `sqlite-libs` | `3.54.1-r0` | `3.54.1-r1` |
 
 #### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
 
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| System | 0 | 0 | 15 | 12 | 27 |
+| System | 0 | -1 | -3 | 0 | -4 |
 | App | 0 | 0 | — | — | 0 |
 
 </details>
 
 <details>
-<summary><b>Uptime Kuma (<code>2.5.13</code>) — App: 9 Critical, 114 High | System: 9 Critical, 1077 High</b></summary>
+<summary><b>Uptime Kuma (<code>2.5.13</code>) — App: 9 Critical, 115 High | System: 9 Critical, 1085 High</b></summary>
 
 - **Full Reference:** `louislam/uptime-kuma:2.5.13`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -264,7 +266,7 @@ _No Critical or High system-level vulnerabilities detected._
 
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| System | -4 | -966 | -414 | -223 | -1610 |
+| System | -4 | -968 | -414 | -223 | -1610 |
 | App | -7 | -78 | — | — | -201 |
 
 </details>
@@ -294,7 +296,12 @@ _No Critical or High system-level vulnerabilities detected._
 | `CVE-2026-140044` | **HIGH** | `busybox-binsh` | `1.37.0-r31` | `1.37.0-r32` |
 | `CVE-2026-140044` | **HIGH** | `ssl_client` | `1.37.0-r31` | `1.37.0-r32` |
 
-> ⏳ **PFNApp image not yet built** — reduction data pending.
+#### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
+
+| Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| System | 0 | -3 | -11 | -10 | -24 |
+| App | -1 | -24 | — | — | -42 |
 
 </details>
 
@@ -318,7 +325,7 @@ _No Critical or High system-level vulnerabilities detected._
 </details>
 
 <details>
-<summary><b>OpenClaw 2 (<code>2026.12.13</code>) — App: 0 Critical, 66 High | System: 0 Critical, 3 High</b></summary>
+<summary><b>OpenClaw 2 (<code>2026.12.13</code>) — App: 0 Critical, 66 High | System: 0 Critical, 7 High</b></summary>
 
 - **Full Reference:** `openclaw/openclaw:2026.12.13`
 - **Root Status:** ✅ Runs non-root (`node`)
@@ -340,9 +347,16 @@ _No Critical or High system-level vulnerabilities detected._
 | :--- | :---: | :--- | :--- | :--- |
 | `CVE-2026-91094` | **HIGH** | `dpkg` | `1.22.22` | `None` |
 | `CVE-2026-137992` | **HIGH** | `libexpat1` | `2.9.0-1~deb13u1` | `None` |
-| `CVE-2026-119586` | **HIGH** | `libsqlite3-0` | `3.46.1-7+deb13u2` | `None` |
+| `CVE-2026-137717` | **HIGH** | `libgssapi-krb5-2` | `1.21.3-5+deb13u2` | `None` |
+| `CVE-2026-137717` | **HIGH** | `libk5crypto3` | `1.21.3-5+deb13u2` | `None` |
+| `CVE-2026-137717` | **HIGH** | `libkrb5-3` | `1.21.3-5+deb13u2` | `None` |
 
-> ⏳ **PFNApp image not yet built** — reduction data pending.
+#### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
+
+| Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| System | 0 | 0 | -6 | -6 | -12 |
+| App | 0 | -43 | — | — | -51 |
 
 </details>
 
@@ -361,12 +375,17 @@ _No Critical or High app-level vulnerabilities detected._
 
 _No Critical or High system-level vulnerabilities detected._
 
-> ⏳ **PFNApp image not yet built** — reduction data pending.
+#### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
+
+| Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| System | 0 | 1 | 16 | 13 | 30 |
+| App | 3 | 53 | — | — | 121 |
 
 </details>
 
 <details>
-<summary><b>Hermes Agent (<code>v2026.9.24</code>) — App: 13 Critical, 95 High | System: 23 Critical, 739 High</b></summary>
+<summary><b>Hermes Agent (<code>v2026.9.24</code>) — App: 14 Critical, 95 High | System: 23 Critical, 743 High</b></summary>
 
 - **Full Reference:** `nousresearch/hermes-agent:v2026.9.24`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -396,13 +415,13 @@ _No Critical or High system-level vulnerabilities detected._
 
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| System | -21 | -733 | -5225 | -1912 | -7911 |
-| App | -13 | -91 | — | — | -240 |
+| System | -21 | -733 | -5225 | -1912 | -8171 |
+| App | -14 | -91 | — | — | -241 |
 
 </details>
 
 <details>
-<summary><b>Vaultwarden (Bitwarden) (<code>1.37.5</code>) — App: 0 Critical, 0 High | System: 0 Critical, 108 High</b></summary>
+<summary><b>Vaultwarden (Bitwarden) (<code>1.37.5</code>) — App: 0 Critical, 0 High | System: 0 Critical, 112 High</b></summary>
 
 - **Full Reference:** `vaultwarden/server:1.37.5`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -432,7 +451,7 @@ _No Critical or High app-level vulnerabilities detected._
 </details>
 
 <details>
-<summary><b>Memos (<code>26.11.3</code>) — App: 0 Critical, 7 High | System: 0 Critical, 3 High</b></summary>
+<summary><b>Memos (<code>26.11.3</code>) — App: 0 Critical, 8 High | System: 0 Critical, 3 High</b></summary>
 
 - **Full Reference:** `neosmemo/memos:26.11.3`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -461,7 +480,7 @@ _No Critical or High app-level vulnerabilities detected._
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | System | 0 | -3 | -1 | 0 | -4 |
-| App | 0 | -5 | — | — | -5 |
+| App | 0 | -6 | — | — | -5 |
 
 </details>
 
@@ -496,7 +515,7 @@ _No Critical or High system-level vulnerabilities detected._
 </details>
 
 <details>
-<summary><b>Stirling-PDF (<code>3.6.1</code>) — App: 0 Critical, 0 High | System: 0 Critical, 3 High</b></summary>
+<summary><b>Stirling-PDF (<code>3.6.1</code>) — App: 0 Critical, 0 High | System: 0 Critical, 5 High</b></summary>
 
 - **Full Reference:** `stirlingtools/stirling-pdf:3.6.1`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -513,13 +532,15 @@ _No Critical or High app-level vulnerabilities detected._
 | `CVE-2026-136270` | **HIGH** | `libc-bin` | `2.39-0ubuntu8.12` | `2.39-0ubuntu8.13` |
 | `CVE-2026-136270` | **HIGH** | `libc6` | `2.39-0ubuntu8.12` | `2.39-0ubuntu8.13` |
 | `CVE-2026-136270` | **HIGH** | `locales` | `2.39-0ubuntu8.12` | `2.39-0ubuntu8.13` |
+| `CVE-2026-150246` | **HIGH** | `login` | `1:4.13+dfsg1-4ubuntu3.2` | `None` |
+| `CVE-2026-150246` | **HIGH** | `passwd` | `1:4.13+dfsg1-4ubuntu3.2` | `None` |
 
 > ⏳ **PFNApp image not yet built** — reduction data pending.
 
 </details>
 
 <details>
-<summary><b>PocketBase (<code>0.40.5</code>) — App: 0 Critical, 8 High | System: 0 Critical, 6 High</b></summary>
+<summary><b>PocketBase (<code>0.40.5</code>) — App: 0 Critical, 9 High | System: 0 Critical, 6 High</b></summary>
 
 - **Full Reference:** `ghcr.io/muchobien/pocketbase:0.40.5`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -550,12 +571,12 @@ _No Critical or High app-level vulnerabilities detected._
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | System | 0 | -3 | -7 | -4 | -14 |
-| App | 0 | -6 | — | — | -13 |
+| App | 0 | -7 | — | — | -13 |
 
 </details>
 
 <details>
-<summary><b>Linkding (<code>1.47.0</code>) — App: 3 Critical, 13 High | System: 10 Critical, 702 High</b></summary>
+<summary><b>Linkding (<code>1.47.0</code>) — App: 3 Critical, 13 High | System: 10 Critical, 707 High</b></summary>
 
 - **Full Reference:** `sissbruecker/linkding:1.47.0`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -585,13 +606,13 @@ _No Critical or High app-level vulnerabilities detected._
 
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| System | -10 | -700 | -4410 | -1081 | -6208 |
+| System | -10 | -700 | -4410 | -1081 | -6459 |
 | App | -3 | -13 | — | — | -38 |
 
 </details>
 
 <details>
-<summary><b>Nginx Proxy Manager (<code>2.17.1</code>) — App: 0 Critical, 45 High | System: 2 Critical, 52 High</b></summary>
+<summary><b>Nginx Proxy Manager (<code>2.17.1</code>) — App: 0 Critical, 45 High | System: 2 Critical, 56 High</b></summary>
 
 - **Full Reference:** `jc21/nginx-proxy-manager:2.17.1`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -621,13 +642,13 @@ _No Critical or High app-level vulnerabilities detected._
 
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| System | 0 | -11 | -47 | -96 | -155 |
+| System | -1 | -27 | -136 | -113 | -448 |
 | App | 0 | -23 | — | — | -32 |
 
 </details>
 
 <details>
-<summary><b>Shlink (<code>5.2.0</code>) — App: 0 Critical, 0 High | System: 0 Critical, 4 High</b></summary>
+<summary><b>Shlink (<code>5.2.0</code>) — App: 0 Critical, 0 High | System: 0 Critical, 6 High</b></summary>
 
 - **Full Reference:** `shlinkio/shlink:5.2.0`
 - **Root Status:** ✅ Runs non-root (`1001`)
@@ -643,20 +664,21 @@ _No Critical or High app-level vulnerabilities detected._
 | :--- | :---: | :--- | :--- | :--- |
 | `CVE-2026-140044` | **HIGH** | `busybox` | `1.37.0-r31` | `1.37.0-r32` |
 | `CVE-2026-140044` | **HIGH** | `busybox-binsh` | `1.37.0-r31` | `1.37.0-r32` |
+| `CVE-2026-137717` | **HIGH** | `krb5-libs` | `1.22.3-r0` | `1.22.4-r0` |
 | `CVE-2026-11979` | **HIGH** | `libxml2` | `2.13.9-r2` | `2.13.9-r5` |
-| `CVE-2026-140044` | **HIGH** | `ssl_client` | `1.37.0-r31` | `1.37.0-r32` |
+| `CVE-2026-119586` | **HIGH** | `sqlite-libs` | `3.54.1-r0` | `3.54.1-r1` |
 
 #### 🟢 PFNApp CVE Reduction (Upstream → PFNApp Hardened)
 
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| System | 0 | -4 | 3 | -2 | -3 |
-| App | 0 | 3 | — | — | 17 |
+| System | 0 | -6 | -8 | -3 | -18 |
+| App | 0 | 3 | — | — | 19 |
 
 </details>
 
 <details>
-<summary><b>Homepage Dashboard (<code>v2.4.0</code>) — App: 5 Critical, 36 High | System: 0 Critical, 8 High</b></summary>
+<summary><b>Homepage Dashboard (<code>v2.4.0</code>) — App: 6 Critical, 36 High | System: 0 Critical, 8 High</b></summary>
 
 - **Full Reference:** `ghcr.io/gethomepage/homepage:v2.4.0`
 - **Root Status:** ⚠️ Runs as root (`0 (root)`)
@@ -687,7 +709,7 @@ _No Critical or High app-level vulnerabilities detected._
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | System | 0 | -8 | -17 | -22 | -47 |
-| App | -5 | -35 | — | — | -91 |
+| App | -6 | -35 | — | — | -92 |
 
 </details>
 
