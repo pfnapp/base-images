@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-16T12:10:29.557Z",
+  "scannedAt": "2026-12-17T06:59:56.643Z",
   "system": {
-    "total": 1852,
+    "total": 2071,
     "cves": [
       {
         "id": "CVE-2001-1534",
@@ -7100,6 +7100,14 @@
         "title": "binutils: GNU Binutils: Denial of Service via null pointer dereference"
       },
       {
+        "id": "CVE-2026-137717",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
         "id": "CVE-2026-107708",
         "pkg": "libgssapi-krb5-2",
         "installedVersion": "1.21.3-5+deb13u2",
@@ -7114,6 +7122,46 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Denial of Service via crafted forwarded credentials"
+      },
+      {
+        "id": "CVE-2026-131917",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
       },
       {
         "id": "CVE-2018-5709",
@@ -7140,60 +7188,12 @@
         "title": "krb5: Memory leak at /krb5/src/lib/gssapi/krb5/k5sealv3.c"
       },
       {
-        "id": "CVE-2026-131917",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
-      },
-      {
-        "id": "CVE-2026-131918",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
-      },
-      {
-        "id": "CVE-2026-137717",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
-      },
-      {
-        "id": "CVE-2026-138338",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
         "id": "CVE-2026-144713",
         "pkg": "libgssapi-krb5-2",
         "installedVersion": "1.21.3-5+deb13u2",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
-        "id": "CVE-2026-144714",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
-      },
-      {
-        "id": "CVE-2026-144716",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-102010",
@@ -7316,6 +7316,14 @@
         "title": "jq: assertion failure in run_jq_tests() of the file jq_test.c"
       },
       {
+        "id": "CVE-2026-137717",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
         "id": "CVE-2026-107708",
         "pkg": "libk5crypto3",
         "installedVersion": "1.21.3-5+deb13u2",
@@ -7330,6 +7338,46 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Denial of Service via crafted forwarded credentials"
+      },
+      {
+        "id": "CVE-2026-131917",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
       },
       {
         "id": "CVE-2018-5709",
@@ -7356,38 +7404,6 @@
         "title": "krb5: Memory leak at /krb5/src/lib/gssapi/krb5/k5sealv3.c"
       },
       {
-        "id": "CVE-2026-131917",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
-      },
-      {
-        "id": "CVE-2026-131918",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
-      },
-      {
-        "id": "CVE-2026-137717",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
-      },
-      {
-        "id": "CVE-2026-138338",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
         "id": "CVE-2026-144713",
         "pkg": "libk5crypto3",
         "installedVersion": "1.21.3-5+deb13u2",
@@ -7396,20 +7412,12 @@
         "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
-        "id": "CVE-2026-144714",
-        "pkg": "libk5crypto3",
+        "id": "CVE-2026-137717",
+        "pkg": "libkrb5-3",
         "installedVersion": "1.21.3-5+deb13u2",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
-      },
-      {
-        "id": "CVE-2026-144716",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
+        "severity": "HIGH",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
         "id": "CVE-2026-107708",
@@ -7426,6 +7434,46 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Denial of Service via crafted forwarded credentials"
+      },
+      {
+        "id": "CVE-2026-131917",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
       },
       {
         "id": "CVE-2018-5709",
@@ -7452,38 +7500,6 @@
         "title": "krb5: Memory leak at /krb5/src/lib/gssapi/krb5/k5sealv3.c"
       },
       {
-        "id": "CVE-2026-131917",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
-      },
-      {
-        "id": "CVE-2026-131918",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
-      },
-      {
-        "id": "CVE-2026-137717",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
-      },
-      {
-        "id": "CVE-2026-138338",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
         "id": "CVE-2026-144713",
         "pkg": "libkrb5-3",
         "installedVersion": "1.21.3-5+deb13u2",
@@ -7492,20 +7508,12 @@
         "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
-        "id": "CVE-2026-144714",
-        "pkg": "libkrb5-3",
+        "id": "CVE-2026-137717",
+        "pkg": "libkrb5support0",
         "installedVersion": "1.21.3-5+deb13u2",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
-      },
-      {
-        "id": "CVE-2026-144716",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
+        "severity": "HIGH",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
         "id": "CVE-2026-107708",
@@ -7522,6 +7530,46 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Denial of Service via crafted forwarded credentials"
+      },
+      {
+        "id": "CVE-2026-131917",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
       },
       {
         "id": "CVE-2018-5709",
@@ -7548,60 +7596,12 @@
         "title": "krb5: Memory leak at /krb5/src/lib/gssapi/krb5/k5sealv3.c"
       },
       {
-        "id": "CVE-2026-131917",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
-      },
-      {
-        "id": "CVE-2026-131918",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
-      },
-      {
-        "id": "CVE-2026-137717",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
-      },
-      {
-        "id": "CVE-2026-138338",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
         "id": "CVE-2026-144713",
         "pkg": "libkrb5support0",
         "installedVersion": "1.21.3-5+deb13u2",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
-        "id": "CVE-2026-144714",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
-      },
-      {
-        "id": "CVE-2026-144716",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-3184",
@@ -9148,6 +9148,14 @@
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
       },
       {
+        "id": "CVE-2026-152923",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite through 3.55.0 contains a use-after-free vulnerability in the F ..."
+      },
+      {
         "id": "CVE-2026-95690",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.10-1~deb13u1",
@@ -9623,7 +9631,7 @@
         "id": "CVE-2026-145924",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "CRITICAL",
         "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
       },
@@ -9743,7 +9751,7 @@
         "id": "CVE-2026-143188",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Denial of Service via continuous stream of empty TLS records"
       },
@@ -9751,7 +9759,7 @@
         "id": "CVE-2026-143230",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Denial of Service via NULL pointer dereference in ice driver XDP handling"
       },
@@ -9759,7 +9767,7 @@
         "id": "CVE-2026-143240",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Denial of Service via unthrottled TCP receive queue processing"
       },
@@ -9767,7 +9775,7 @@
         "id": "CVE-2026-143286",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Authentication bypass in NVMe target via host key update failure"
       },
@@ -9783,7 +9791,7 @@
         "id": "CVE-2026-143470",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Denial of Service via recursive connection expiration in IPVS"
       },
@@ -9791,7 +9799,7 @@
         "id": "CVE-2026-143471",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Denial of service in IPVS via race condition during connection deletion"
       },
@@ -9799,7 +9807,7 @@
         "id": "CVE-2026-143483",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Use-after-free via race condition in ALSA timer subsystem"
       },
@@ -9807,7 +9815,7 @@
         "id": "CVE-2026-143506",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Use-after-free vulnerability via invalid SMB write response length"
       },
@@ -9815,7 +9823,7 @@
         "id": "CVE-2026-143579",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Denial of Service via out-of-bounds read in IPv6 extension header handling"
       },
@@ -9823,7 +9831,7 @@
         "id": "CVE-2026-143633",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Memory corruption via missing backup buffer size validation in vmwgfx driver"
       },
@@ -9831,7 +9839,7 @@
         "id": "CVE-2026-143661",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Use-after-free vulnerability in DRM GPU scheduler via race condition during entity teardown"
       },
@@ -9839,7 +9847,7 @@
         "id": "CVE-2026-143763",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Denial of Service via use-after-free in Bluetooth subsystem"
       },
@@ -9847,7 +9855,7 @@
         "id": "CVE-2026-145925",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
       },
@@ -9911,7 +9919,7 @@
         "id": "CVE-2026-98364",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "HIGH",
         "title": "kernel: xfrm: hold net_device reference under RCU in bundle creation"
       },
@@ -10471,7 +10479,7 @@
         "id": "CVE-2026-143053",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via race condition in GPIO label updates"
       },
@@ -10495,7 +10503,7 @@
         "id": "CVE-2026-143187",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper handling of empty TLS records in splice reads"
       },
@@ -10503,7 +10511,7 @@
         "id": "CVE-2026-143194",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via recursive lock acquisition in BPF tracing programs"
       },
@@ -10511,7 +10519,7 @@
         "id": "CVE-2026-143206",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via use-after-free in mlx5e IPsec state creation"
       },
@@ -10519,7 +10527,7 @@
         "id": "CVE-2026-143207",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via race condition during IPsec policy creation in mlx5e driver"
       },
@@ -10527,7 +10535,7 @@
         "id": "CVE-2026-143208",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via race condition in mlx5 IPsec driver"
       },
@@ -10535,7 +10543,7 @@
         "id": "CVE-2026-143214",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper XDP buffer management in MANA driver"
       },
@@ -10551,7 +10559,7 @@
         "id": "CVE-2026-143223",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: Kernel: Denial of service via integer wraparound in UNIX domain socket garbage collection"
       },
@@ -10559,7 +10567,7 @@
         "id": "CVE-2026-143225",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper ICMP error generation on full raw sockets"
       },
@@ -10567,7 +10575,7 @@
         "id": "CVE-2026-143227",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper receive buffer cleanup in Intel Ethernet driver"
       },
@@ -10575,7 +10583,7 @@
         "id": "CVE-2026-143231",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via receive buffer leak in Intel ice driver"
       },
@@ -10583,7 +10591,7 @@
         "id": "CVE-2026-143232",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: i40e driver Denial of Service via improper XSK buffer error handling"
       },
@@ -10599,7 +10607,7 @@
         "id": "CVE-2026-143242",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via use-after-free in Btrfs extent buffer writeback"
       },
@@ -10607,7 +10615,7 @@
         "id": "CVE-2026-143245",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via use-after-free in Qualcomm sound driver"
       },
@@ -10615,7 +10623,7 @@
         "id": "CVE-2026-143250",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via GPU device removal during scheduler timeout"
       },
@@ -10623,7 +10631,7 @@
         "id": "CVE-2026-143251",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: drm/xe: Denial of Service via NULL pointer dereference in VF memory IRQ handler"
       },
@@ -10631,7 +10639,7 @@
         "id": "CVE-2026-143259",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper bandwidth accounting during deadline task class changes"
       },
@@ -10639,7 +10647,7 @@
         "id": "CVE-2026-143268",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via NULL pointer dereference in netfilter rbtree garbage collection"
       },
@@ -10647,7 +10655,7 @@
         "id": "CVE-2026-143271",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper link failover handling in network bonding"
       },
@@ -10655,7 +10663,7 @@
         "id": "CVE-2026-143278",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper reference handling during IPv6 device unregistration"
       },
@@ -10671,7 +10679,7 @@
         "id": "CVE-2026-143288",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via use-after-free in NVMe-loop driver"
       },
@@ -10679,7 +10687,7 @@
         "id": "CVE-2026-143289",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper route query packet handling in multicast routing"
       },
@@ -10687,7 +10695,7 @@
         "id": "CVE-2026-143291",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via register access on inactive CAN interfaces"
       },
@@ -10695,7 +10703,7 @@
         "id": "CVE-2026-143293",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: virtio_blk: Denial of Service via parameter changes during queue recreation"
       },
@@ -10711,7 +10719,7 @@
         "id": "CVE-2026-143302",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Out-of-bounds memory read in vhost-scsi via improper data length calculation"
       },
@@ -10719,7 +10727,7 @@
         "id": "CVE-2026-143311",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via use-after-free in Bluetooth SMP"
       },
@@ -10727,7 +10735,7 @@
         "id": "CVE-2026-143312",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via use-after-free during Bluetooth key derivation"
       },
@@ -10735,7 +10743,7 @@
         "id": "CVE-2026-143316",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via race condition in Bluetooth L2CAP encryption key size validation"
       },
@@ -10743,7 +10751,7 @@
         "id": "CVE-2026-143323",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via recursive locking in BPF tracing programs"
       },
@@ -10751,7 +10759,7 @@
         "id": "CVE-2026-143324",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper address handling in eBPF arena"
       },
@@ -10759,7 +10767,7 @@
         "id": "CVE-2026-143329",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via infinite loop in VDUSE driver when affinity CPUs are offline"
       },
@@ -10767,7 +10775,7 @@
         "id": "CVE-2026-143339",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via missing stack depth check in EROFS extra devices"
       },
@@ -10775,7 +10783,7 @@
         "id": "CVE-2026-143341",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via improper DMA buffer synchronization in stmmac driver"
       },
@@ -10783,7 +10791,7 @@
         "id": "CVE-2026-143342",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: stmmac: Denial of Service via improper VLAN tag handling"
       },
@@ -10791,7 +10799,7 @@
         "id": "CVE-2026-143344",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: stmmac: Denial of Service via improper XDP multi-buffer frame handling"
       },
@@ -10799,7 +10807,7 @@
         "id": "CVE-2026-143346",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: stmmac: Denial of Service via improper RX state management"
       },
@@ -10807,7 +10815,7 @@
         "id": "CVE-2026-143353",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via NULL pointer dereference in eBPF when IPv6 is disabled"
       },
@@ -10815,7 +10823,7 @@
         "id": "CVE-2026-143358",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: denial of service via NULL pointer dereference in eBPF program testing"
       },
@@ -10823,7 +10831,7 @@
         "id": "CVE-2026-143363",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via race condition in eBPF arena memory management"
       },
@@ -10831,7 +10839,7 @@
         "id": "CVE-2026-143377",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via recursive locking in eBPF hash maps"
       },
@@ -10839,7 +10847,7 @@
         "id": "CVE-2026-143472",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper queue state reset in i40e driver"
       },
@@ -10847,7 +10855,7 @@
         "id": "CVE-2026-143484",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via race condition in ALSA USB audio driver"
       },
@@ -10855,7 +10863,7 @@
         "id": "CVE-2026-143490",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: vhost: Denial of Service via missing batch size validation"
       },
@@ -10863,7 +10871,7 @@
         "id": "CVE-2026-143502",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via race condition in SMB persistent handle unmount handling"
       },
@@ -10871,7 +10879,7 @@
         "id": "CVE-2026-143503",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via race condition during SMB file system unmount"
       },
@@ -10879,7 +10887,7 @@
         "id": "CVE-2026-143504",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Data tampering via unvalidated SMB2 response signatures"
       },
@@ -10887,7 +10895,7 @@
         "id": "CVE-2026-143505",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Data integrity violation via improper SMB read signature verification"
       },
@@ -10895,7 +10903,7 @@
         "id": "CVE-2026-143510",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: information disclosure via unzeroed transfer buffer in NVMe target log page handlers"
       },
@@ -10903,7 +10911,7 @@
         "id": "CVE-2026-143521",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Malformed packet processing in stmmac driver via improper frame descriptor handling"
       },
@@ -10911,7 +10919,7 @@
         "id": "CVE-2026-143530",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: denial of service via userfaultfd state inconsistency during process fork"
       },
@@ -10919,7 +10927,7 @@
         "id": "CVE-2026-143545",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via race condition in RISC-V signal handling"
       },
@@ -10927,7 +10935,7 @@
         "id": "CVE-2026-143546",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: Kernel: Memory corruption in RISC-V architecture via improper device tree memory reservation"
       },
@@ -10935,7 +10943,7 @@
         "id": "CVE-2026-143560",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper userfaultfd cleanup on unmap failure"
       },
@@ -10951,7 +10959,7 @@
         "id": "CVE-2026-143576",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Connection state disruption via improper client port lookup in IPVS"
       },
@@ -10959,7 +10967,7 @@
         "id": "CVE-2026-143594",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via page reference counter overflow in gve driver"
       },
@@ -10967,7 +10975,7 @@
         "id": "CVE-2026-143599",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via lock inversion in Mellanox BlueField-2 GPIO driver"
       },
@@ -10975,7 +10983,7 @@
         "id": "CVE-2026-143612",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via inefficient process iteration in function-graph tracer"
       },
@@ -10983,7 +10991,7 @@
         "id": "CVE-2026-143614",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via out-of-bounds read in restricted DMA pool"
       },
@@ -10991,7 +10999,7 @@
         "id": "CVE-2026-143618",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via race condition in cpufreq policy processing"
       },
@@ -10999,7 +11007,7 @@
         "id": "CVE-2026-143641",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via invalid context execution in vc4 driver"
       },
@@ -11007,7 +11015,7 @@
         "id": "CVE-2026-143643",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via use-after-free in VC4 DRM driver"
       },
@@ -11015,7 +11023,7 @@
         "id": "CVE-2026-143650",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: drm/amdkfd: Denial of service via improper buffer reference management during queue restore"
       },
@@ -11023,7 +11031,7 @@
         "id": "CVE-2026-143652",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: Kernel: Denial of Service via improper error handling during AMD GPU driver initialization"
       },
@@ -11039,7 +11047,7 @@
         "id": "CVE-2026-143660",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via unvalidated handle counts in DRM syncobj"
       },
@@ -11047,7 +11055,7 @@
         "id": "CVE-2026-143676",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper TCP memory accounting in MSG_ZEROCOPY"
       },
@@ -11055,7 +11063,7 @@
         "id": "CVE-2026-143679",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via BPF sockmap stream parser desynchronization"
       },
@@ -11063,7 +11071,7 @@
         "id": "CVE-2026-143683",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Out-of-bounds memory read via improper BPF XDP dynamic pointer handling"
       },
@@ -11071,7 +11079,7 @@
         "id": "CVE-2026-143686",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via improper shadow call stack pointer management in ARM64 BPF exception handling"
       },
@@ -11079,7 +11087,7 @@
         "id": "CVE-2026-143697",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Privilege escalation via unvalidated program attach types in eBPF cgroup links"
       },
@@ -11087,7 +11095,7 @@
         "id": "CVE-2026-143699",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via eBPF verifier NULL pointer dereference in tracepoint handling"
       },
@@ -11095,7 +11103,7 @@
         "id": "CVE-2026-143700",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via missing type validation in eBPF struct_ops maps"
       },
@@ -11103,7 +11111,7 @@
         "id": "CVE-2026-143701",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via invalid memory access in eBPF tail calls"
       },
@@ -11111,7 +11119,7 @@
         "id": "CVE-2026-143702",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Security bypass in eBPF subsystem via tail call hook context mismatch"
       },
@@ -11119,7 +11127,7 @@
         "id": "CVE-2026-143703",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: Kernel: Denial of Service via improper eBPF target hook verification"
       },
@@ -11127,7 +11135,7 @@
         "id": "CVE-2026-143715",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Network traffic misdirection via uncleared B53 switch table state"
       },
@@ -11135,7 +11143,7 @@
         "id": "CVE-2026-143716",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via stale EFI configuration tables during kexec boot"
       },
@@ -11143,7 +11151,7 @@
         "id": "CVE-2026-143720",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service via double space release in Btrfs"
       },
@@ -11151,7 +11159,7 @@
         "id": "CVE-2026-143721",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via race condition in Btrfs zstd workspace cleanup"
       },
@@ -11159,7 +11167,7 @@
         "id": "CVE-2026-143752",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Information disclosure via uninitialized memory in IPv6 SYN cookie handling"
       },
@@ -11167,7 +11175,7 @@
         "id": "CVE-2026-143753",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Data corruption via improper packet merging in mlx5e kTLS offload"
       },
@@ -11175,7 +11183,7 @@
         "id": "CVE-2026-143759",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via integer overflow in AF_XDP checksum calculation"
       },
@@ -11183,7 +11191,7 @@
         "id": "CVE-2026-143775",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via s390 certificate store use-after-free"
       },
@@ -11191,7 +11199,7 @@
         "id": "CVE-2026-143783",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via improper transaction identifier handling in Bluetooth L2CAP"
       },
@@ -11199,7 +11207,7 @@
         "id": "CVE-2026-143784",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via race condition in Bluetooth L2CAP credit handling"
       },
@@ -11215,7 +11223,7 @@
         "id": "CVE-2026-145915",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Privilege escalation via sched_ext BPF iterator verifier bypass"
       },
@@ -11223,7 +11231,7 @@
         "id": "CVE-2026-145923",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via use-after-free in Xen event channel handling"
       },
@@ -11231,7 +11239,7 @@
         "id": "CVE-2026-145926",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: Kernel: Denial of Service via stale network hash configuration in Xen netback driver"
       },
@@ -11239,7 +11247,7 @@
         "id": "CVE-2026-145927",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of service in Xen block backend driver via premature device release"
       },
@@ -12423,7 +12431,7 @@
         "id": "CVE-2026-99522",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via use-after-free in irdma device removal"
       },
@@ -13055,7 +13063,7 @@
         "id": "CVE-2026-143094",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Denial of Service via DMA mapping leak in Tegra QSPI driver"
       },
@@ -13063,7 +13071,7 @@
         "id": "CVE-2026-143166",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: btrfs: Denial of Service via reference counter leak during checksum failure"
       },
@@ -13071,7 +13079,7 @@
         "id": "CVE-2026-143246",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Denial of Service via GPIO descriptor leak"
       },
@@ -13087,7 +13095,7 @@
         "id": "CVE-2026-143297",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Denial of Service via improper block queue state reset"
       },
@@ -13095,7 +13103,7 @@
         "id": "CVE-2026-143566",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Unauthorized file modification via write-sealing race condition in memfd"
       },
@@ -13103,7 +13111,7 @@
         "id": "CVE-2026-143605",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Information disclosure in FUSE via improper clearing of cached data during extending writes"
       },
@@ -13111,7 +13119,7 @@
         "id": "CVE-2026-143616",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Denial of service via memory leak in DMA pool expansion"
       },
@@ -13119,7 +13127,7 @@
         "id": "CVE-2026-143626",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Denial of Service in AMD ACP driver via incorrect buffer calculation during resume"
       },
@@ -13127,7 +13135,7 @@
         "id": "CVE-2026-143640",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: denial of service via resource leakage in DRM VC4 driver"
       },
@@ -13135,7 +13143,7 @@
         "id": "CVE-2026-143653",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Denial of Service via memory leak in AMD GPU driver"
       },
@@ -13143,7 +13151,7 @@
         "id": "CVE-2026-143664",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Denial of Service via improper task priority evaluation in CPU scheduler"
       },
@@ -13151,7 +13159,7 @@
         "id": "CVE-2026-143687",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Information disclosure via missing capability check in BPF socket storage dump"
       },
@@ -13159,7 +13167,7 @@
         "id": "CVE-2026-143689",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: Kernel: information disclosure via improper privilege check on pinned eBPF maps"
       },
@@ -13167,7 +13175,7 @@
         "id": "CVE-2026-143692",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Information disclosure via improper eBPF variable access controls"
       },
@@ -13175,7 +13183,7 @@
         "id": "CVE-2026-143738",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Denial of service via resource leak in MediaTek UFS driver"
       },
@@ -13183,7 +13191,7 @@
         "id": "CVE-2026-143745",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Denial of Service via improper locking in packet socket block retirement"
       },
@@ -13191,7 +13199,7 @@
         "id": "CVE-2026-143766",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.121-1",
-        "fixedVersion": "None",
+        "fixedVersion": "6.12.122-1",
         "severity": "LOW",
         "title": "kernel: kernel: Denial of service via race condition in Bluetooth debugfs interface"
       },
@@ -13418,6 +13426,1750 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "[Kernel: Unprivileged user can freeze journald]"
+      },
+      {
+        "id": "CVE-2026-145929",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[KVM: arm64: Validate the offset to the mem access descriptor]"
+      },
+      {
+        "id": "CVE-2026-145930",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[tls: set the copy cursor before cloning plaintext]"
+      },
+      {
+        "id": "CVE-2026-145931",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[ntfs3: fix OOB write in attr_wof_frame_info()]"
+      },
+      {
+        "id": "CVE-2026-145947",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[kprobes: Fix double free and NULL deref in unregister_kretprobes()]"
+      },
+      {
+        "id": "CVE-2026-145948",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net/mlx5e: Fix false WARN_ON_ONCE in flow steering cleanup on RX init failure]"
+      },
+      {
+        "id": "CVE-2026-145952",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[NFSv4/flexfiles: Hold a device node reference for layoutstats encoding]"
+      },
+      {
+        "id": "CVE-2026-145955",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[ASoC: amd: ps: guard adata->sdw dereferences with NULL check in IRQ handler]"
+      },
+      {
+        "id": "CVE-2026-145956",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[drm/xe/pat: Return error from xe_pat_init_early() on unknown platform]"
+      },
+      {
+        "id": "CVE-2026-145970",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[x86/rust: use `-Zindirect-branch-cs-prefix` for RETPOLINE builds]"
+      },
+      {
+        "id": "CVE-2026-145971",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[userfaultfd: clear the inherited uffd bit in move_swap_pte()]"
+      },
+      {
+        "id": "CVE-2026-145978",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[fgraph: Do not mark index 0 in every shadow stack frame]"
+      },
+      {
+        "id": "CVE-2026-145980",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[ASoC: qcom: audioreach: use a 32-bit container for S24_LE PCM]"
+      },
+      {
+        "id": "CVE-2026-145983",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[bpf: Leave nothing behind in the frame of bpf_throw()]"
+      },
+      {
+        "id": "CVE-2026-145988",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[i40e: fix freeing of TX rings on RX allocation failure]"
+      },
+      {
+        "id": "CVE-2026-145989",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[smb: client: retry writeback after losing the connection, share or handle]"
+      },
+      {
+        "id": "CVE-2026-145992",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb: renesas_usbhs: link URBs with interrupts disabled]"
+      },
+      {
+        "id": "CVE-2026-145993",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb: isp1760: wait for the TT clear in endpoint_disable]"
+      },
+      {
+        "id": "CVE-2026-145994",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb: host: oxu210hp-hcd: fix oxu_qh_alloc() deadlock]"
+      },
+      {
+        "id": "CVE-2026-145995",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb: gadget: snps_udc_plat: lock out the interrupt]"
+      },
+      {
+        "id": "CVE-2026-145996",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb: gadget: bdc: the resume callback is optional]"
+      },
+      {
+        "id": "CVE-2026-145997",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb: dwc2: wait for the TT clear in endpoint_disable]"
+      },
+      {
+        "id": "CVE-2026-145998",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb: dwc2: fix fifo reinit in dwc2_hsotg_core_init_disconnected]"
+      },
+      {
+        "id": "CVE-2026-145999",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb-storage: onetouch: Fix potential use-after-free on input failure]"
+      },
+      {
+        "id": "CVE-2026-146000",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb-storage: ene_ub6250: don't let the card-type probe hang forever]"
+      },
+      {
+        "id": "CVE-2026-146001",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb: gadget: f_fs: let the request keep its fence]"
+      },
+      {
+        "id": "CVE-2026-146002",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb: gadget: pch_udc: don't call pch_udc_remove() from the probe error path]"
+      },
+      {
+        "id": "CVE-2026-146003",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb: gadget: u_ether: Protect dev->gadget access with dev->lock]"
+      },
+      {
+        "id": "CVE-2026-146004",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[parisc: Let RCU watch interrupts taken from idle]"
+      },
+      {
+        "id": "CVE-2026-146005",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[watchdog: core: Don't report time left for a stopped watchdog]"
+      },
+      {
+        "id": "CVE-2026-146006",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mptcp: push pending data after a sendmsg copy fault]"
+      },
+      {
+        "id": "CVE-2026-146008",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mptcp: initialize drop_req in subflow_init_req()]"
+      },
+      {
+        "id": "CVE-2026-146009",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[mptcp: gate diag sequence counters on CAP_NET_ADMIN]"
+      },
+      {
+        "id": "CVE-2026-146010",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mptcp: fix dummy mapping of overlapping segments]"
+      },
+      {
+        "id": "CVE-2026-146011",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mptcp: drain the queues of a listen() that fails]"
+      },
+      {
+        "id": "CVE-2026-146012",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mptcp: don't send a FIN before the pending data on fallback]"
+      },
+      {
+        "id": "CVE-2026-146013",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mptcp: don't leak an orphan when the PM closes its last subflow]"
+      },
+      {
+        "id": "CVE-2026-146014",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mptcp: clear inet_opt in the child of an IPv6 listener]"
+      },
+      {
+        "id": "CVE-2026-146015",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[vsock/bpf: release sock lock while waiting for data in recvmsg]"
+      },
+      {
+        "id": "CVE-2026-146016",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[vsock/bpf: fix zero-length, MSG_OOB and MSG_ERRQUEUE reads]"
+      },
+      {
+        "id": "CVE-2026-146017",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[virtio: Release the OF node when unregistering the device]"
+      },
+      {
+        "id": "CVE-2026-146018",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[workqueue: fix cancel_work_sync() on ordered workqueues]"
+      },
+      {
+        "id": "CVE-2026-146019",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[x86/entry: Make SafeRET robust also against NMIs]"
+      },
+      {
+        "id": "CVE-2026-146020",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[x86/CPU: Fix FPDSS on Hygon]"
+      },
+      {
+        "id": "CVE-2026-146021",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb: gadget: composite: pass the validated interface index]"
+      },
+      {
+        "id": "CVE-2026-146023",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[ipv6: do not wait for a running gc in ip6_dst_gc()]"
+      },
+      {
+        "id": "CVE-2026-146025",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[scsi: target: iscsi: Run the Time2Retain handler in process context]"
+      },
+      {
+        "id": "CVE-2026-146026",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[selinux: reject a 65535-byte xfrm context that ctx_len cannot hold]"
+      },
+      {
+        "id": "CVE-2026-146027",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[xfrm/compat: pass on the translated length of a socket policy]"
+      },
+      {
+        "id": "CVE-2026-146028",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[xfrm: fix IPv6 first-fragment protocol decode]"
+      },
+      {
+        "id": "CVE-2026-146029",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[xfrm: fix selector matching for IPv6 atomic fragments]"
+      },
+      {
+        "id": "CVE-2026-146030",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[xfrm: ipcomp: account full fragment pages in truesize]"
+      },
+      {
+        "id": "CVE-2026-146032",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[netfilter: bridge: detach conntrack template on invalid IP frames]"
+      },
+      {
+        "id": "CVE-2026-146033",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[netfilter: conntrack: skip unconfirmed entries in /proc/net/nf_conntrack]"
+      },
+      {
+        "id": "CVE-2026-146034",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[netfilter: conntrack: wait for RCU readers before freeing the hash]"
+      },
+      {
+        "id": "CVE-2026-146035",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[netfilter: xt_IDLETIMER: restrict to init_net]"
+      },
+      {
+        "id": "CVE-2026-146036",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[net: fix xfrm_state refcount underflow and leak in skb_ext COW]"
+      },
+      {
+        "id": "CVE-2026-146038",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[net: skbuff: limit folio refcount when copying skb frag references]"
+      },
+      {
+        "id": "CVE-2026-146041",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[mm/huge_memory: use NOFS when allocating while splitting folios]"
+      },
+      {
+        "id": "CVE-2026-146042",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[nvmet: fix one-byte overflow in configfs string show callbacks]"
+      },
+      {
+        "id": "CVE-2026-146043",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[tcp: drain the queues of a listen() that fails]"
+      },
+      {
+        "id": "CVE-2026-146044",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[xfs: force all shared extent swap to use rmap shared path]"
+      },
+      {
+        "id": "CVE-2026-146046",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[xfrm: esp: reset outer TCP GSO metadata on espintcp input]"
+      },
+      {
+        "id": "CVE-2026-146047",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[cgroup: Fix divide error on long fractions in cgroup_parse_float()]"
+      },
+      {
+        "id": "CVE-2026-146048",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usb: storage: shuttle_usbat: set the ATA sector size at device init]"
+      },
+      {
+        "id": "CVE-2026-146050",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[scsi: target: core: Disable protection processing for zero-block transfers]"
+      },
+      {
+        "id": "CVE-2026-146052",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[mm: report all-zero cachestat for DAX mappings]"
+      },
+      {
+        "id": "CVE-2026-146053",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[tracing/histograms: Reject non-string fields for synthetic string fields]"
+      },
+      {
+        "id": "CVE-2026-146054",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[tracing: Fix crash on lseek of recursed_functions file in WRONLY mode]"
+      },
+      {
+        "id": "CVE-2026-146057",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[tracing: Hold file reference in splice buffer_ref]"
+      },
+      {
+        "id": "CVE-2026-146060",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[ntfs: fix rollback after MFT bitmap run coalescing]"
+      },
+      {
+        "id": "CVE-2026-146061",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[ntfs: bound the adjacent cluster in MFT bitmap extension]"
+      },
+      {
+        "id": "CVE-2026-146062",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[firewire: core: fix use-after-free in build_tree() error path]"
+      },
+      {
+        "id": "CVE-2026-146063",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[bpf: Destroy inode storage after an RCU grace period]"
+      },
+      {
+        "id": "CVE-2026-146064",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[lib/buildid: Limit the number of ELF notes per parse]"
+      },
+      {
+        "id": "CVE-2026-146065",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[lib/buildid: Check the file type before __kernel_read()]"
+      },
+      {
+        "id": "CVE-2026-146066",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[lib/buildid: Check the offset before __kernel_read()]"
+      },
+      {
+        "id": "CVE-2026-146068",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[bpf: Reject kprobe_multi links on coming modules]"
+      },
+      {
+        "id": "CVE-2026-146069",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[bpf: Reject raw tracepoint links on coming modules]"
+      },
+      {
+        "id": "CVE-2026-146070",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[tcp_metrics: fix zero snd_cwnd_clamp from a half updated entry]"
+      },
+      {
+        "id": "CVE-2026-146071",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[gpio: pxa: Publish the legacy IRQ domain after GPIO setup succeeds]"
+      },
+      {
+        "id": "CVE-2026-146072",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[gpio: avoid undersized array bitmap in get fastpath]"
+      },
+      {
+        "id": "CVE-2026-146074",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[tcp: do not BUG on an unreadable urgent byte]"
+      },
+      {
+        "id": "CVE-2026-146075",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[bpf: Use the checked TCP header length in the syncookie helpers]"
+      },
+      {
+        "id": "CVE-2026-146076",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[drm/mediatek: mtk_hdmi_common: Fix clock reference leaks]"
+      },
+      {
+        "id": "CVE-2026-146077",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[drm/mediatek: dsi: Don't let a signal cut the IRQ wait short]"
+      },
+      {
+        "id": "CVE-2026-146078",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[drm/xe/guc: Sanity check GuC-reported hwconfig table size]"
+      },
+      {
+        "id": "CVE-2026-146079",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[drm/xe/guc: Reject a duplicate deregister-done G2H]"
+      },
+      {
+        "id": "CVE-2026-146082",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[drm/xe: Hold a fence reference while waiting for migration]"
+      },
+      {
+        "id": "CVE-2026-146083",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[net: don't leave napi->timer queued when deleting a napi]"
+      },
+      {
+        "id": "CVE-2026-146084",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[pfcp: drop packets until the device is initialised]"
+      },
+      {
+        "id": "CVE-2026-146085",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[mm/hugetlb: charge the copy made at fork to the parent]"
+      },
+      {
+        "id": "CVE-2026-146086",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net: keep skbs that carry a socket out of gro_cells gro]"
+      },
+      {
+        "id": "CVE-2026-146087",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net/mlx5e: TC, use the owner eswitch for encap neigh updates]"
+      },
+      {
+        "id": "CVE-2026-146088",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[xsk: parse Tx batches in packet units for all shared-UMEM pools]"
+      },
+      {
+        "id": "CVE-2026-146089",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[genetlink: Reject joining multicast groups no family owns]"
+      },
+      {
+        "id": "CVE-2026-146090",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[tipc: free the tunnel packets when failover tunnelling stops early]"
+      },
+      {
+        "id": "CVE-2026-146091",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[vlan: drop the promisc/allmulti references on the real device on delete]"
+      },
+      {
+        "id": "CVE-2026-146092",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[sctp: keep the port of a bound socket when adding an address fails]"
+      },
+      {
+        "id": "CVE-2026-146093",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net/mlx5e: TC, Fix parse_attr leak on branch attr alloc failure]"
+      },
+      {
+        "id": "CVE-2026-146095",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[iomap: disable I/O polling when direct I/O must wait]"
+      },
+      {
+        "id": "CVE-2026-146098",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[bpf: Prevent reopening BPF token inodes]"
+      },
+      {
+        "id": "CVE-2026-146099",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[watchdog: arm_smc_wdt: Set .owner = THIS_MODULE in watchdog_ops]"
+      },
+      {
+        "id": "CVE-2026-146100",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[netfilter: nf_tables: only disable tables on a dormant transition]"
+      },
+      {
+        "id": "CVE-2026-146101",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[netfilter: conntrack: limit master chain depth]"
+      },
+      {
+        "id": "CVE-2026-146102",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[netfilter: nft_synproxy: only handle pure SYN and ACK packets]"
+      },
+      {
+        "id": "CVE-2026-146103",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[nvme-fc: initialize result on transport failure]"
+      },
+      {
+        "id": "CVE-2026-146104",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[drm/panthor: Fix NULL pointer dereference in sync signal cleanup]"
+      },
+      {
+        "id": "CVE-2026-146105",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[nvme-auth: validate DH value length when reusing a group]"
+      },
+      {
+        "id": "CVE-2026-146106",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[nvme-tcp: fix use of a released socket in nvme_tcp_poll()]"
+      },
+      {
+        "id": "CVE-2026-146107",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[nvmet-fc: put queue ref after FCP IOD cleanup]"
+      },
+      {
+        "id": "CVE-2026-146108",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net/ncsi: bound channel walks by a valid Channel Count]"
+      },
+      {
+        "id": "CVE-2026-146109",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net/mlx5e: fix NULL pointer dereference in arfs_create_groups()]"
+      },
+      {
+        "id": "CVE-2026-146110",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[gpio: xlp: Unregister the GPIO chip on unbind]"
+      },
+      {
+        "id": "CVE-2026-146111",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[gpio: sifive: Unregister the GPIO chip on unbind]"
+      },
+      {
+        "id": "CVE-2026-146112",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[gpio: loongson: Fix potential use-after-free on unbind]"
+      },
+      {
+        "id": "CVE-2026-146113",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[tcp: fix CA module refcount underflow in tcp_v4_syn_recv_sock()]"
+      },
+      {
+        "id": "CVE-2026-146114",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net/mlx5: fix a stack over-read in the QP debugfs]"
+      },
+      {
+        "id": "CVE-2026-146115",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[xfrm: Wait for an RCU grace period before freeing device state]"
+      },
+      {
+        "id": "CVE-2026-146116",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[xfrm: Serialize device state teardown]"
+      },
+      {
+        "id": "CVE-2026-146117",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[xfrm: Give GC list nodes their own storage]"
+      },
+      {
+        "id": "CVE-2026-146118",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[tipc: compute the rekeying delay without wrapping]"
+      },
+      {
+        "id": "CVE-2026-146119",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net: tn40xx: terminate the PHY software node property array]"
+      },
+      {
+        "id": "CVE-2026-146120",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[sctp: pick the AUTH key by the data chunk type that is sent]"
+      },
+      {
+        "id": "CVE-2026-146121",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net: marvell: prestera: Fix skb leak on error in prestera_rxtx_xmit()]"
+      },
+      {
+        "id": "CVE-2026-146122",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[netfilter: synproxy: prevent unbounded recursion in transmit path]"
+      },
+      {
+        "id": "CVE-2026-146123",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[ext4: don't use the kiocb after a direct read was queued]"
+      },
+      {
+        "id": "CVE-2026-146124",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[signal: fix lockup in complete_signal() racing with mt exec]"
+      },
+      {
+        "id": "CVE-2026-146125",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[btrfs: fix return value to report partial success for direct IO writes]"
+      },
+      {
+        "id": "CVE-2026-146126",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[btrfs: zoned: don't release active zone reservations for conventional zones]"
+      },
+      {
+        "id": "CVE-2026-146127",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[btrfs: zoned: don't treat a negative zone reservation as free zones]"
+      },
+      {
+        "id": "CVE-2026-146128",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[btrfs: zoned: finish the zones of a relocated block group]"
+      },
+      {
+        "id": "CVE-2026-146129",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[btrfs: fix double free of anon_dev in btrfs_get_root_ref() on -EEXIST]"
+      },
+      {
+        "id": "CVE-2026-146130",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[btrfs: fix anon_dev leak when snapshot creation races with a root read]"
+      },
+      {
+        "id": "CVE-2026-146131",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mac802154: look up children by extended address]"
+      },
+      {
+        "id": "CVE-2026-146132",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mac802154: free a replaced child]"
+      },
+      {
+        "id": "CVE-2026-146133",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mac802154: Cancel scan work synchronously during hardware teardown]"
+      },
+      {
+        "id": "CVE-2026-146135",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[Bluetooth: hci_conn: Terminate a BIG before its periodic advertising]"
+      },
+      {
+        "id": "CVE-2026-146136",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Bluetooth: hci_conn: Fix BIG cleanup while BISes are still bound]"
+      },
+      {
+        "id": "CVE-2026-146137",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[Bluetooth: hci_event: Terminate a PA sync nobody accepts]"
+      },
+      {
+        "id": "CVE-2026-146139",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[Bluetooth: RFCOMM: Close the socket before transferring its DLC]"
+      },
+      {
+        "id": "CVE-2026-146140",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[Bluetooth: RFCOMM: Hold the listener across child unlink]"
+      },
+      {
+        "id": "CVE-2026-146141",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[Bluetooth: RFCOMM: Fix slab-use-after-free in rfcomm_dev_add()]"
+      },
+      {
+        "id": "CVE-2026-146142",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[Bluetooth: hci_sync: invoke destroy callbacks outside lock]"
+      },
+      {
+        "id": "CVE-2026-146144",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[drm/mediatek: Validate gamma_lut size]"
+      },
+      {
+        "id": "CVE-2026-146145",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[drm/mediatek: mtk_crtc: Pick the connector route on every CRTC enable]"
+      },
+      {
+        "id": "CVE-2026-146146",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[nvme-pci: handle the missed doorbell write due to passthrough req]"
+      },
+      {
+        "id": "CVE-2026-146148",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[virtio_balloon: drain update works on probe error paths]"
+      },
+      {
+        "id": "CVE-2026-146149",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[virtio_console: defer HVC polling out of the virtqueue callback]"
+      },
+      {
+        "id": "CVE-2026-146150",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[xfrm: replay: Fix late packet handling with ESN crypto offload]"
+      },
+      {
+        "id": "CVE-2026-146151",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[xfrm: hold migrated states through rollback]"
+      },
+      {
+        "id": "CVE-2026-146152",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[xfrm: keep old state references until migration deletion completes]"
+      },
+      {
+        "id": "CVE-2026-146153",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[xfrm: serialize SA activation with state deletion]"
+      },
+      {
+        "id": "CVE-2026-146155",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[ntfs: validate and reserve bad clusters at mount]"
+      },
+      {
+        "id": "CVE-2026-146157",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[lsm: put the copy up creds when an LSM hook fails]"
+      },
+      {
+        "id": "CVE-2026-146159",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[ata: libata-core: Disable LPM on ADATA SU650 with firmware XD0R3C0F]"
+      },
+      {
+        "id": "CVE-2026-146161",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[selinux: initialize sport/dport in __ad_net_init()]"
+      },
+      {
+        "id": "CVE-2026-146162",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mptcp: pm: don't let listeners pin their netns]"
+      },
+      {
+        "id": "CVE-2026-146163",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[mptcp: fix use-after-free of the subflow context on the delegated list]"
+      },
+      {
+        "id": "CVE-2026-146164",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[l2tp: reject short IPv6 address attributes]"
+      },
+      {
+        "id": "CVE-2026-146165",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[kcm: reject TLS on attached TCP sockets]"
+      },
+      {
+        "id": "CVE-2026-146166",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[inet: release newly acquired port on inet_csk_listen_start() hash error]"
+      },
+      {
+        "id": "CVE-2026-146167",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[inet: reject unhashed sockets during timewait purge]"
+      },
+      {
+        "id": "CVE-2026-146168",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[fs: reintroduce SB_I_MULTIROOT]"
+      },
+      {
+        "id": "CVE-2026-146170",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[user: don't let a chrooted task join a user namespace]"
+      },
+      {
+        "id": "CVE-2026-146173",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[fhandle: only warn about disconnected directories]"
+      },
+      {
+        "id": "CVE-2026-146174",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usbip: clear actual_length after a failed receive]"
+      },
+      {
+        "id": "CVE-2026-146175",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[usbip: vudc: free the unlink item if the send fails]"
+      },
+      {
+        "id": "CVE-2026-146176",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[USB: cdc-acm: refuse writes after disconnect]"
+      },
+      {
+        "id": "CVE-2026-146177",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net: skbuff: limit folio refcount when splicing pages into skbs]"
+      },
+      {
+        "id": "CVE-2026-146178",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[net: skbuff: limit folio refcount when splicing from sockets]"
+      },
+      {
+        "id": "CVE-2026-146180",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[mm/migrate_device: fix use-after-free of the anon rmap]"
+      },
+      {
+        "id": "CVE-2026-146181",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[mm/migrate_device: fix ksmd oops on a migrated KSM page]"
+      },
+      {
+        "id": "CVE-2026-146188",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mm: flush stale TLB entries before installing a CoW'ed folio]"
+      },
+      {
+        "id": "CVE-2026-146189",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[mm/vmscan: flush deferred writable TLB entries before unlocking the folio]"
+      },
+      {
+        "id": "CVE-2026-146190",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mm/mmu_gather: delay rmap removal on UP as well]"
+      },
+      {
+        "id": "CVE-2026-146191",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[mm/migrate: allocate destination folios before locking a batch]"
+      },
+      {
+        "id": "CVE-2026-146192",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[mm/memory: mark unshare copies dirty to fix MADV_FREE data loss]"
+      },
+      {
+        "id": "CVE-2026-146193",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[mm/madvise: fix MADV_FREE handling for PMD-mapped THPs]"
+      },
+      {
+        "id": "CVE-2026-146195",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[mm/hugetlb: fix mremap() racing with page migration]"
+      },
+      {
+        "id": "CVE-2026-146197",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[hugetlbfs: fix unmapping folios from private VMAs]"
+      },
+      {
+        "id": "CVE-2026-146198",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[hugetlbfs: fix integer overflow in fallocate()]"
+      },
+      {
+        "id": "CVE-2026-146199",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[fork: clear p->mm when copy_process() fails]"
+      },
+      {
+        "id": "CVE-2026-146200",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net/sched: act_csum: reject over-long packets before adding the offset]"
+      },
+      {
+        "id": "CVE-2026-146201",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net/sched: sch_teql: unshare the header before writing and fix retry strip]"
+      },
+      {
+        "id": "CVE-2026-146202",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net: zero the tail of ha->addr when allocating address list entries]"
+      },
+      {
+        "id": "CVE-2026-146203",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net: xfrm: interface: restore dst_orig on every xfrm interface]"
+      },
+      {
+        "id": "CVE-2026-146204",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net: reuseport: honour SO_LOCK_FILTER in SO_DETACH_REUSEPORT_BPF]"
+      },
+      {
+        "id": "CVE-2026-146205",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net: release netpoll dev_lock when NETDEV_PRE_UP vetoes an open]"
+      },
+      {
+        "id": "CVE-2026-146206",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net: openvswitch: make transport checksums writable]"
+      },
+      {
+        "id": "CVE-2026-146208",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[net: initialize sk_peer_lock in cloned sockets]"
+      },
+      {
+        "id": "CVE-2026-146209",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net: af_key: fix use-after-free in dump_sp() on policy migrate]"
+      },
+      {
+        "id": "CVE-2026-146210",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[net/x25: inherit the listening socket's security label on accept]"
+      },
+      {
+        "id": "CVE-2026-146212",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[nvmet: bound zone append to BIO_MAX_VECS segments]"
+      },
+      {
+        "id": "CVE-2026-146213",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[nvmet-tcp: reserve connect header digest and align PDUs]"
+      },
+      {
+        "id": "CVE-2026-146214",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[nvmet-fc: skip hostport handling when the LLDD provides no hosthandle]"
+      },
+      {
+        "id": "CVE-2026-146215",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[ocfs2: don't free a NULL chunk in ocfs2_local_quota_add_chunk()]"
+      },
+      {
+        "id": "CVE-2026-146216",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[phonet: fix use-after-free in can_respond()]"
+      },
+      {
+        "id": "CVE-2026-146218",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[r8169: clear RxOverflow before unmasking interrupts]"
+      },
+      {
+        "id": "CVE-2026-146219",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[tcp: fix shift-out-of-bounds in SYN-ACK retransmit timers]"
+      },
+      {
+        "id": "CVE-2026-146220",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[tcp: fix shift-out-of-bounds in inet_csk_rto_backoff()]"
+      },
+      {
+        "id": "CVE-2026-146221",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[tcp: do not pass a BPF reqsk to an MPTCP listener]"
+      },
+      {
+        "id": "CVE-2026-146222",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[tipc: restore write readiness when a socket's group goes away]"
+      },
+      {
+        "id": "CVE-2026-146223",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[btrfs: fix barrier usage in btrfs_record_root_in_trans()]"
+      },
+      {
+        "id": "CVE-2026-146224",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[KVM: arm64: vgic: Linearise AP list pruning process]"
+      },
+      {
+        "id": "CVE-2026-146225",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[KVM: arm64: vgic-its: Add signal checks in scan_its_table()]"
+      },
+      {
+        "id": "CVE-2026-146226",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[irqchip/gic-v4: Contain VMAPTI vINTID to the expected boundaries]"
+      },
+      {
+        "id": "CVE-2026-146227",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[KVM: arm64: vgic-its: Bound PINTID during ITE table restore]"
+      },
+      {
+        "id": "CVE-2026-146229",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[x86/fpu: Ensure guest FPU is resident in hardware when updating actual XFD MSR]"
+      },
+      {
+        "id": "CVE-2026-146230",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[x86/fpu: Clear XSTATE_BV[i] in guest XSAVE state if guest FPU isn't in-use]"
+      },
+      {
+        "id": "CVE-2026-146231",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[KVM: Invalidate all GFN=>PFN caches when VM and/or its process is dying]"
+      },
+      {
+        "id": "CVE-2026-146232",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[KVM: x86/mmu: Flush TLBs in kvm_unmap_gfn_range() if the unmap may block/yield]"
+      },
+      {
+        "id": "CVE-2026-146233",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[KVM: x86/mmu: Flush all TLB entries, not a precise range, when yielding]"
+      },
+      {
+        "id": "CVE-2026-146234",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[LoongArch: KVM: Flush TLBs *before* dropping mmu_lock]"
+      },
+      {
+        "id": "CVE-2026-146236",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[KVM: x86: Reset local APIC timer metadata on RESET, INIT, and KVM_SET_LAPIC]"
+      },
+      {
+        "id": "CVE-2026-146237",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[KVM: x86: Disable hypervisor (VMX Preemption) timer if TSC deadline wraps]"
+      },
+      {
+        "id": "CVE-2026-146238",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[KVM: x86/mmu: Flush TLBs if child SPTE is zapped when splitting a huge SPTE]"
+      },
+      {
+        "id": "CVE-2026-146239",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[nvmet: synchronize DH-CHAP secret removal]"
+      },
+      {
+        "id": "CVE-2026-146240",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.121-1",
+        "fixedVersion": "6.12.122-1",
+        "severity": "UNKNOWN",
+        "title": "[drm/amdgpu: clear the entire mapping when partially unmapping]"
       },
       {
         "id": "CVE-2026-3184",

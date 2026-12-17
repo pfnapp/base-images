@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-16T12:05:39.264Z",
+  "scannedAt": "2026-12-17T06:53:44.230Z",
   "system": {
-    "total": 3417,
+    "total": 3419,
     "cves": [
       {
         "id": "CVE-2026-59180",
@@ -6284,6 +6284,22 @@
         "title": "chromium-browser: angle: Buffer overflow in ANGLE"
       },
       {
+        "id": "CVE-2026-148081",
+        "pkg": "chromium",
+        "installedVersion": "155.0.8059.79-1~deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "chromium-browser: Incorrect authorization in Paint"
+      },
+      {
+        "id": "CVE-2026-148088",
+        "pkg": "chromium",
+        "installedVersion": "155.0.8059.79-1~deb12u1",
+        "fixedVersion": "156.0.8078.149-1~deb12u1",
+        "severity": "HIGH",
+        "title": "chromium-browser: Improper output encoding in WebUI"
+      },
+      {
         "id": "CVE-2026-76024",
         "pkg": "chromium",
         "installedVersion": "155.0.8059.79-1~deb12u1",
@@ -9018,22 +9034,6 @@
         "fixedVersion": "156.0.8078.47-1~deb12u1",
         "severity": "UNKNOWN",
         "title": "Race condition in Extensions in Google Chrome prior to 156.0.8078.47 a ..."
-      },
-      {
-        "id": "CVE-2026-148081",
-        "pkg": "chromium",
-        "installedVersion": "155.0.8059.79-1~deb12u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Incorrect authorization in Paint in Google Chrome prior to 159.0.8154. ..."
-      },
-      {
-        "id": "CVE-2026-148088",
-        "pkg": "chromium",
-        "installedVersion": "155.0.8059.79-1~deb12u1",
-        "fixedVersion": "156.0.8078.149-1~deb12u1",
-        "severity": "UNKNOWN",
-        "title": "Improper output encoding in WebUI in Google Chrome prior to 159.0.8154 ..."
       },
       {
         "id": "CVE-2026-118333",
@@ -15244,6 +15244,22 @@
         "title": "chromium-browser: angle: Buffer overflow in ANGLE"
       },
       {
+        "id": "CVE-2026-148081",
+        "pkg": "chromium-common",
+        "installedVersion": "155.0.8059.79-1~deb12u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "chromium-browser: Incorrect authorization in Paint"
+      },
+      {
+        "id": "CVE-2026-148088",
+        "pkg": "chromium-common",
+        "installedVersion": "155.0.8059.79-1~deb12u1",
+        "fixedVersion": "156.0.8078.149-1~deb12u1",
+        "severity": "HIGH",
+        "title": "chromium-browser: Improper output encoding in WebUI"
+      },
+      {
         "id": "CVE-2026-76024",
         "pkg": "chromium-common",
         "installedVersion": "155.0.8059.79-1~deb12u1",
@@ -17978,22 +17994,6 @@
         "fixedVersion": "156.0.8078.47-1~deb12u1",
         "severity": "UNKNOWN",
         "title": "Race condition in Extensions in Google Chrome prior to 156.0.8078.47 a ..."
-      },
-      {
-        "id": "CVE-2026-148081",
-        "pkg": "chromium-common",
-        "installedVersion": "155.0.8059.79-1~deb12u1",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Incorrect authorization in Paint in Google Chrome prior to 159.0.8154. ..."
-      },
-      {
-        "id": "CVE-2026-148088",
-        "pkg": "chromium-common",
-        "installedVersion": "155.0.8059.79-1~deb12u1",
-        "fixedVersion": "156.0.8078.149-1~deb12u1",
-        "severity": "UNKNOWN",
-        "title": "Improper output encoding in WebUI in Google Chrome prior to 159.0.8154 ..."
       },
       {
         "id": "CVE-2016-2781",
@@ -21324,6 +21324,14 @@
         "title": "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
       },
       {
+        "id": "CVE-2026-137717",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
         "id": "CVE-2026-71199",
         "pkg": "libgssapi-krb5-2",
         "installedVersion": "1.20.1-2+deb12u5",
@@ -21380,6 +21388,46 @@
         "title": "krb5: MIT krb5 GSS-RPC client memory leak on XID mismatch retries"
       },
       {
+        "id": "CVE-2026-131917",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
+      },
+      {
         "id": "CVE-2018-5709",
         "pkg": "libgssapi-krb5-2",
         "installedVersion": "1.20.1-2+deb12u5",
@@ -21412,60 +21460,12 @@
         "title": "krb5: krb5: integer underflow in berval2tl_data() leads to heap out-of-bounds read"
       },
       {
-        "id": "CVE-2026-131917",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
-      },
-      {
-        "id": "CVE-2026-131918",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
-      },
-      {
-        "id": "CVE-2026-137717",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
-      },
-      {
-        "id": "CVE-2026-138338",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
         "id": "CVE-2026-144713",
         "pkg": "libgssapi-krb5-2",
         "installedVersion": "1.20.1-2+deb12u5",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
-        "id": "CVE-2026-144714",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
-      },
-      {
-        "id": "CVE-2026-144716",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2023-25193",
@@ -21612,6 +21612,14 @@
         "title": "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
       },
       {
+        "id": "CVE-2026-137717",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
         "id": "CVE-2026-71199",
         "pkg": "libk5crypto3",
         "installedVersion": "1.20.1-2+deb12u5",
@@ -21668,6 +21676,46 @@
         "title": "krb5: MIT krb5 GSS-RPC client memory leak on XID mismatch retries"
       },
       {
+        "id": "CVE-2026-131917",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
+      },
+      {
         "id": "CVE-2018-5709",
         "pkg": "libk5crypto3",
         "installedVersion": "1.20.1-2+deb12u5",
@@ -21700,60 +21748,12 @@
         "title": "krb5: krb5: integer underflow in berval2tl_data() leads to heap out-of-bounds read"
       },
       {
-        "id": "CVE-2026-131917",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
-      },
-      {
-        "id": "CVE-2026-131918",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
-      },
-      {
-        "id": "CVE-2026-137717",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
-      },
-      {
-        "id": "CVE-2026-138338",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
         "id": "CVE-2026-144713",
         "pkg": "libk5crypto3",
         "installedVersion": "1.20.1-2+deb12u5",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
-        "id": "CVE-2026-144714",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
-      },
-      {
-        "id": "CVE-2026-144716",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-107364",
@@ -21852,6 +21852,14 @@
         "title": "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
       },
       {
+        "id": "CVE-2026-137717",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
         "id": "CVE-2026-71199",
         "pkg": "libkrb5-3",
         "installedVersion": "1.20.1-2+deb12u5",
@@ -21908,6 +21916,46 @@
         "title": "krb5: MIT krb5 GSS-RPC client memory leak on XID mismatch retries"
       },
       {
+        "id": "CVE-2026-131917",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
+      },
+      {
         "id": "CVE-2018-5709",
         "pkg": "libkrb5-3",
         "installedVersion": "1.20.1-2+deb12u5",
@@ -21940,60 +21988,12 @@
         "title": "krb5: krb5: integer underflow in berval2tl_data() leads to heap out-of-bounds read"
       },
       {
-        "id": "CVE-2026-131917",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
-      },
-      {
-        "id": "CVE-2026-131918",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
-      },
-      {
-        "id": "CVE-2026-137717",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
-      },
-      {
-        "id": "CVE-2026-138338",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
         "id": "CVE-2026-144713",
         "pkg": "libkrb5-3",
         "installedVersion": "1.20.1-2+deb12u5",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
-        "id": "CVE-2026-144714",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
-      },
-      {
-        "id": "CVE-2026-144716",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-107364",
@@ -22092,6 +22092,14 @@
         "title": "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
       },
       {
+        "id": "CVE-2026-137717",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
         "id": "CVE-2026-71199",
         "pkg": "libkrb5support0",
         "installedVersion": "1.20.1-2+deb12u5",
@@ -22148,6 +22156,46 @@
         "title": "krb5: MIT krb5 GSS-RPC client memory leak on XID mismatch retries"
       },
       {
+        "id": "CVE-2026-131917",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-2+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
+      },
+      {
         "id": "CVE-2018-5709",
         "pkg": "libkrb5support0",
         "installedVersion": "1.20.1-2+deb12u5",
@@ -22180,60 +22228,12 @@
         "title": "krb5: krb5: integer underflow in berval2tl_data() leads to heap out-of-bounds read"
       },
       {
-        "id": "CVE-2026-131917",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
-      },
-      {
-        "id": "CVE-2026-131918",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
-      },
-      {
-        "id": "CVE-2026-137717",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
-      },
-      {
-        "id": "CVE-2026-138338",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
         "id": "CVE-2026-144713",
         "pkg": "libkrb5support0",
         "installedVersion": "1.20.1-2+deb12u5",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
-        "id": "CVE-2026-144714",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
-      },
-      {
-        "id": "CVE-2026-144716",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.20.1-2+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2025-29070",
@@ -23780,6 +23780,14 @@
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
       },
       {
+        "id": "CVE-2026-152923",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite through 3.55.0 contains a use-after-free vulnerability in the F ..."
+      },
+      {
         "id": "CVE-2026-84782",
         "pkg": "libssl3",
         "installedVersion": "3.0.22-1~deb12u1",
@@ -24556,22 +24564,6 @@
         "title": "GNOME libxml2 2.9.10 through 2.15.4 contains a use-after-free vulnerab ..."
       },
       {
-        "id": "CVE-2026-137073",
-        "pkg": "libxml2",
-        "installedVersion": "2.9.14+dfsg-1.3~deb12u6",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "GNOME libxml2 through 2.15.4 contains a double free vulnerability in x ..."
-      },
-      {
-        "id": "CVE-2026-137074",
-        "pkg": "libxml2",
-        "installedVersion": "2.9.14+dfsg-1.3~deb12u6",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "GNOME libxml2 2.12.6 through 2.15.4 contains a NULL pointer dereferenc ..."
-      },
-      {
         "id": "CVE-2026-137075",
         "pkg": "libxml2",
         "installedVersion": "2.9.14+dfsg-1.3~deb12u6",
@@ -24602,6 +24594,22 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "libxml2: libxml2: Arbitrary code execution in xmlcatalog utility via buffer overflow"
+      },
+      {
+        "id": "CVE-2026-137073",
+        "pkg": "libxml2",
+        "installedVersion": "2.9.14+dfsg-1.3~deb12u6",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "GNOME libxml2 through 2.15.4 contains a double free vulnerability in x ..."
+      },
+      {
+        "id": "CVE-2026-137074",
+        "pkg": "libxml2",
+        "installedVersion": "2.9.14+dfsg-1.3~deb12u6",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "GNOME libxml2 2.12.6 through 2.15.4 contains a NULL pointer dereferenc ..."
       },
       {
         "id": "CVE-2026-4367",
@@ -27026,6 +27034,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
+      },
+      {
+        "id": "CVE-2026-152923",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite through 3.55.0 contains a use-after-free vulnerability in the F ..."
       },
       {
         "id": "CVE-2026-150135",
@@ -29481,6 +29497,14 @@
         "title": "A Content-Disposition header containing a small field and/or file name ..."
       },
       {
+        "id": "CVE-2026-97050",
+        "pkg": "stdlib",
+        "installedVersion": "v1.27.3",
+        "fixedVersion": "1.27.5",
+        "severity": "HIGH",
+        "title": "When using the ReportErrorsWithLegacySemantics(true) option (always se ..."
+      },
+      {
         "id": "CVE-2026-97053",
         "pkg": "stdlib",
         "installedVersion": "v1.27.3",
@@ -29495,14 +29519,6 @@
         "fixedVersion": "1.26.11, 1.27.4",
         "severity": "MEDIUM",
         "title": "net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests"
-      },
-      {
-        "id": "CVE-2026-97050",
-        "pkg": "stdlib",
-        "installedVersion": "v1.27.3",
-        "fixedVersion": "1.27.5",
-        "severity": "UNKNOWN",
-        "title": "When using the ReportErrorsWithLegacySemantics(true) option (always se ..."
       }
     ]
   }

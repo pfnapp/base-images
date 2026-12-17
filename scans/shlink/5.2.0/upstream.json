@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-16T12:11:01.050Z",
+  "scannedAt": "2026-12-17T07:00:35.262Z",
   "system": {
-    "total": 17,
+    "total": 18,
     "cves": [
       {
         "id": "CVE-2026-140044",
@@ -20,36 +20,52 @@
         "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
       },
       {
+        "id": "CVE-2026-137717",
+        "pkg": "krb5-libs",
+        "installedVersion": "1.22.3-r0",
+        "fixedVersion": "1.22.4-r0",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
         "id": "CVE-2026-131917",
         "pkg": "krb5-libs",
         "installedVersion": "1.22.3-r0",
         "fixedVersion": "1.22.4-r0",
-        "severity": "UNKNOWN",
-        "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong d ..."
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
       },
       {
         "id": "CVE-2026-131918",
         "pkg": "krb5-libs",
         "installedVersion": "1.22.3-r0",
         "fixedVersion": "1.22.4-r0",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS auth ..."
-      },
-      {
-        "id": "CVE-2026-137717",
-        "pkg": "krb5-libs",
-        "installedVersion": "1.22.3-r0",
-        "fixedVersion": "1.22.4-r0",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an una ..."
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
       },
       {
         "id": "CVE-2026-138338",
         "pkg": "krb5-libs",
         "installedVersion": "1.22.3-r0",
         "fixedVersion": "1.22.4-r0",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "krb5-libs",
+        "installedVersion": "1.22.3-r0",
+        "fixedVersion": "1.22.4-r0",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "krb5-libs",
+        "installedVersion": "1.22.3-r0",
+        "fixedVersion": "1.22.4-r0",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
       },
       {
         "id": "CVE-2026-144713",
@@ -58,22 +74,6 @@
         "fixedVersion": "1.22.4-r0",
         "severity": "UNKNOWN",
         "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
-      },
-      {
-        "id": "CVE-2026-144714",
-        "pkg": "krb5-libs",
-        "installedVersion": "1.22.3-r0",
-        "fixedVersion": "1.22.4-r0",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker  ..."
-      },
-      {
-        "id": "CVE-2026-144716",
-        "pkg": "krb5-libs",
-        "installedVersion": "1.22.3-r0",
-        "fixedVersion": "1.22.4-r0",
-        "severity": "UNKNOWN",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-11979",
@@ -132,6 +132,14 @@
         "title": "libxml2: libxml2: Denial of Service due to NULL pointer dereference in xmlRegNewParserCtxt"
       },
       {
+        "id": "CVE-2026-119586",
+        "pkg": "sqlite-libs",
+        "installedVersion": "3.54.1-r0",
+        "fixedVersion": "3.54.1-r1",
+        "severity": "HIGH",
+        "title": "sqlite: sqlite: Arbitrary command execution via .recover command"
+      },
+      {
         "id": "CVE-2026-140044",
         "pkg": "ssl_client",
         "installedVersion": "1.37.0-r31",
@@ -142,7 +150,160 @@
     ]
   },
   "app": {
-    "total": 0,
-    "cves": []
+    "total": 19,
+    "cves": [
+      {
+        "id": "CVE-2026-149635",
+        "pkg": "symfony/cache",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "6.3.0, 6.4.0, 7.4.0, 7.4.27, 5.2.0, 6.4.53, 7.1.0, 8.1.0, 8.1.15, 8.2.2, 5.0.0, 6.2.0, 7.3.0, 5.1.0, 6.1.0, 7.2.0, 5.3.0, 5.4.0, 5.4.59",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149635: RedisAdapter Connects Without TLS to the Master Returned by Redis Sentinel, Sending the Password in Clear"
+      },
+      {
+        "id": "CVE-2026-149637",
+        "pkg": "symfony/cache",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "6.3.0, 6.4.53, 7.3.0, 7.4.0, 5.3.0, 5.4.0, 5.4.59, 7.4.27, 6.4.0, 7.2.0, 8.1.15, 8.2.2, 5.0.0, 5.1.0, 6.2.0, 7.1.0, 8.1.0, 5.2.0, 6.1.0",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149637: RedisAdapter Connects Without TLS to Redis Cluster Nodes, Sending the Password in Clear"
+      },
+      {
+        "id": "CVE-2026-149624",
+        "pkg": "symfony/http-client",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "6.4.53, 4.0.0, 5.0.0, 5.2.0, 5.3.0, 5.4.0, 6.1.0, 7.3.0, 6.2.0, 8.1.15, 8.2.2, 6.4.0, 7.1.0, 5.4.59, 6.3.0, 7.4.27, 8.1.0, 3.0.0, 5.1.0, 7.2.0, 7.4.0",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149624: AmpHttpClient Checks the Pinned Public Key on the First Connection Only, Accepting Any Key on Retries and Redirects"
+      },
+      {
+        "id": "CVE-2026-149625",
+        "pkg": "symfony/http-client",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "7.4.0, 8.1.0, 8.1.15, 8.2.2, 5.1.0, 5.4.0, 4.0.0, 5.2.0, 6.4.53, 7.2.0, 7.1.0, 3.0.0, 5.3.0, 5.4.59, 6.1.0, 6.2.0, 6.4.0, 7.4.27, 5.0.0, 6.3.0, 7.3.0",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149625: CachingHttpClient Makes the Client It Decorates Ignore Its Own Default Options, Like Certificate Pinning or a Proxy"
+      },
+      {
+        "id": "CVE-2026-149626",
+        "pkg": "symfony/http-client",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "4.0.0, 5.1.0, 5.2.0, 6.1.0, 6.3.0, 6.4.0, 6.4.53, 7.4.0, 5.0.0, 5.4.0, 5.4.59, 8.1.0, 8.2.2, 3.0.0, 5.3.0, 6.2.0, 7.4.27, 8.1.15, 7.1.0, 7.2.0, 7.3.0",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149626: Percent-Encoded Hosts Let NoPrivateNetworkHttpClient Connect to Internal Hosts, Allowing Port Enumeration: Incomplete Fix for CVE-2024-50342"
+      },
+      {
+        "id": "CVE-2026-149634",
+        "pkg": "symfony/http-client",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "6.2.0, 7.1.0, 8.2.2, 4.0.0, 6.4.0, 7.3.0, 7.4.0, 7.4.27, 8.1.0, 3.0.0, 6.3.0, 6.4.53, 7.2.0, 8.1.15, 5.0.0, 5.1.0, 5.4.0, 6.1.0, 5.2.0, 5.3.0, 5.4.59",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149634: NativeHttpClient Can Send the Credentials of Its Proxy to HTTPS Servers"
+      },
+      {
+        "id": "CVE-2026-149651",
+        "pkg": "symfony/http-client",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "6.4.0, 7.1.0, 7.2.0, 7.4.0, 7.4.27, 8.1.15, 6.4.53, 7.3.0, 8.1.0, 8.2.2",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149651: Redirects Followed by NoPrivateNetworkHttpClient Can Read the Template Vars of the Client It Decorates"
+      },
+      {
+        "id": "CVE-2026-149652",
+        "pkg": "symfony/http-client",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "6.4.0, 6.4.53, 7.2.0, 7.3.0, 7.4.0, 7.4.27, 8.1.0, 8.1.15, 7.1.0, 8.2.2",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149652: HttpClient Can Smuggle a Request When a Multipart Body Forwards a Downloaded Response"
+      },
+      {
+        "id": "CVE-2026-151737",
+        "pkg": "symfony/http-client",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "8.1.15, 8.2.2, 7.3.0, 7.4.0, 7.4.27, 8.1.0",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-151737: Psr18Client, HttplugClient and GuzzleHttpHandler Can Smuggle a Request When a Request Body Forwards a Downloaded Response"
+      },
+      {
+        "id": "CVE-2026-151740",
+        "pkg": "symfony/http-client",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "8.1.15, 8.2.2",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-151740: GuzzleHttpHandler Sends the Default Credentials of Its Client to Other Origins on Long Redirect Chains"
+      },
+      {
+        "id": "CVE-2026-151741",
+        "pkg": "symfony/http-client",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "8.1.15, 8.2.2",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-151741: GuzzleHttpHandler Drops CURLOPT_PINNEDPUBLICKEY, Sending Requests Without Checking the Pinned Public Key"
+      },
+      {
+        "id": "CVE-2026-149601",
+        "pkg": "symfony/http-foundation",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "7.2.0, 7.4.0, 7.3.0, 5.2.0, 6.3.0, 8.1.15, 8.2.2, 4.0.0, 5.1.0, 5.3.0, 5.4.59, 6.2.0, 6.4.53, 7.4.27, 8.1.0, 3.0.0, 5.0.0, 5.4.0, 6.1.0, 6.4.0, 7.1.0",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149601: Session Handlers That Don't Lock Let a Concurrent Request Recreate a Session Destroyed by a Logout"
+      },
+      {
+        "id": "CVE-2026-149602",
+        "pkg": "symfony/http-foundation",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "6.1.0, 6.4.0, 7.4.0, 7.4.27, 5.0.0, 5.2.0, 5.1.0, 5.3.0, 6.2.0, 7.3.0, 8.2.2, 5.4.59, 6.3.0, 6.4.53, 7.1.0, 7.2.0, 8.1.0, 8.1.15, 5.4.0",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149602: Malformed or Long Values in a Trusted Forwarded Header Let Clients Choose Their IP"
+      },
+      {
+        "id": "CVE-2026-149603",
+        "pkg": "symfony/http-foundation",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "5.1.0, 5.4.0, 7.3.0, 7.4.27, 7.4.0, 8.2.2, 5.3.0, 6.3.0, 7.1.0, 8.1.0, 8.1.15, 4.0.0, 5.2.0, 5.4.59, 6.1.0, 6.2.0, 6.4.0, 6.4.53, 7.2.0, 3.0.0, 5.0.0",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149603: Crafted Multipart Requests Make FileBag Create Uploaded Files That Point to Any Server File"
+      },
+      {
+        "id": "CVE-2026-149622",
+        "pkg": "symfony/http-foundation",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "3.0.0, 5.2.0, 5.4.59, 6.1.0, 6.4.53, 7.1.0, 7.4.27, 8.1.0, 4.0.0, 6.4.0, 7.2.0, 5.0.0, 5.3.0, 8.2.2, 5.1.0, 5.4.0, 6.2.0, 6.3.0, 7.3.0, 7.4.0, 8.1.15",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149622: Trusted Forwarded Headers Sent on Several Lines Let Clients Choose Their IP"
+      },
+      {
+        "id": "CVE-2026-149628",
+        "pkg": "symfony/http-foundation",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "7.2.0, 7.3.0, 7.4.0, 8.1.15, 7.1.0, 7.4.27, 8.1.0, 8.2.2, 6.4.53",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-149628: Parameter Names That PHP Reads Differently Let Clients Change URIs Signed by UriSigner"
+      },
+      {
+        "id": "CVE-2026-150267",
+        "pkg": "symfony/http-foundation",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "5.2.0, 6.4.0, 7.1.0, 7.3.0, 7.4.27, 7.2.0, 8.1.0, 5.3.0, 5.4.0, 5.4.59, 6.1.0, 6.2.0, 7.4.0, 8.1.15, 8.2.2, 6.3.0, 6.4.53",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-150267: Sessions Encrypted with SodiumMarshaller Are Stored in Plaintext When PHP Only Updates Their Timestamp"
+      },
+      {
+        "id": "CVE-2026-151222",
+        "pkg": "symfony/http-foundation",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "7.3.0, 8.2.2, 5.3.0, 7.4.0, 8.1.0, 8.1.15, 5.4.0, 6.1.0, 7.2.0, 5.4.59, 6.2.0, 6.4.0, 7.4.27, 6.3.0, 6.4.53, 7.1.0",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-151222: Query Strings That PHP and Request::getUri() Read Differently Let Clients Poison the HttpCache Entry of Another URL"
+      },
+      {
+        "id": "CVE-2026-151726",
+        "pkg": "symfony/http-foundation",
+        "installedVersion": "v8.2.1",
+        "fixedVersion": "5.2.0, 5.3.0, 6.3.0, 6.4.53, 7.4.0, 7.4.27, 8.2.2, 4.0.0, 6.1.0, 6.2.0, 7.3.0, 8.1.15, 5.4.0, 6.4.0, 7.1.0, 7.2.0, 8.1.0, 5.0.0, 5.1.0, 5.4.59",
+        "severity": "UNKNOWN",
+        "title": "CVE-2026-151726: PdoSessionHandler Drops the TLS Options of PostgreSQL URLs, Sending the Password in Clear to an Attacker on the Network Path"
+      }
+    ]
   }
 }
