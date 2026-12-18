@@ -1,16 +1,8 @@
 {
-  "scannedAt": "2026-12-17T06:59:40.401Z",
+  "scannedAt": "2026-12-18T06:18:49.459Z",
   "system": {
-    "total": 886,
+    "total": 688,
     "cves": [
-      {
-        "id": "CVE-2026-109518",
-        "pkg": "apt",
-        "installedVersion": "2.8.3",
-        "fixedVersion": "2.8.4ubuntu0.1",
-        "severity": "HIGH",
-        "title": "apt: apt: Remote code execution via hard link reuse during package download retries"
-      },
       {
         "id": "CVE-2026-111951",
         "pkg": "curl",
@@ -18,14 +10,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "curl: curl -OJ truncate without filename"
-      },
-      {
-        "id": "CVE-2026-124334",
-        "pkg": "curl",
-        "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "curl: SCP upload failure ignored"
       },
       {
         "id": "CVE-2026-125700",
@@ -60,508 +44,12 @@
         "title": "dash: dash: Heap out-of-bounds write in conv_escape via undersized Unicode escape reservation"
       },
       {
-        "id": "CVE-2026-143951",
-        "pkg": "dbus",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "HIGH",
-        "title": "dbus: dbus: privilege escalation via forged replies in libdbus"
-      },
-      {
-        "id": "CVE-2026-120749",
-        "pkg": "dbus",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus"
-      },
-      {
-        "id": "CVE-2026-128886",
-        "pkg": "dbus",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path"
-      },
-      {
-        "id": "CVE-2026-128987",
-        "pkg": "dbus",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations"
-      },
-      {
-        "id": "CVE-2026-143952",
-        "pkg": "dbus",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus: dbus-daemon denial of service via forged replies"
-      },
-      {
-        "id": "CVE-2026-143951",
-        "pkg": "dbus-bin",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "HIGH",
-        "title": "dbus: dbus: privilege escalation via forged replies in libdbus"
-      },
-      {
-        "id": "CVE-2026-120749",
-        "pkg": "dbus-bin",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus"
-      },
-      {
-        "id": "CVE-2026-128886",
-        "pkg": "dbus-bin",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path"
-      },
-      {
-        "id": "CVE-2026-128987",
-        "pkg": "dbus-bin",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations"
-      },
-      {
-        "id": "CVE-2026-143952",
-        "pkg": "dbus-bin",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus: dbus-daemon denial of service via forged replies"
-      },
-      {
-        "id": "CVE-2026-143951",
-        "pkg": "dbus-daemon",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "HIGH",
-        "title": "dbus: dbus: privilege escalation via forged replies in libdbus"
-      },
-      {
-        "id": "CVE-2026-120749",
-        "pkg": "dbus-daemon",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus"
-      },
-      {
-        "id": "CVE-2026-128886",
-        "pkg": "dbus-daemon",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path"
-      },
-      {
-        "id": "CVE-2026-128987",
-        "pkg": "dbus-daemon",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations"
-      },
-      {
-        "id": "CVE-2026-143952",
-        "pkg": "dbus-daemon",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus: dbus-daemon denial of service via forged replies"
-      },
-      {
-        "id": "CVE-2026-143951",
-        "pkg": "dbus-session-bus-common",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "HIGH",
-        "title": "dbus: dbus: privilege escalation via forged replies in libdbus"
-      },
-      {
-        "id": "CVE-2026-120749",
-        "pkg": "dbus-session-bus-common",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus"
-      },
-      {
-        "id": "CVE-2026-128886",
-        "pkg": "dbus-session-bus-common",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path"
-      },
-      {
-        "id": "CVE-2026-128987",
-        "pkg": "dbus-session-bus-common",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations"
-      },
-      {
-        "id": "CVE-2026-143952",
-        "pkg": "dbus-session-bus-common",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus: dbus-daemon denial of service via forged replies"
-      },
-      {
-        "id": "CVE-2026-143951",
-        "pkg": "dbus-system-bus-common",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "HIGH",
-        "title": "dbus: dbus: privilege escalation via forged replies in libdbus"
-      },
-      {
-        "id": "CVE-2026-120749",
-        "pkg": "dbus-system-bus-common",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus"
-      },
-      {
-        "id": "CVE-2026-128886",
-        "pkg": "dbus-system-bus-common",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path"
-      },
-      {
-        "id": "CVE-2026-128987",
-        "pkg": "dbus-system-bus-common",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations"
-      },
-      {
-        "id": "CVE-2026-143952",
-        "pkg": "dbus-system-bus-common",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus: dbus-daemon denial of service via forged replies"
-      },
-      {
-        "id": "CVE-2026-143951",
-        "pkg": "dbus-user-session",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "HIGH",
-        "title": "dbus: dbus: privilege escalation via forged replies in libdbus"
-      },
-      {
-        "id": "CVE-2026-120749",
-        "pkg": "dbus-user-session",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus"
-      },
-      {
-        "id": "CVE-2026-128886",
-        "pkg": "dbus-user-session",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path"
-      },
-      {
-        "id": "CVE-2026-128987",
-        "pkg": "dbus-user-session",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations"
-      },
-      {
-        "id": "CVE-2026-143952",
-        "pkg": "dbus-user-session",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus: dbus-daemon denial of service via forged replies"
-      },
-      {
         "id": "CVE-2026-91094",
         "pkg": "dpkg",
         "installedVersion": "1.22.6ubuntu6.6",
         "fixedVersion": "1.22.6ubuntu6.7",
         "severity": "MEDIUM",
         "title": "dpkg: dpkg: Arbitrary file modification or deletion via symlink traversal in quilt packages"
-      },
-      {
-        "id": "CVE-2025-15269",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via Use-After-Free in SFD file parsing"
-      },
-      {
-        "id": "CVE-2025-15270",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via malicious SFD file parsing"
-      },
-      {
-        "id": "CVE-2025-15271",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD file parsing vulnerability"
-      },
-      {
-        "id": "CVE-2025-15272",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD File Parsing"
-      },
-      {
-        "id": "CVE-2025-15273",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via PFB File Parsing Stack-based Buffer Overflow"
-      },
-      {
-        "id": "CVE-2025-15274",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD File Parsing Heap-based Buffer Overflow"
-      },
-      {
-        "id": "CVE-2025-15275",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Arbitrary code execution via SFD file parsing buffer overflow"
-      },
-      {
-        "id": "CVE-2025-15276",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD File Parsing Deserialization of Untrusted Data"
-      },
-      {
-        "id": "CVE-2025-15277",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via malicious SGI file parsing"
-      },
-      {
-        "id": "CVE-2025-15278",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Arbitrary Code Execution via XBM file parsing integer overflow"
-      },
-      {
-        "id": "CVE-2025-15280",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD File Parsing Use-After-Free Vulnerability"
-      },
-      {
-        "id": "CVE-2017-11570",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Buffer over-read in umodenc function"
-      },
-      {
-        "id": "CVE-2017-11573",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Buffer over-read in ValidatePostScriptFontName function"
-      },
-      {
-        "id": "CVE-2017-17521",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Command injetion in help function uiutil.c"
-      },
-      {
-        "id": "CVE-2025-50949",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Fontforge memory leak"
-      },
-      {
-        "id": "CVE-2025-50951",
-        "pkg": "fontforge",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Fontforge memory leak"
-      },
-      {
-        "id": "CVE-2025-15269",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via Use-After-Free in SFD file parsing"
-      },
-      {
-        "id": "CVE-2025-15270",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via malicious SFD file parsing"
-      },
-      {
-        "id": "CVE-2025-15271",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD file parsing vulnerability"
-      },
-      {
-        "id": "CVE-2025-15272",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD File Parsing"
-      },
-      {
-        "id": "CVE-2025-15273",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via PFB File Parsing Stack-based Buffer Overflow"
-      },
-      {
-        "id": "CVE-2025-15274",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD File Parsing Heap-based Buffer Overflow"
-      },
-      {
-        "id": "CVE-2025-15275",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Arbitrary code execution via SFD file parsing buffer overflow"
-      },
-      {
-        "id": "CVE-2025-15276",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD File Parsing Deserialization of Untrusted Data"
-      },
-      {
-        "id": "CVE-2025-15277",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via malicious SGI file parsing"
-      },
-      {
-        "id": "CVE-2025-15278",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Arbitrary Code Execution via XBM file parsing integer overflow"
-      },
-      {
-        "id": "CVE-2025-15280",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD File Parsing Use-After-Free Vulnerability"
-      },
-      {
-        "id": "CVE-2017-11570",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Buffer over-read in umodenc function"
-      },
-      {
-        "id": "CVE-2017-11573",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Buffer over-read in ValidatePostScriptFontName function"
-      },
-      {
-        "id": "CVE-2017-17521",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Command injetion in help function uiutil.c"
-      },
-      {
-        "id": "CVE-2025-50949",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Fontforge memory leak"
-      },
-      {
-        "id": "CVE-2025-50951",
-        "pkg": "fontforge-common",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Fontforge memory leak"
       },
       {
         "id": "CVE-2026-102010",
@@ -613,35 +101,11 @@
       },
       {
         "id": "CVE-2026-105712",
-        "pkg": "gpg",
-        "installedVersion": "2.4.4-2ubuntu17.6",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "gnupg2: gnupg: Arbitrary file overwrite via symlink traversal in gpgtar"
-      },
-      {
-        "id": "CVE-2026-105712",
-        "pkg": "gpgconf",
-        "installedVersion": "2.4.4-2ubuntu17.6",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "gnupg2: gnupg: Arbitrary file overwrite via symlink traversal in gpgtar"
-      },
-      {
-        "id": "CVE-2026-105712",
         "pkg": "gpgv",
         "installedVersion": "2.4.4-2ubuntu17.6",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "gnupg2: gnupg: Arbitrary file overwrite via symlink traversal in gpgtar"
-      },
-      {
-        "id": "CVE-2026-109518",
-        "pkg": "libapt-pkg6.0t64",
-        "installedVersion": "2.8.3",
-        "fixedVersion": "2.8.4ubuntu0.1",
-        "severity": "HIGH",
-        "title": "apt: apt: Remote code execution via hard link reuse during package download retries"
       },
       {
         "id": "CVE-2026-17591",
@@ -650,198 +114,6 @@
         "fixedVersion": "3.7.2-2ubuntu0.10",
         "severity": "MEDIUM",
         "title": "libarchive: libarchive: use-after-free via aliased Mac metadata copy"
-      },
-      {
-        "id": "CVE-2026-90781",
-        "pkg": "libasound2-data",
-        "installedVersion": "1.2.11-1ubuntu0.3",
-        "fixedVersion": "1.2.11-1ubuntu0.5",
-        "severity": "MEDIUM",
-        "title": "alsa-lib: alsa-lib: Denial of Service via off-by-one stack buffer overflow"
-      },
-      {
-        "id": "CVE-2026-96674",
-        "pkg": "libasound2-data",
-        "installedVersion": "1.2.11-1ubuntu0.3",
-        "fixedVersion": "1.2.11-1ubuntu0.5",
-        "severity": "MEDIUM",
-        "title": "alsa-lib: alsa-lib: Integer Overflow via Crafted Topology Files"
-      },
-      {
-        "id": "CVE-2026-96675",
-        "pkg": "libasound2-data",
-        "installedVersion": "1.2.11-1ubuntu0.3",
-        "fixedVersion": "1.2.11-1ubuntu0.6",
-        "severity": "MEDIUM",
-        "title": "alsa-lib: alsa-lib: Denial of Service via malicious ALSA configuration file"
-      },
-      {
-        "id": "CVE-2026-90781",
-        "pkg": "libasound2t64",
-        "installedVersion": "1.2.11-1ubuntu0.3",
-        "fixedVersion": "1.2.11-1ubuntu0.5",
-        "severity": "MEDIUM",
-        "title": "alsa-lib: alsa-lib: Denial of Service via off-by-one stack buffer overflow"
-      },
-      {
-        "id": "CVE-2026-96674",
-        "pkg": "libasound2t64",
-        "installedVersion": "1.2.11-1ubuntu0.3",
-        "fixedVersion": "1.2.11-1ubuntu0.5",
-        "severity": "MEDIUM",
-        "title": "alsa-lib: alsa-lib: Integer Overflow via Crafted Topology Files"
-      },
-      {
-        "id": "CVE-2026-96675",
-        "pkg": "libasound2t64",
-        "installedVersion": "1.2.11-1ubuntu0.3",
-        "fixedVersion": "1.2.11-1ubuntu0.6",
-        "severity": "MEDIUM",
-        "title": "alsa-lib: alsa-lib: Denial of Service via malicious ALSA configuration file"
-      },
-      {
-        "id": "CVE-2025-59529",
-        "pkg": "libavahi-client3",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "avahi: simple clients denial-of-service"
-      },
-      {
-        "id": "CVE-2026-145353",
-        "pkg": "libavahi-client3",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "avahi: Avahi: Denial of Service via unverified D-Bus signals"
-      },
-      {
-        "id": "CVE-2026-145354",
-        "pkg": "libavahi-client3",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "avahi: Avahi: Denial of Service via uncontrolled resource allocation"
-      },
-      {
-        "id": "CVE-2026-59987",
-        "pkg": "libavahi-client3",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "0.8-13ubuntu6.3",
-        "severity": "MEDIUM",
-        "title": "avahi: Avahi: Denial of Service via crafted domain name over D-Bus"
-      },
-      {
-        "id": "CVE-2024-52615",
-        "pkg": "libavahi-client3",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "avahi: Avahi Wide-Area DNS Uses Constant Source Port"
-      },
-      {
-        "id": "CVE-2024-52616",
-        "pkg": "libavahi-client3",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "0.8-13ubuntu6.3",
-        "severity": "LOW",
-        "title": "avahi: Avahi Wide-Area DNS Predictable Transaction IDs"
-      },
-      {
-        "id": "CVE-2025-59529",
-        "pkg": "libavahi-common-data",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "avahi: simple clients denial-of-service"
-      },
-      {
-        "id": "CVE-2026-145353",
-        "pkg": "libavahi-common-data",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "avahi: Avahi: Denial of Service via unverified D-Bus signals"
-      },
-      {
-        "id": "CVE-2026-145354",
-        "pkg": "libavahi-common-data",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "avahi: Avahi: Denial of Service via uncontrolled resource allocation"
-      },
-      {
-        "id": "CVE-2026-59987",
-        "pkg": "libavahi-common-data",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "0.8-13ubuntu6.3",
-        "severity": "MEDIUM",
-        "title": "avahi: Avahi: Denial of Service via crafted domain name over D-Bus"
-      },
-      {
-        "id": "CVE-2024-52615",
-        "pkg": "libavahi-common-data",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "avahi: Avahi Wide-Area DNS Uses Constant Source Port"
-      },
-      {
-        "id": "CVE-2024-52616",
-        "pkg": "libavahi-common-data",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "0.8-13ubuntu6.3",
-        "severity": "LOW",
-        "title": "avahi: Avahi Wide-Area DNS Predictable Transaction IDs"
-      },
-      {
-        "id": "CVE-2025-59529",
-        "pkg": "libavahi-common3",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "avahi: simple clients denial-of-service"
-      },
-      {
-        "id": "CVE-2026-145353",
-        "pkg": "libavahi-common3",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "avahi: Avahi: Denial of Service via unverified D-Bus signals"
-      },
-      {
-        "id": "CVE-2026-145354",
-        "pkg": "libavahi-common3",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "avahi: Avahi: Denial of Service via uncontrolled resource allocation"
-      },
-      {
-        "id": "CVE-2026-59987",
-        "pkg": "libavahi-common3",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "0.8-13ubuntu6.3",
-        "severity": "MEDIUM",
-        "title": "avahi: Avahi: Denial of Service via crafted domain name over D-Bus"
-      },
-      {
-        "id": "CVE-2024-52615",
-        "pkg": "libavahi-common3",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "avahi: Avahi Wide-Area DNS Uses Constant Source Port"
-      },
-      {
-        "id": "CVE-2024-52616",
-        "pkg": "libavahi-common3",
-        "installedVersion": "0.8-13ubuntu6.2",
-        "fixedVersion": "0.8-13ubuntu6.3",
-        "severity": "LOW",
-        "title": "avahi: Avahi Wide-Area DNS Predictable Transaction IDs"
       },
       {
         "id": "CVE-2023-49501",
@@ -2324,33 +1596,9 @@
         "title": "libbluray: libbluray: Denial of Service via uncontrolled memory allocation in clpi_parse"
       },
       {
-        "id": "CVE-2026-136911",
-        "pkg": "libboost-iostreams1.83.0",
-        "installedVersion": "1.83.0-2.1ubuntu3.2",
-        "fixedVersion": "1.83.0-2.1ubuntu3.3",
-        "severity": "MEDIUM",
-        "title": "Boost.JSON 1.75.0 through 1.92.0 contains a denial of service vul ..."
-      },
-      {
-        "id": "CVE-2026-136911",
-        "pkg": "libboost-locale1.83.0",
-        "installedVersion": "1.83.0-2.1ubuntu3.2",
-        "fixedVersion": "1.83.0-2.1ubuntu3.3",
-        "severity": "MEDIUM",
-        "title": "Boost.JSON 1.75.0 through 1.92.0 contains a denial of service vul ..."
-      },
-      {
-        "id": "CVE-2026-136911",
-        "pkg": "libboost-thread1.83.0",
-        "installedVersion": "1.83.0-2.1ubuntu3.2",
-        "fixedVersion": "1.83.0-2.1ubuntu3.3",
-        "severity": "MEDIUM",
-        "title": "Boost.JSON 1.75.0 through 1.92.0 contains a denial of service vul ..."
-      },
-      {
         "id": "CVE-2026-136270",
         "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "HIGH",
         "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
@@ -2358,7 +1606,7 @@
       {
         "id": "CVE-2026-100290",
         "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via memory allocation failure during regular expression processing"
@@ -2366,7 +1614,7 @@
       {
         "id": "CVE-2026-115819",
         "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions"
@@ -2374,7 +1622,7 @@
       {
         "id": "CVE-2026-121757",
         "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion"
@@ -2382,7 +1630,7 @@
       {
         "id": "CVE-2026-121758",
         "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
@@ -2390,7 +1638,7 @@
       {
         "id": "CVE-2026-124024",
         "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via buffer over-read during character conversion"
@@ -2398,7 +1646,7 @@
       {
         "id": "CVE-2026-126765",
         "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via double free in glob functions"
@@ -2406,63 +1654,15 @@
       {
         "id": "CVE-2026-145112",
         "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ..."
       },
       {
-        "id": "CVE-2026-18374",
-        "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Heap buffer overflow via attacker-controlled fopen mode string"
-      },
-      {
-        "id": "CVE-2026-84243",
-        "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Arbitrary code execution via directory traversal in LANGUAGE environment variable"
-      },
-      {
-        "id": "CVE-2026-8674",
-        "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc DNS stub resolver: Denial of Service via long search domain in configuration"
-      },
-      {
-        "id": "CVE-2026-86805",
-        "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Privilege escalation and arbitrary code execution via TOCTOU race condition in dynamic loader"
-      },
-      {
-        "id": "CVE-2026-95818",
-        "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Local attacker can cause denial of service and information disclosure via stack-based buffer overflow."
-      },
-      {
-        "id": "CVE-2026-97399",
-        "pkg": "libc-bin",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Denial of Service via out-of-bounds read in strncasecmp"
-      },
-      {
         "id": "CVE-2026-136270",
         "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "HIGH",
         "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
@@ -2470,7 +1670,7 @@
       {
         "id": "CVE-2026-100290",
         "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via memory allocation failure during regular expression processing"
@@ -2478,7 +1678,7 @@
       {
         "id": "CVE-2026-115819",
         "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions"
@@ -2486,7 +1686,7 @@
       {
         "id": "CVE-2026-121757",
         "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion"
@@ -2494,7 +1694,7 @@
       {
         "id": "CVE-2026-121758",
         "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
@@ -2502,7 +1702,7 @@
       {
         "id": "CVE-2026-124024",
         "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via buffer over-read during character conversion"
@@ -2510,7 +1710,7 @@
       {
         "id": "CVE-2026-126765",
         "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via double free in glob functions"
@@ -2518,58 +1718,10 @@
       {
         "id": "CVE-2026-145112",
         "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ..."
-      },
-      {
-        "id": "CVE-2026-18374",
-        "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Heap buffer overflow via attacker-controlled fopen mode string"
-      },
-      {
-        "id": "CVE-2026-84243",
-        "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Arbitrary code execution via directory traversal in LANGUAGE environment variable"
-      },
-      {
-        "id": "CVE-2026-8674",
-        "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc DNS stub resolver: Denial of Service via long search domain in configuration"
-      },
-      {
-        "id": "CVE-2026-86805",
-        "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Privilege escalation and arbitrary code execution via TOCTOU race condition in dynamic loader"
-      },
-      {
-        "id": "CVE-2026-95818",
-        "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Local attacker can cause denial of service and information disclosure via stack-based buffer overflow."
-      },
-      {
-        "id": "CVE-2026-97399",
-        "pkg": "libc6",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Denial of Service via out-of-bounds read in strncasecmp"
       },
       {
         "id": "CVE-2017-7475",
@@ -2660,108 +1812,12 @@
         "title": "cJSON: cJSON: Data destruction due to non-atomic JSON Patch application"
       },
       {
-        "id": "CVE-2026-105326",
-        "pkg": "libcups2t64",
-        "installedVersion": "2.4.7-1.2ubuntu7.14",
-        "fixedVersion": "2.4.7-1.2ubuntu7.16",
-        "severity": "MEDIUM",
-        "title": "cups: cups: argument injection in mailto notifier via notify-recipient-uri"
-      },
-      {
-        "id": "CVE-2026-107655",
-        "pkg": "libcups2t64",
-        "installedVersion": "2.4.7-1.2ubuntu7.14",
-        "fixedVersion": "2.4.7-1.2ubuntu7.16",
-        "severity": "MEDIUM",
-        "title": "cups: NULL pointer dereference via embedded job ticket comments allows remote denial of service"
-      },
-      {
-        "id": "CVE-2026-107885",
-        "pkg": "libcups2t64",
-        "installedVersion": "2.4.7-1.2ubuntu7.14",
-        "fixedVersion": "2.4.7-1.2ubuntu7.16",
-        "severity": "MEDIUM",
-        "title": "cups: cups: Denial of Service via improper job submission timeout handling"
-      },
-      {
-        "id": "CVE-2026-107886",
-        "pkg": "libcups2t64",
-        "installedVersion": "2.4.7-1.2ubuntu7.14",
-        "fixedVersion": "2.4.7-1.2ubuntu7.16",
-        "severity": "MEDIUM",
-        "title": "cups: cups: Denial of Service via double-free in printer class management"
-      },
-      {
-        "id": "CVE-2026-107888",
-        "pkg": "libcups2t64",
-        "installedVersion": "2.4.7-1.2ubuntu7.14",
-        "fixedVersion": "2.4.7-1.2ubuntu7.16",
-        "severity": "MEDIUM",
-        "title": "cups: CUPS: Denial of Service via deleted temporary printer"
-      },
-      {
-        "id": "CVE-2026-107890",
-        "pkg": "libcups2t64",
-        "installedVersion": "2.4.7-1.2ubuntu7.14",
-        "fixedVersion": "2.4.7-1.2ubuntu7.16",
-        "severity": "MEDIUM",
-        "title": "cups: cups: Denial of Service via repeated IPP group tags"
-      },
-      {
-        "id": "CVE-2026-118978",
-        "pkg": "libcups2t64",
-        "installedVersion": "2.4.7-1.2ubuntu7.14",
-        "fixedVersion": "2.4.7-1.2ubuntu7.16",
-        "severity": "MEDIUM",
-        "title": "cups: Denial of service through inadequate timeouts for stalled chunked HTTP requests"
-      },
-      {
-        "id": "CVE-2026-55480",
-        "pkg": "libcups2t64",
-        "installedVersion": "2.4.7-1.2ubuntu7.14",
-        "fixedVersion": "2.4.7-1.2ubuntu7.16",
-        "severity": "MEDIUM",
-        "title": "cups: cups: Arbitrary file overwrite via insecure temporary file handling"
-      },
-      {
-        "id": "CVE-2026-61702",
-        "pkg": "libcups2t64",
-        "installedVersion": "2.4.7-1.2ubuntu7.14",
-        "fixedVersion": "2.4.7-1.2ubuntu7.16",
-        "severity": "MEDIUM",
-        "title": "cups: cups: Information disclosure via path traversal in banner processing"
-      },
-      {
-        "id": "CVE-2026-87875",
-        "pkg": "libcups2t64",
-        "installedVersion": "2.4.7-1.2ubuntu7.14",
-        "fixedVersion": "2.4.7-1.2ubuntu7.16",
-        "severity": "MEDIUM",
-        "title": "cups: OpenPrinting CUPS: Heap out-of-bounds read in cupsUTF32ToUTF8() via missing source-length bound"
-      },
-      {
-        "id": "CVE-2026-87876",
-        "pkg": "libcups2t64",
-        "installedVersion": "2.4.7-1.2ubuntu7.14",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "cups: OpenPrinting CUPS: Remaining case-insensitive username matching in scheduler side paths (CVE-2026-27447 follow-up)"
-      },
-      {
         "id": "CVE-2026-111951",
         "pkg": "libcurl3t64-gnutls",
         "installedVersion": "8.5.0-2ubuntu10.16",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "curl: curl -OJ truncate without filename"
-      },
-      {
-        "id": "CVE-2026-124334",
-        "pkg": "libcurl3t64-gnutls",
-        "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "curl: SCP upload failure ignored"
       },
       {
         "id": "CVE-2026-125700",
@@ -2788,14 +1844,6 @@
         "title": "curl: curl -OJ truncate without filename"
       },
       {
-        "id": "CVE-2026-124334",
-        "pkg": "libcurl4t64",
-        "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "curl: SCP upload failure ignored"
-      },
-      {
         "id": "CVE-2026-125700",
         "pkg": "libcurl4t64",
         "installedVersion": "8.5.0-2ubuntu10.16",
@@ -2810,102 +1858,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "curl: curl: Information disclosure via incorrect .netrc password lookup"
-      },
-      {
-        "id": "CVE-2026-143951",
-        "pkg": "libdbus-1-3",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "HIGH",
-        "title": "dbus: dbus: privilege escalation via forged replies in libdbus"
-      },
-      {
-        "id": "CVE-2026-120749",
-        "pkg": "libdbus-1-3",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus"
-      },
-      {
-        "id": "CVE-2026-128886",
-        "pkg": "libdbus-1-3",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path"
-      },
-      {
-        "id": "CVE-2026-128987",
-        "pkg": "libdbus-1-3",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations"
-      },
-      {
-        "id": "CVE-2026-143952",
-        "pkg": "libdbus-1-3",
-        "installedVersion": "1.14.10-4ubuntu4.1",
-        "fixedVersion": "1.14.10-4ubuntu4.2",
-        "severity": "MEDIUM",
-        "title": "dbus: dbus: dbus-daemon denial of service via forged replies"
-      },
-      {
-        "id": "CVE-2026-19617",
-        "pkg": "libdevmapper1.02.1",
-        "installedVersion": "2:1.02.185-3ubuntu3.2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "libdm: lvm2: libdm: Denial of Service via uncontrolled recursion in config parser"
-      },
-      {
-        "id": "CVE-2025-1352",
-        "pkg": "libdw1t64",
-        "installedVersion": "0.190-1.1ubuntu0.1",
-        "fixedVersion": "0.190-1.1ubuntu0.2",
-        "severity": "LOW",
-        "title": "elfutils: GNU elfutils eu-readelf libdw_alloc.c __libdw_thread_tail memory corruption"
-      },
-      {
-        "id": "CVE-2025-1376",
-        "pkg": "libdw1t64",
-        "installedVersion": "0.190-1.1ubuntu0.1",
-        "fixedVersion": "0.190-1.1ubuntu0.2",
-        "severity": "LOW",
-        "title": "elfutils: GNU elfutils eu-strip elf_strptr.c elf_strptr denial of service"
-      },
-      {
-        "id": "CVE-2025-1352",
-        "pkg": "libelf1t64",
-        "installedVersion": "0.190-1.1ubuntu0.1",
-        "fixedVersion": "0.190-1.1ubuntu0.2",
-        "severity": "LOW",
-        "title": "elfutils: GNU elfutils eu-readelf libdw_alloc.c __libdw_thread_tail memory corruption"
-      },
-      {
-        "id": "CVE-2025-1376",
-        "pkg": "libelf1t64",
-        "installedVersion": "0.190-1.1ubuntu0.1",
-        "fixedVersion": "0.190-1.1ubuntu0.2",
-        "severity": "LOW",
-        "title": "elfutils: GNU elfutils eu-strip elf_strptr.c elf_strptr denial of service"
-      },
-      {
-        "id": "CVE-2026-132998",
-        "pkg": "libeot0",
-        "installedVersion": "0.01-5build3",
-        "fixedVersion": "0.01-5+deb13u1build0.24.04.1",
-        "severity": "MEDIUM",
-        "title": "libeot: libeot: heap buffer overflow in the MTX (MicroType Express) decompressor"
-      },
-      {
-        "id": "CVE-2026-132999",
-        "pkg": "libeot0",
-        "installedVersion": "0.01-5build3",
-        "fixedVersion": "0.01-5+deb13u1build0.24.04.1",
-        "severity": "MEDIUM",
-        "title": "libeot: libeot: use-after-free in parseCTF"
       },
       {
         "id": "CVE-2025-66382",
@@ -2986,134 +1938,6 @@
         "fixedVersion": "2.6.1-2ubuntu0.7",
         "severity": "MEDIUM",
         "title": "expat: Expat: XML Injection via Malformed UTF-16 Input"
-      },
-      {
-        "id": "CVE-2025-15269",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via Use-After-Free in SFD file parsing"
-      },
-      {
-        "id": "CVE-2025-15270",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via malicious SFD file parsing"
-      },
-      {
-        "id": "CVE-2025-15271",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD file parsing vulnerability"
-      },
-      {
-        "id": "CVE-2025-15272",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD File Parsing"
-      },
-      {
-        "id": "CVE-2025-15273",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via PFB File Parsing Stack-based Buffer Overflow"
-      },
-      {
-        "id": "CVE-2025-15274",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD File Parsing Heap-based Buffer Overflow"
-      },
-      {
-        "id": "CVE-2025-15275",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Arbitrary code execution via SFD file parsing buffer overflow"
-      },
-      {
-        "id": "CVE-2025-15276",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD File Parsing Deserialization of Untrusted Data"
-      },
-      {
-        "id": "CVE-2025-15277",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via malicious SGI file parsing"
-      },
-      {
-        "id": "CVE-2025-15278",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Arbitrary Code Execution via XBM file parsing integer overflow"
-      },
-      {
-        "id": "CVE-2025-15280",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "fontforge: FontForge: Remote Code Execution via SFD File Parsing Use-After-Free Vulnerability"
-      },
-      {
-        "id": "CVE-2017-11570",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Buffer over-read in umodenc function"
-      },
-      {
-        "id": "CVE-2017-11573",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Buffer over-read in ValidatePostScriptFontName function"
-      },
-      {
-        "id": "CVE-2017-17521",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Command injetion in help function uiutil.c"
-      },
-      {
-        "id": "CVE-2025-50949",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Fontforge memory leak"
-      },
-      {
-        "id": "CVE-2025-50951",
-        "pkg": "libfontforge4",
-        "installedVersion": "1:20230101~dfsg-1.1build1",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "fontforge: Fontforge memory leak"
       },
       {
         "id": "CVE-2026-102010",
@@ -3238,38 +2062,6 @@
       {
         "id": "CVE-2026-86469",
         "pkg": "libglib2.0-0t64",
-        "installedVersion": "2.80.0-6ubuntu3.10",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "glib2: TOCTOU Symlink Race in `G_FILE_CREATE_REPLACE_DESTINATION` Fallback Path"
-      },
-      {
-        "id": "CVE-2026-139844",
-        "pkg": "libglib2.0-data",
-        "installedVersion": "2.80.0-6ubuntu3.10",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "glib2: glib2: Denial of Service via file descriptor exhaustion in GDBus"
-      },
-      {
-        "id": "CVE-2026-140063",
-        "pkg": "libglib2.0-data",
-        "installedVersion": "2.80.0-6ubuntu3.10",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "glib2: Authenticated DoS via pre-emptive 128MiB read-buffer allocation in GDBusWorker"
-      },
-      {
-        "id": "CVE-2026-140124",
-        "pkg": "libglib2.0-data",
-        "installedVersion": "2.80.0-6ubuntu3.10",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "glib2: Unbounded authentication line read in GDBus client enables memory exhaustion denial of service"
-      },
-      {
-        "id": "CVE-2026-86469",
-        "pkg": "libglib2.0-data",
         "installedVersion": "2.80.0-6ubuntu3.10",
         "fixedVersion": "None",
         "severity": "MEDIUM",
@@ -3410,22 +2202,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "libstdc++: overflow leaves streambuf in inconsistent state on I/O error."
-      },
-      {
-        "id": "CVE-2026-129975",
-        "pkg": "libgpgme11t64",
-        "installedVersion": "1.18.0-4.1ubuntu4",
-        "fixedVersion": "1.18.0-4.1ubuntu4.1",
-        "severity": "MEDIUM",
-        "title": "gpgme: gpgme: double free in read_status() via crafted signature"
-      },
-      {
-        "id": "CVE-2026-129975",
-        "pkg": "libgpgmepp6t64",
-        "installedVersion": "1.18.0-4.1ubuntu4",
-        "fixedVersion": "1.18.0-4.1ubuntu4.1",
-        "severity": "MEDIUM",
-        "title": "gpgme: gpgme: double free in read_status() via crafted signature"
       },
       {
         "id": "CVE-2026-107364",
@@ -3570,86 +2346,6 @@
         "fixedVersion": "1.20.1-6ubuntu2.12",
         "severity": "MEDIUM",
         "title": "krb5: Unauthenticated KDC NULL pointer dereference KDC DoS via crafted PKINIT pre-auth request"
-      },
-      {
-        "id": "CVE-2026-111183",
-        "pkg": "libgstreamer-plugins-base1.0-0",
-        "installedVersion": "1.24.2-1ubuntu0.5",
-        "fixedVersion": "1.24.2-1ubuntu0.6",
-        "severity": "MEDIUM",
-        "title": "gstreamer: GStreamer rtpL16depay Heap-based Buffer Overflow Remote Code Execution Vulnerability"
-      },
-      {
-        "id": "CVE-2026-119842",
-        "pkg": "libgstreamer-plugins-base1.0-0",
-        "installedVersion": "1.24.2-1ubuntu0.5",
-        "fixedVersion": "1.24.2-1ubuntu0.7",
-        "severity": "MEDIUM",
-        "title": "gst-plugins-base: gst-plugins-base: NULL-pointer dereference in mDVDsub subtitle parser via missing closing-brace check"
-      },
-      {
-        "id": "CVE-2026-125040",
-        "pkg": "libgstreamer-plugins-base1.0-0",
-        "installedVersion": "1.24.2-1ubuntu0.5",
-        "fixedVersion": "1.24.2-1ubuntu0.8",
-        "severity": "MEDIUM",
-        "title": "gst-plugins-base: gst-plugins-base: Quadratic regex processing in SRT/WebVTT subtitle parser causes denial of service"
-      },
-      {
-        "id": "CVE-2026-125712",
-        "pkg": "libgstreamer-plugins-base1.0-0",
-        "installedVersion": "1.24.2-1ubuntu0.5",
-        "fixedVersion": "1.24.2-1ubuntu0.8",
-        "severity": "MEDIUM",
-        "title": "gst-plugins-base: gst-plugins-base: Missing bounds checks in RTCP SDES packet parsing"
-      },
-      {
-        "id": "CVE-2026-145195",
-        "pkg": "libgstreamer-plugins-base1.0-0",
-        "installedVersion": "1.24.2-1ubuntu0.5",
-        "fixedVersion": "1.24.2-1ubuntu0.9",
-        "severity": "MEDIUM",
-        "title": "gstreamer1: gstreamer: NULL pointer dereference when parsing RTSP authentication challenges without parameters"
-      },
-      {
-        "id": "CVE-2026-145198",
-        "pkg": "libgstreamer-plugins-base1.0-0",
-        "installedVersion": "1.24.2-1ubuntu0.5",
-        "fixedVersion": "1.24.2-1ubuntu0.9",
-        "severity": "MEDIUM",
-        "title": "Title Not Available"
-      },
-      {
-        "id": "CVE-2026-85150",
-        "pkg": "libgstreamer-plugins-base1.0-0",
-        "installedVersion": "1.24.2-1ubuntu0.5",
-        "fixedVersion": "1.24.2-1ubuntu0.7",
-        "severity": "MEDIUM",
-        "title": "gstreamer1-plugins-base: gstreamer: NULL/invalid-pointer dereference in gst_rtsp_message_parse_auth_credentials() when parsing a crafted Digest Authorization/WWW-Authenticate header"
-      },
-      {
-        "id": "CVE-2026-86476",
-        "pkg": "libgstreamer-plugins-base1.0-0",
-        "installedVersion": "1.24.2-1ubuntu0.5",
-        "fixedVersion": "1.24.2-1ubuntu0.7",
-        "severity": "MEDIUM",
-        "title": "gstreamer1-plugins-base: gst-plugins-base: heap buffer overflow via unvalidated GstVideoMeta plane extents in gst_video_frame_map_id and video_meta_deserialize"
-      },
-      {
-        "id": "CVE-2026-125704",
-        "pkg": "libgstreamer1.0-0",
-        "installedVersion": "1.24.2-1ubuntu0.1",
-        "fixedVersion": "1.24.2-1ubuntu0.2",
-        "severity": "MEDIUM",
-        "title": "gstreamer: gstreamer: Use-after-free in GStreamer core buffer value deserialization"
-      },
-      {
-        "id": "CVE-2026-22693",
-        "pkg": "libharfbuzz-icu0",
-        "installedVersion": "8.3.0-2build2",
-        "fixedVersion": "8.3.0-2ubuntu0.1",
-        "severity": "LOW",
-        "title": "harfbuzz: Null Pointer Dereference in harfbuzz"
       },
       {
         "id": "CVE-2026-22693",
@@ -4404,22 +3100,6 @@
         "title": "openjpeg2: openjpeg2: Denial of Service via infinite loop in OpenJPIP server"
       },
       {
-        "id": "CVE-2026-121876",
-        "pkg": "libpam-systemd",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
-      },
-      {
-        "id": "CVE-2026-40228",
-        "pkg": "libpam-systemd",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "systemd: systemd-journald: Unintended output to user terminals via logger command"
-      },
-      {
         "id": "CVE-2026-147322",
         "pkg": "libpango-1.0-0",
         "installedVersion": "1.52.1+ds-1build1",
@@ -4481,7 +3161,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler pdfdetach 24.03.0 through 26.11.0 contains a path traversal vulnerability in utils..."
+        "title": "poppler: poppler: Arbitrary file write via path traversal in pdfdetach"
       },
       {
         "id": "CVE-2026-131843",
@@ -4489,7 +3169,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler pdftohtml through 26.11.0 contains a cross-site scripting vulnerability in HtmlLink:..."
+        "title": "poppler: poppler: Cross-site scripting via unescaped link annotation URIs in pdftohtml"
       },
       {
         "id": "CVE-2026-131844",
@@ -4497,7 +3177,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler through 26.11.0 contains an uncontrolled memory allocation vulnerability in the libcurl..."
+        "title": "poppler: poppler: Denial of service via untrusted HTTP Content-Length header"
       },
       {
         "id": "CVE-2026-131845",
@@ -4505,7 +3185,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler 21.01.0 through 26.11.0 contains a time-of-check time-of- ..."
+        "title": "poppler: poppler: Document signature spoofing via race condition in document signing"
       },
       {
         "id": "CVE-2026-131846",
@@ -4513,7 +3193,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler 0.76.1 through 26.11.0 contains a heap-based buffer overflow in SplashOutputDev:..."
+        "title": "poppler: poppler: Denial of Service via heap-based buffer overflow during image rendering"
       },
       {
         "id": "CVE-2026-131847",
@@ -4521,7 +3201,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler through 26.11.0 contains a use-after-free vulnerability i ..."
+        "title": "poppler: poppler: Denial of Service via use-after-free during signature verification"
       },
       {
         "id": "CVE-2026-93311",
@@ -4884,174 +3564,6 @@
         "title": "python: Python tarfile module: Security filter bypass allows arbitrary file write"
       },
       {
-        "id": "CVE-2026-0864",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: cpython: Python configparser: Configuration injection via crafted multi-line input"
-      },
-      {
-        "id": "CVE-2026-103995",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: python: Misinterpretation of HTTP responses via invalid chunk parsing"
-      },
-      {
-        "id": "CVE-2026-114583",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: python: Arbitrary file write via tarfile extraction filter bypass"
-      },
-      {
-        "id": "CVE-2026-115557",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.18",
-        "severity": "MEDIUM",
-        "title": "python: Distrust compromised eMudhra intermediate certificates in Python ssl module"
-      },
-      {
-        "id": "CVE-2026-115559",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: python: Response injection in imaplib via unpurged buffer during STARTTLS"
-      },
-      {
-        "id": "CVE-2026-115791",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
-      },
-      {
-        "id": "CVE-2026-116566",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: python: Security bypass via null byte truncation in socket.getaddrinfo()"
-      },
-      {
-        "id": "CVE-2026-11940",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.18",
-        "severity": "MEDIUM",
-        "title": "python: cpython: CPython: tarfile extraction filter bypass allows escaping the destination directory"
-      },
-      {
-        "id": "CVE-2026-11972",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.18",
-        "severity": "MEDIUM",
-        "title": "python: Python tarfile module: Denial of Service via improper EOF handling in streaming mode"
-      },
-      {
-        "id": "CVE-2026-12345",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: python: Arbitrary file deletion via race condition during temporary directory cleanup"
-      },
-      {
-        "id": "CVE-2026-124249",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: Python: Unauthorized cross-domain cookie deletion via expired Set-Cookie headers"
-      },
-      {
-        "id": "CVE-2026-147483",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "When http.client parsed a server response with multiple Content-Length ..."
-      },
-      {
-        "id": "CVE-2026-15310",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: Python: Denial of Service via crafted zip file memory pre-allocation"
-      },
-      {
-        "id": "CVE-2026-15806",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: Python: Information disclosure due to incorrect URL scheme matching"
-      },
-      {
-        "id": "CVE-2026-16052",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: python: Cookie restriction bypass via unescaped semicolons in http.cookies.Morsel"
-      },
-      {
-        "id": "CVE-2026-17084",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: Python stringprep module: Incorrect domain name processing breaks IDNA interoperability"
-      },
-      {
-        "id": "CVE-2026-18503",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: Python: Denial of Service via super-linear regular expression work in csv.Sniffer.sniff()"
-      },
-      {
-        "id": "CVE-2026-19552",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "When ca_certs parameter was supplied to ssl.get_server_certificate() f ..."
-      },
-      {
-        "id": "CVE-2026-19672",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: Python tarfile module: Directory traversal allows creation of empty directories outside extraction destination"
-      },
-      {
-        "id": "CVE-2026-6879",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: Python: Performance degradation in XML processing due to quadratic time complexity"
-      },
-      {
-        "id": "CVE-2026-87910",
-        "pkg": "libpython3.12t64",
-        "installedVersion": "3.12.3-1ubuntu0.17",
-        "fixedVersion": "3.12.3-1ubuntu0.19",
-        "severity": "MEDIUM",
-        "title": "python: Python tarfile module: Security filter bypass allows arbitrary file write"
-      },
-      {
         "id": "CVE-2026-112060",
         "pkg": "librtmp1",
         "installedVersion": "2.4+20151223.gitfa8646d.1-2build7",
@@ -5094,7 +3606,7 @@
       {
         "id": "CVE-2026-119371",
         "pkg": "libsqlite3-0",
-        "installedVersion": "3.45.1-1ubuntu2.8",
+        "installedVersion": "3.45.1-1ubuntu2.9",
         "fixedVersion": "3.45.1-1ubuntu2.12",
         "severity": "MEDIUM",
         "title": "sqlite: sqlite: Denial of Service via stack exhaustion from deeply nested Common Table Expressions"
@@ -5102,7 +3614,7 @@
       {
         "id": "CVE-2026-119372",
         "pkg": "libsqlite3-0",
-        "installedVersion": "3.45.1-1ubuntu2.8",
+        "installedVersion": "3.45.1-1ubuntu2.9",
         "fixedVersion": "3.45.1-1ubuntu2.12",
         "severity": "MEDIUM",
         "title": "sqlite: sqlite: Denial of Service via use-after-free in full-text search"
@@ -5110,7 +3622,7 @@
       {
         "id": "CVE-2026-119375",
         "pkg": "libsqlite3-0",
-        "installedVersion": "3.45.1-1ubuntu2.8",
+        "installedVersion": "3.45.1-1ubuntu2.9",
         "fixedVersion": "3.45.1-1ubuntu2.12",
         "severity": "MEDIUM",
         "title": "sqlite: sqlite: Information disclosure via undersized WAL page size"
@@ -5118,7 +3630,7 @@
       {
         "id": "CVE-2026-119376",
         "pkg": "libsqlite3-0",
-        "installedVersion": "3.45.1-1ubuntu2.8",
+        "installedVersion": "3.45.1-1ubuntu2.9",
         "fixedVersion": "3.45.1-1ubuntu2.12",
         "severity": "MEDIUM",
         "title": "sqlite: sqlite: Denial of Service via stack exhaustion from chained COLLATE operators"
@@ -5126,7 +3638,7 @@
       {
         "id": "CVE-2026-119377",
         "pkg": "libsqlite3-0",
-        "installedVersion": "3.45.1-1ubuntu2.8",
+        "installedVersion": "3.45.1-1ubuntu2.9",
         "fixedVersion": "3.45.1-1ubuntu2.12",
         "severity": "MEDIUM",
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
@@ -5134,7 +3646,7 @@
       {
         "id": "CVE-2026-119378",
         "pkg": "libsqlite3-0",
-        "installedVersion": "3.45.1-1ubuntu2.8",
+        "installedVersion": "3.45.1-1ubuntu2.9",
         "fixedVersion": "3.45.1-1ubuntu2.12",
         "severity": "MEDIUM",
         "title": "sqlite: sqlite: Denial of Service via use-after-free in R-Tree extension"
@@ -5142,7 +3654,7 @@
       {
         "id": "CVE-2026-119591",
         "pkg": "libsqlite3-0",
-        "installedVersion": "3.45.1-1ubuntu2.8",
+        "installedVersion": "3.45.1-1ubuntu2.9",
         "fixedVersion": "3.45.1-1ubuntu2.12",
         "severity": "MEDIUM",
         "title": "sqlite: sqlite: Denial of Service via stack exhaustion in countOfViewOptimization()"
@@ -5150,7 +3662,7 @@
       {
         "id": "CVE-2026-145576",
         "pkg": "libsqlite3-0",
-        "installedVersion": "3.45.1-1ubuntu2.8",
+        "installedVersion": "3.45.1-1ubuntu2.9",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "SQLite 3.23.0 before 3.53.2 contains a heap buffer over-read vulnerabi ..."
@@ -5158,7 +3670,7 @@
       {
         "id": "CVE-2026-145577",
         "pkg": "libsqlite3-0",
-        "installedVersion": "3.45.1-1ubuntu2.8",
+        "installedVersion": "3.45.1-1ubuntu2.9",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
@@ -5772,33 +4284,9 @@
         "title": "FFmpeg: Double-Free Vulnerability in FFmpeg TensorFlow DNN Backend"
       },
       {
-        "id": "CVE-2026-121876",
-        "pkg": "libsystemd-shared",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
-      },
-      {
-        "id": "CVE-2026-40228",
-        "pkg": "libsystemd-shared",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "systemd: systemd-journald: Unintended output to user terminals via logger command"
-      },
-      {
-        "id": "CVE-2026-121876",
-        "pkg": "libsystemd0",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
-      },
-      {
         "id": "CVE-2026-40228",
         "pkg": "libsystemd0",
-        "installedVersion": "255.4-1ubuntu8.18",
+        "installedVersion": "255.4-1ubuntu8.19",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "systemd: systemd-journald: Unintended output to user terminals via logger command"
@@ -5932,17 +4420,9 @@
         "title": "libtiff: libtiff: Arbitrary code execution or denial of service via signed integer overflow in TIFF file processing"
       },
       {
-        "id": "CVE-2026-121876",
-        "pkg": "libudev1",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
-      },
-      {
         "id": "CVE-2026-40228",
         "pkg": "libudev1",
-        "installedVersion": "255.4-1ubuntu8.18",
+        "installedVersion": "255.4-1ubuntu8.19",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "systemd: systemd-journald: Unintended output to user terminals via logger command"
@@ -5970,14 +4450,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "libva: libva: Privilege escalation via uncontrolled search path"
-      },
-      {
-        "id": "CVE-2026-106535",
-        "pkg": "libvisio-0.1-1",
-        "installedVersion": "0.1.7-1build9",
-        "fixedVersion": "0.1.7-1+deb13u1build0.24.04.1",
-        "severity": "MEDIUM",
-        "title": "libvisio is a library that reads drawings in the VSD and VSDX formats. ..."
       },
       {
         "id": "CVE-2026-137078",
@@ -6294,7 +4766,7 @@
       {
         "id": "CVE-2026-136270",
         "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "HIGH",
         "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
@@ -6302,7 +4774,7 @@
       {
         "id": "CVE-2026-100290",
         "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via memory allocation failure during regular expression processing"
@@ -6310,7 +4782,7 @@
       {
         "id": "CVE-2026-115819",
         "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions"
@@ -6318,7 +4790,7 @@
       {
         "id": "CVE-2026-121757",
         "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion"
@@ -6326,7 +4798,7 @@
       {
         "id": "CVE-2026-121758",
         "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder"
@@ -6334,7 +4806,7 @@
       {
         "id": "CVE-2026-124024",
         "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via buffer over-read during character conversion"
@@ -6342,7 +4814,7 @@
       {
         "id": "CVE-2026-126765",
         "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "2.39-0ubuntu8.13",
         "severity": "MEDIUM",
         "title": "glibc: glibc: Denial of Service via double free in glob functions"
@@ -6350,64 +4822,16 @@
       {
         "id": "CVE-2026-145112",
         "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
+        "installedVersion": "2.39-0ubuntu8.12",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ..."
       },
       {
-        "id": "CVE-2026-18374",
-        "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Heap buffer overflow via attacker-controlled fopen mode string"
-      },
-      {
-        "id": "CVE-2026-84243",
-        "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Arbitrary code execution via directory traversal in LANGUAGE environment variable"
-      },
-      {
-        "id": "CVE-2026-8674",
-        "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc DNS stub resolver: Denial of Service via long search domain in configuration"
-      },
-      {
-        "id": "CVE-2026-86805",
-        "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Privilege escalation and arbitrary code execution via TOCTOU race condition in dynamic loader"
-      },
-      {
-        "id": "CVE-2026-95818",
-        "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Local attacker can cause denial of service and information disclosure via stack-based buffer overflow."
-      },
-      {
-        "id": "CVE-2026-97399",
-        "pkg": "locales",
-        "installedVersion": "2.39-0ubuntu8.9",
-        "fixedVersion": "2.39-0ubuntu8.12",
-        "severity": "MEDIUM",
-        "title": "glibc: glibc: Denial of Service via out-of-bounds read in strncasecmp"
-      },
-      {
         "id": "CVE-2026-150246",
         "pkg": "login",
         "installedVersion": "1:4.13+dfsg1-4ubuntu3.2",
-        "fixedVersion": "None",
+        "fixedVersion": "1:4.13+dfsg1-4ubuntu3.4",
         "severity": "HIGH",
         "title": "shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root"
       },
@@ -6479,7 +4903,7 @@
         "id": "CVE-2026-150246",
         "pkg": "passwd",
         "installedVersion": "1:4.13+dfsg1-4ubuntu3.2",
-        "fixedVersion": "None",
+        "fixedVersion": "1:4.13+dfsg1-4ubuntu3.4",
         "severity": "HIGH",
         "title": "shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root"
       },
@@ -6492,28 +4916,68 @@
         "title": "shadow-utils: Default subordinate ID configuration in /etc/login.defs could lead to compromise"
       },
       {
+        "id": "CVE-2026-139841",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.7",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions before 2.21 for Perl change the mode or owner of a ..."
+      },
+      {
+        "id": "CVE-2026-139842",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.7",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions before 2.21 for Perl allow CPU and memory exhausti ..."
+      },
+      {
+        "id": "CVE-2026-139843",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.7",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions before 2.21 for Perl allow memory exhaustion via a ..."
+      },
+      {
+        "id": "CVE-2026-139845",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.7",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinit ..."
+      },
+      {
         "id": "CVE-2026-148636",
         "pkg": "perl-base",
-        "installedVersion": "5.38.2-3.2ubuntu0.6",
+        "installedVersion": "5.38.2-3.2ubuntu0.7",
         "fixedVersion": "5.38.2-3.2ubuntu0.8",
         "severity": "MEDIUM",
         "title": "CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to ..."
       },
       {
+        "id": "CVE-2026-151128",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.7",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Module::Load versions before 0.40 for Perl allow code injection throug ..."
+      },
+      {
+        "id": "CVE-2026-151129",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.7",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outsi ..."
+      },
+      {
         "id": "CVE-2026-40558",
         "pkg": "perl-base",
-        "installedVersion": "5.38.2-3.2ubuntu0.6",
+        "installedVersion": "5.38.2-3.2ubuntu0.7",
         "fixedVersion": "5.38.2-3.2ubuntu0.8~surge1",
         "severity": "MEDIUM",
         "title": "Net::FTP versions before 3.17 for Perl connect the passive data channe ..."
-      },
-      {
-        "id": "CVE-2026-82560",
-        "pkg": "perl-base",
-        "installedVersion": "5.38.2-3.2ubuntu0.6",
-        "fixedVersion": "5.38.2-3.2ubuntu0.7",
-        "severity": "MEDIUM",
-        "title": "Pod::Text versions before 6.1.1 for Perl allow CPU and memory exhausti ..."
       },
       {
         "id": "CVE-2026-131842",
@@ -6521,7 +4985,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler pdfdetach 24.03.0 through 26.11.0 contains a path traversal vulnerability in utils..."
+        "title": "poppler: poppler: Arbitrary file write via path traversal in pdfdetach"
       },
       {
         "id": "CVE-2026-131843",
@@ -6529,7 +4993,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler pdftohtml through 26.11.0 contains a cross-site scripting vulnerability in HtmlLink:..."
+        "title": "poppler: poppler: Cross-site scripting via unescaped link annotation URIs in pdftohtml"
       },
       {
         "id": "CVE-2026-131844",
@@ -6537,7 +5001,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler through 26.11.0 contains an uncontrolled memory allocation vulnerability in the libcurl..."
+        "title": "poppler: poppler: Denial of service via untrusted HTTP Content-Length header"
       },
       {
         "id": "CVE-2026-131845",
@@ -6545,7 +5009,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler 21.01.0 through 26.11.0 contains a time-of-check time-of- ..."
+        "title": "poppler: poppler: Document signature spoofing via race condition in document signing"
       },
       {
         "id": "CVE-2026-131846",
@@ -6553,7 +5017,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler 0.76.1 through 26.11.0 contains a heap-based buffer overflow in SplashOutputDev:..."
+        "title": "poppler: poppler: Denial of Service via heap-based buffer overflow during image rendering"
       },
       {
         "id": "CVE-2026-131847",
@@ -6561,7 +5025,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler through 26.11.0 contains a use-after-free vulnerability i ..."
+        "title": "poppler: poppler: Denial of Service via use-after-free during signature verification"
       },
       {
         "id": "CVE-2026-93311",
@@ -6922,54 +5386,6 @@
         "fixedVersion": "3.12.3-1ubuntu0.19",
         "severity": "MEDIUM",
         "title": "python: Python tarfile module: Security filter bypass allows arbitrary file write"
-      },
-      {
-        "id": "CVE-2026-121876",
-        "pkg": "systemd",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
-      },
-      {
-        "id": "CVE-2026-40228",
-        "pkg": "systemd",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "systemd: systemd-journald: Unintended output to user terminals via logger command"
-      },
-      {
-        "id": "CVE-2026-121876",
-        "pkg": "systemd-dev",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
-      },
-      {
-        "id": "CVE-2026-40228",
-        "pkg": "systemd-dev",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "systemd: systemd-journald: Unintended output to user terminals via logger command"
-      },
-      {
-        "id": "CVE-2026-121876",
-        "pkg": "systemd-sysv",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
-      },
-      {
-        "id": "CVE-2026-40228",
-        "pkg": "systemd-sysv",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "LOW",
-        "title": "systemd: systemd-journald: Unintended output to user terminals via logger command"
       },
       {
         "id": "CVE-2026-18477",

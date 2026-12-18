@@ -1,8 +1,16 @@
 {
-  "scannedAt": "2026-12-17T07:00:35.262Z",
+  "scannedAt": "2026-12-18T06:20:11.648Z",
   "system": {
-    "total": 18,
+    "total": 33,
     "cves": [
+      {
+        "id": "CVE-2026-124747",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "HIGH",
+        "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
+      },
       {
         "id": "CVE-2026-140044",
         "pkg": "busybox",
@@ -12,12 +20,84 @@
         "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
       },
       {
+        "id": "CVE-2026-38754",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r33",
+        "severity": "HIGH",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
+      },
+      {
+        "id": "CVE-2026-38753",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r34",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function"
+      },
+      {
+        "id": "CVE-2026-38755",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in evalcommand() function"
+      },
+      {
+        "id": "CVE-2025-60876",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "LOW",
+        "title": "busybox: BusyBox wget: HTTP request-target allows header injection"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "HIGH",
+        "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
+      },
+      {
         "id": "CVE-2026-140044",
         "pkg": "busybox-binsh",
         "installedVersion": "1.37.0-r31",
         "fixedVersion": "1.37.0-r32",
         "severity": "HIGH",
         "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
+      },
+      {
+        "id": "CVE-2026-38754",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r33",
+        "severity": "HIGH",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
+      },
+      {
+        "id": "CVE-2026-38753",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r34",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function"
+      },
+      {
+        "id": "CVE-2026-38755",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in evalcommand() function"
+      },
+      {
+        "id": "CVE-2025-60876",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "LOW",
+        "title": "busybox: BusyBox wget: HTTP request-target allows header injection"
       },
       {
         "id": "CVE-2026-137717",
@@ -140,12 +220,52 @@
         "title": "sqlite: sqlite: Arbitrary command execution via .recover command"
       },
       {
+        "id": "CVE-2026-124747",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "HIGH",
+        "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
+      },
+      {
         "id": "CVE-2026-140044",
         "pkg": "ssl_client",
         "installedVersion": "1.37.0-r31",
         "fixedVersion": "1.37.0-r32",
         "severity": "HIGH",
         "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
+      },
+      {
+        "id": "CVE-2026-38754",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r33",
+        "severity": "HIGH",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
+      },
+      {
+        "id": "CVE-2026-38753",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r34",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function"
+      },
+      {
+        "id": "CVE-2026-38755",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in evalcommand() function"
+      },
+      {
+        "id": "CVE-2025-60876",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "LOW",
+        "title": "busybox: BusyBox wget: HTTP request-target allows header injection"
       }
     ]
   },
@@ -156,73 +276,73 @@
         "id": "CVE-2026-149635",
         "pkg": "symfony/cache",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "6.3.0, 6.4.0, 7.4.0, 7.4.27, 5.2.0, 6.4.53, 7.1.0, 8.1.0, 8.1.15, 8.2.2, 5.0.0, 6.2.0, 7.3.0, 5.1.0, 6.1.0, 7.2.0, 5.3.0, 5.4.0, 5.4.59",
+        "fixedVersion": "5.1.0, 6.3.0, 6.4.0, 7.4.0, 7.4.27, 5.4.0, 5.4.59, 6.4.53, 8.2.2, 5.0.0, 5.3.0, 6.2.0, 8.1.15, 5.2.0, 6.1.0, 7.1.0, 7.2.0, 7.3.0, 8.1.0",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149635: RedisAdapter Connects Without TLS to the Master Returned by Redis Sentinel, Sending the Password in Clear"
+        "title": "With a rediss: or valkeys: DSN and Redis Sentinel, Symfony connected t ..."
       },
       {
         "id": "CVE-2026-149637",
         "pkg": "symfony/cache",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "6.3.0, 6.4.53, 7.3.0, 7.4.0, 5.3.0, 5.4.0, 5.4.59, 7.4.27, 6.4.0, 7.2.0, 8.1.15, 8.2.2, 5.0.0, 5.1.0, 6.2.0, 7.1.0, 8.1.0, 5.2.0, 6.1.0",
+        "fixedVersion": "5.1.0, 5.2.0, 5.4.0, 7.1.0, 8.1.15, 5.4.59, 6.1.0, 6.2.0, 6.3.0, 6.4.0, 6.4.53, 7.3.0, 7.4.27, 8.1.0, 5.0.0, 5.3.0, 7.2.0, 7.4.0, 8.2.2",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149637: RedisAdapter Connects Without TLS to Redis Cluster Nodes, Sending the Password in Clear"
+        "title": "With a rediss: or valkeys: DSN and Redis Cluster, Symfony connected to ..."
       },
       {
         "id": "CVE-2026-149624",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "6.4.53, 4.0.0, 5.0.0, 5.2.0, 5.3.0, 5.4.0, 6.1.0, 7.3.0, 6.2.0, 8.1.15, 8.2.2, 6.4.0, 7.1.0, 5.4.59, 6.3.0, 7.4.27, 8.1.0, 3.0.0, 5.1.0, 7.2.0, 7.4.0",
+        "fixedVersion": "6.2.0, 6.3.0, 6.4.0, 6.4.53, 7.2.0, 8.1.0, 3.0.0, 4.0.0, 5.1.0, 5.2.0, 6.1.0, 7.1.0, 8.2.2, 5.0.0, 7.4.0, 7.4.27, 5.3.0, 5.4.59, 7.3.0, 8.1.15, 5.4.0",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149624: AmpHttpClient Checks the Pinned Public Key on the First Connection Only, Accepting Any Key on Retries and Redirects"
+        "title": "With the peer_fingerprint option, AmpHttpClient compares the certifica ..."
       },
       {
         "id": "CVE-2026-149625",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "7.4.0, 8.1.0, 8.1.15, 8.2.2, 5.1.0, 5.4.0, 4.0.0, 5.2.0, 6.4.53, 7.2.0, 7.1.0, 3.0.0, 5.3.0, 5.4.59, 6.1.0, 6.2.0, 6.4.0, 7.4.27, 5.0.0, 6.3.0, 7.3.0",
+        "fixedVersion": "5.3.0, 5.4.59, 6.4.0, 7.1.0, 7.4.27, 4.0.0, 6.1.0, 7.2.0, 7.4.0, 5.2.0, 6.2.0, 8.1.0, 3.0.0, 5.0.0, 5.4.0, 6.3.0, 6.4.53, 7.3.0, 8.1.15, 8.2.2, 5.1.0",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149625: CachingHttpClient Makes the Client It Decorates Ignore Its Own Default Options, Like Certificate Pinning or a Proxy"
+        "title": "CachingHttpClient prepares each request with the default options of th ..."
       },
       {
         "id": "CVE-2026-149626",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "4.0.0, 5.1.0, 5.2.0, 6.1.0, 6.3.0, 6.4.0, 6.4.53, 7.4.0, 5.0.0, 5.4.0, 5.4.59, 8.1.0, 8.2.2, 3.0.0, 5.3.0, 6.2.0, 7.4.27, 8.1.15, 7.1.0, 7.2.0, 7.3.0",
+        "fixedVersion": "6.3.0, 7.4.27, 8.2.2, 3.0.0, 5.3.0, 5.4.0, 8.1.0, 5.1.0, 5.4.59, 7.3.0, 7.4.0, 4.0.0, 6.1.0, 6.2.0, 6.4.0, 6.4.53, 7.1.0, 7.2.0, 8.1.15, 5.0.0, 5.2.0",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149626: Percent-Encoded Hosts Let NoPrivateNetworkHttpClient Connect to Internal Hosts, Allowing Port Enumeration: Incomplete Fix for CVE-2024-50342"
+        "title": "NoPrivateNetworkHttpClient resolves the host of each request and check ..."
       },
       {
         "id": "CVE-2026-149634",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "6.2.0, 7.1.0, 8.2.2, 4.0.0, 6.4.0, 7.3.0, 7.4.0, 7.4.27, 8.1.0, 3.0.0, 6.3.0, 6.4.53, 7.2.0, 8.1.15, 5.0.0, 5.1.0, 5.4.0, 6.1.0, 5.2.0, 5.3.0, 5.4.59",
+        "fixedVersion": "5.4.59, 6.2.0, 6.3.0, 7.3.0, 7.4.0, 8.1.0, 5.1.0, 6.4.53, 7.1.0, 7.4.27, 4.0.0, 5.2.0, 5.3.0, 5.4.0, 7.2.0, 8.2.2, 5.0.0, 6.1.0, 6.4.0, 8.1.15, 3.0.0",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149634: NativeHttpClient Can Send the Credentials of Its Proxy to HTTPS Servers"
+        "title": "With a proxy URL that contains credentials, NativeHttpClient added a P ..."
       },
       {
         "id": "CVE-2026-149651",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "6.4.0, 7.1.0, 7.2.0, 7.4.0, 7.4.27, 8.1.15, 6.4.53, 7.3.0, 8.1.0, 8.2.2",
+        "fixedVersion": "7.3.0, 7.4.27, 8.1.0, 7.2.0, 7.4.0, 8.1.15, 8.2.2, 6.4.0, 6.4.53, 7.1.0",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149651: Redirects Followed by NoPrivateNetworkHttpClient Can Read the Template Vars of the Client It Decorates"
+        "title": "UriTemplateHttpClient expands every URL it gets as a URI template when ..."
       },
       {
         "id": "CVE-2026-149652",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "6.4.0, 6.4.53, 7.2.0, 7.3.0, 7.4.0, 7.4.27, 8.1.0, 8.1.15, 7.1.0, 8.2.2",
+        "fixedVersion": "6.4.53, 7.1.0, 7.2.0, 7.4.27, 8.2.2, 6.4.0, 7.3.0, 7.4.0, 8.1.0, 8.1.15",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149652: HttpClient Can Smuggle a Request When a Multipart Body Forwards a Downloaded Response"
+        "title": "Since Symfony 6.3, an array body can contain the stream of a response, ..."
       },
       {
         "id": "CVE-2026-151737",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "8.1.15, 8.2.2, 7.3.0, 7.4.0, 7.4.27, 8.1.0",
+        "fixedVersion": "7.4.0, 7.4.27, 8.1.0, 8.1.15, 8.2.2, 7.3.0",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-151737: Psr18Client, HttplugClient and GuzzleHttpHandler Can Smuggle a Request When a Request Body Forwards a Downloaded Response"
+        "title": "Since Symfony 7.2, Psr18Client and HttplugClient stream PSR-7 request  ..."
       },
       {
         "id": "CVE-2026-151740",
@@ -244,65 +364,65 @@
         "id": "CVE-2026-149601",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "7.2.0, 7.4.0, 7.3.0, 5.2.0, 6.3.0, 8.1.15, 8.2.2, 4.0.0, 5.1.0, 5.3.0, 5.4.59, 6.2.0, 6.4.53, 7.4.27, 8.1.0, 3.0.0, 5.0.0, 5.4.0, 6.1.0, 6.4.0, 7.1.0",
+        "fixedVersion": "7.3.0, 7.4.0, 5.1.0, 7.4.27, 8.1.0, 8.1.15, 8.2.2, 6.4.53, 7.1.0, 4.0.0, 5.0.0, 5.2.0, 5.4.0, 3.0.0, 5.3.0, 6.4.0, 5.4.59, 6.1.0, 6.2.0, 6.3.0, 7.2.0",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149601: Session Handlers That Don't Lock Let a Concurrent Request Recreate a Session Destroyed by a Logout"
+        "title": "RedisSessionHandler, MemcachedSessionHandler and MongoDbSessionHandler ..."
       },
       {
         "id": "CVE-2026-149602",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "6.1.0, 6.4.0, 7.4.0, 7.4.27, 5.0.0, 5.2.0, 5.1.0, 5.3.0, 6.2.0, 7.3.0, 8.2.2, 5.4.59, 6.3.0, 6.4.53, 7.1.0, 7.2.0, 8.1.0, 8.1.15, 5.4.0",
+        "fixedVersion": "5.3.0, 5.4.59, 6.1.0, 6.2.0, 6.4.0, 6.4.53, 5.0.0, 5.1.0, 5.2.0, 7.3.0, 7.4.27, 7.1.0, 8.1.0, 8.2.2, 5.4.0, 6.3.0, 7.2.0, 7.4.0, 8.1.15",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149602: Malformed or Long Values in a Trusted Forwarded Header Let Clients Choose Their IP"
+        "title": "When the Forwarded header is trusted (Request::HEADER_FORWARDED, or fo ..."
       },
       {
         "id": "CVE-2026-149603",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "5.1.0, 5.4.0, 7.3.0, 7.4.27, 7.4.0, 8.2.2, 5.3.0, 6.3.0, 7.1.0, 8.1.0, 8.1.15, 4.0.0, 5.2.0, 5.4.59, 6.1.0, 6.2.0, 6.4.0, 6.4.53, 7.2.0, 3.0.0, 5.0.0",
+        "fixedVersion": "4.0.0, 5.0.0, 6.2.0, 7.1.0, 7.4.0, 5.2.0, 6.1.0, 6.3.0, 6.4.0, 6.4.53, 7.4.27, 8.2.2, 5.1.0, 5.3.0, 8.1.0, 8.1.15, 5.4.0, 5.4.59, 7.2.0, 7.3.0, 3.0.0",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149603: Crafted Multipart Requests Make FileBag Create Uploaded Files That Point to Any Server File"
+        "title": "PHP builds $_FILES from multipart requests. A crafted body can make PH ..."
       },
       {
         "id": "CVE-2026-149622",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "3.0.0, 5.2.0, 5.4.59, 6.1.0, 6.4.53, 7.1.0, 7.4.27, 8.1.0, 4.0.0, 6.4.0, 7.2.0, 5.0.0, 5.3.0, 8.2.2, 5.1.0, 5.4.0, 6.2.0, 6.3.0, 7.3.0, 7.4.0, 8.1.15",
+        "fixedVersion": "6.4.0, 4.0.0, 5.1.0, 5.3.0, 5.4.59, 6.3.0, 8.1.15, 8.2.2, 3.0.0, 6.2.0, 6.4.53, 7.3.0, 5.0.0, 5.2.0, 6.1.0, 7.4.0, 8.1.0, 5.4.0, 7.1.0, 7.2.0, 7.4.27",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149622: Trusted Forwarded Headers Sent on Several Lines Let Clients Choose Their IP"
+        "title": "When X-Forwarded-For or Forwarded is a trusted header, Symfony reads t ..."
       },
       {
         "id": "CVE-2026-149628",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "7.2.0, 7.3.0, 7.4.0, 8.1.15, 7.1.0, 7.4.27, 8.1.0, 8.2.2, 6.4.53",
+        "fixedVersion": "8.1.0, 8.1.15, 8.2.2, 7.2.0, 7.4.0, 7.4.27, 6.4.53, 7.1.0, 7.3.0",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-149628: Parameter Names That PHP Reads Differently Let Clients Change URIs Signed by UriSigner"
+        "title": "UriSigner checks the hash of a URI against its query string, as parse_ ..."
       },
       {
         "id": "CVE-2026-150267",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "5.2.0, 6.4.0, 7.1.0, 7.3.0, 7.4.27, 7.2.0, 8.1.0, 5.3.0, 5.4.0, 5.4.59, 6.1.0, 6.2.0, 7.4.0, 8.1.15, 8.2.2, 6.3.0, 6.4.53",
+        "fixedVersion": "5.4.0, 6.1.0, 7.1.0, 7.2.0, 7.3.0, 7.4.0, 7.4.27, 5.2.0, 5.4.59, 6.4.0, 6.4.53, 8.1.15, 5.3.0, 6.2.0, 6.3.0, 8.1.0, 8.2.2",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-150267: Sessions Encrypted with SodiumMarshaller Are Stored in Plaintext When PHP Only Updates Their Timestamp"
+        "title": "Apps can encrypt their sessions by decorating the session.marshaller s ..."
       },
       {
         "id": "CVE-2026-151222",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "7.3.0, 8.2.2, 5.3.0, 7.4.0, 8.1.0, 8.1.15, 5.4.0, 6.1.0, 7.2.0, 5.4.59, 6.2.0, 6.4.0, 7.4.27, 6.3.0, 6.4.53, 7.1.0",
+        "fixedVersion": "6.2.0, 6.3.0, 6.4.53, 7.1.0, 7.4.0, 8.1.15, 7.4.27, 8.1.0, 8.2.2, 6.1.0, 7.3.0, 5.3.0, 5.4.0, 6.4.0, 7.2.0, 5.4.59",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-151222: Query Strings That PHP and Request::getUri() Read Differently Let Clients Poison the HttpCache Entry of Another URL"
+        "title": "HttpCache uses Request::getUri() as the key of its entries. getUri() n ..."
       },
       {
         "id": "CVE-2026-151726",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.2.1",
-        "fixedVersion": "5.2.0, 5.3.0, 6.3.0, 6.4.53, 7.4.0, 7.4.27, 8.2.2, 4.0.0, 6.1.0, 6.2.0, 7.3.0, 8.1.15, 5.4.0, 6.4.0, 7.1.0, 7.2.0, 8.1.0, 5.0.0, 5.1.0, 5.4.59",
+        "fixedVersion": "4.0.0, 5.3.0, 5.4.59, 6.4.53, 7.3.0, 5.1.0, 5.4.0, 6.1.0, 6.2.0, 6.3.0, 7.1.0, 8.1.15, 8.2.2, 5.0.0, 6.4.0, 7.2.0, 8.1.0, 5.2.0, 7.4.0, 7.4.27",
         "severity": "UNKNOWN",
-        "title": "CVE-2026-151726: PdoSessionHandler Drops the TLS Options of PostgreSQL URLs, Sending the Password in Clear to an Attacker on the Network Path"
+        "title": "PdoSessionHandler accepts a database URL, like the DATABASE_URL that D ..."
       }
     ]
   }

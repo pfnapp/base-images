@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-17T06:53:22.579Z",
+  "scannedAt": "2026-12-18T06:14:43.614Z",
   "system": {
-    "total": 1479,
+    "total": 1487,
     "cves": [
       {
         "id": "CVE-2026-59180",
@@ -4916,6 +4916,70 @@
         "title": "poppler: Poppler crash on malformed input"
       },
       {
+        "id": "CVE-2026-154195",
+        "pkg": "libcryptsetup12",
+        "installedVersion": "2:2.6.1-4~deb12u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "cryptsetup: cryptsetup: heap buffer overflow in OPAL activation via oversized opal_key_size"
+      },
+      {
+        "id": "CVE-2026-154197",
+        "pkg": "libcryptsetup12",
+        "installedVersion": "2:2.6.1-4~deb12u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "cryptsetup: cryptsetup: LUKS cipher spec spaces allow device-mapper table injection"
+      },
+      {
+        "id": "CVE-2026-154191",
+        "pkg": "libcryptsetup12",
+        "installedVersion": "2:2.6.1-4~deb12u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "cryptsetup: cryptsetup: LUKS2 digest verification bypass via forged reencryption recovery"
+      },
+      {
+        "id": "CVE-2026-154192",
+        "pkg": "libcryptsetup12",
+        "installedVersion": "2:2.6.1-4~deb12u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "cryptsetup: cryptsetup: LUKS2 backup segments outside reencryption allow silent decryption"
+      },
+      {
+        "id": "CVE-2026-154193",
+        "pkg": "libcryptsetup12",
+        "installedVersion": "2:2.6.1-4~deb12u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "cryptsetup: cryptsetup: forged LUKS2 hw-opal segment discloses the volume key to the drive"
+      },
+      {
+        "id": "CVE-2026-154194",
+        "pkg": "libcryptsetup12",
+        "installedVersion": "2:2.6.1-4~deb12u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "cryptsetup: cryptsetup: keyring lookup ignores key owner, leaking volume key to other users"
+      },
+      {
+        "id": "CVE-2026-154196",
+        "pkg": "libcryptsetup12",
+        "installedVersion": "2:2.6.1-4~deb12u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "cryptsetup: cryptsetup: LUKS2 in-place encryption leaves plaintext before data offset"
+      },
+      {
+        "id": "CVE-2026-154198",
+        "pkg": "libcryptsetup12",
+        "installedVersion": "2:2.6.1-4~deb12u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "cryptsetup: cryptsetup: LUKS1 null cipher detection bypass stores volume key unencrypted"
+      },
+      {
         "id": "CVE-2026-34990",
         "pkg": "libcups2",
         "installedVersion": "2.4.2-3+deb12u9",
@@ -5604,6 +5668,14 @@
         "title": "libexpat through 2.10.0 contains an improper Unicode handling vulnerab ..."
       },
       {
+        "id": "CVE-2026-137951",
+        "pkg": "libexpat1",
+        "installedVersion": "2.5.0-1+deb12u5",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "libexpat 2.6.0 through 2.11.0 built with XML_GE=0 and XML_UNICODE cont ..."
+      },
+      {
         "id": "CVE-2026-139881",
         "pkg": "libexpat1",
         "installedVersion": "2.5.0-1+deb12u5",
@@ -5642,14 +5714,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "libexpat: expat: libexpat: Denial of Service via hash flooding with crafted XML"
-      },
-      {
-        "id": "CVE-2026-137951",
-        "pkg": "libexpat1",
-        "installedVersion": "2.5.0-1+deb12u5",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "libexpat 2.6.0 through 2.11.0 built with XML_GE=0 and XML_UNICODE cont ..."
       },
       {
         "id": "CVE-2026-13595",
@@ -7908,12 +7972,60 @@
         "title": "Pango 1.49.3 before 1.58.3 contains a stack-based buffer overflow in p ..."
       },
       {
+        "id": "CVE-2026-139841",
+        "pkg": "libperl5.36",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions before 2.21 for Perl change the mode or owner of a ..."
+      },
+      {
+        "id": "CVE-2026-139842",
+        "pkg": "libperl5.36",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions before 2.21 for Perl allow CPU and memory exhausti ..."
+      },
+      {
+        "id": "CVE-2026-139843",
+        "pkg": "libperl5.36",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions before 2.21 for Perl allow memory exhaustion via a ..."
+      },
+      {
+        "id": "CVE-2026-139845",
+        "pkg": "libperl5.36",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinit ..."
+      },
+      {
         "id": "CVE-2026-148636",
         "pkg": "libperl5.36",
         "installedVersion": "5.36.0-7+deb12u4",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to ..."
+      },
+      {
+        "id": "CVE-2026-151128",
+        "pkg": "libperl5.36",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Module::Load versions before 0.40 for Perl allow code injection throug ..."
+      },
+      {
+        "id": "CVE-2026-151129",
+        "pkg": "libperl5.36",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outsi ..."
       },
       {
         "id": "CVE-2026-15534",
@@ -7954,54 +8066,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "http-tiny: perl: insecure TLS cert default"
-      },
-      {
-        "id": "CVE-2026-139841",
-        "pkg": "libperl5.36",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "File::Path versions before 2.21 for Perl change the mode or owner of a ..."
-      },
-      {
-        "id": "CVE-2026-139842",
-        "pkg": "libperl5.36",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "File::Path versions before 2.21 for Perl allow CPU and memory exhausti ..."
-      },
-      {
-        "id": "CVE-2026-139843",
-        "pkg": "libperl5.36",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "File::Path versions before 2.21 for Perl allow memory exhaustion via a ..."
-      },
-      {
-        "id": "CVE-2026-139845",
-        "pkg": "libperl5.36",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinit ..."
-      },
-      {
-        "id": "CVE-2026-151128",
-        "pkg": "libperl5.36",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Module::Load versions before 0.40 for Perl allow code injection throug ..."
-      },
-      {
-        "id": "CVE-2026-151129",
-        "pkg": "libperl5.36",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outsi ..."
       },
       {
         "id": "CVE-2023-37769",
@@ -10516,12 +10580,60 @@
         "title": "[more related to CVE-2005-4890]"
       },
       {
+        "id": "CVE-2026-139841",
+        "pkg": "perl",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions before 2.21 for Perl change the mode or owner of a ..."
+      },
+      {
+        "id": "CVE-2026-139842",
+        "pkg": "perl",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions before 2.21 for Perl allow CPU and memory exhausti ..."
+      },
+      {
+        "id": "CVE-2026-139843",
+        "pkg": "perl",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions before 2.21 for Perl allow memory exhaustion via a ..."
+      },
+      {
+        "id": "CVE-2026-139845",
+        "pkg": "perl",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinit ..."
+      },
+      {
         "id": "CVE-2026-148636",
         "pkg": "perl",
         "installedVersion": "5.36.0-7+deb12u4",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to ..."
+      },
+      {
+        "id": "CVE-2026-151128",
+        "pkg": "perl",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Module::Load versions before 0.40 for Perl allow code injection throug ..."
+      },
+      {
+        "id": "CVE-2026-151129",
+        "pkg": "perl",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outsi ..."
       },
       {
         "id": "CVE-2026-15534",
@@ -10565,51 +10677,35 @@
       },
       {
         "id": "CVE-2026-139841",
-        "pkg": "perl",
+        "pkg": "perl-base",
         "installedVersion": "5.36.0-7+deb12u4",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "File::Path versions before 2.21 for Perl change the mode or owner of a ..."
       },
       {
         "id": "CVE-2026-139842",
-        "pkg": "perl",
+        "pkg": "perl-base",
         "installedVersion": "5.36.0-7+deb12u4",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "File::Path versions before 2.21 for Perl allow CPU and memory exhausti ..."
       },
       {
         "id": "CVE-2026-139843",
-        "pkg": "perl",
+        "pkg": "perl-base",
         "installedVersion": "5.36.0-7+deb12u4",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "File::Path versions before 2.21 for Perl allow memory exhaustion via a ..."
       },
       {
         "id": "CVE-2026-139845",
-        "pkg": "perl",
+        "pkg": "perl-base",
         "installedVersion": "5.36.0-7+deb12u4",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinit ..."
-      },
-      {
-        "id": "CVE-2026-151128",
-        "pkg": "perl",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Module::Load versions before 0.40 for Perl allow code injection throug ..."
-      },
-      {
-        "id": "CVE-2026-151129",
-        "pkg": "perl",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outsi ..."
       },
       {
         "id": "CVE-2026-148636",
@@ -10618,6 +10714,22 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to ..."
+      },
+      {
+        "id": "CVE-2026-151128",
+        "pkg": "perl-base",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Module::Load versions before 0.40 for Perl allow code injection throug ..."
+      },
+      {
+        "id": "CVE-2026-151129",
+        "pkg": "perl-base",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outsi ..."
       },
       {
         "id": "CVE-2026-15534",
@@ -10661,51 +10773,35 @@
       },
       {
         "id": "CVE-2026-139841",
-        "pkg": "perl-base",
+        "pkg": "perl-modules-5.36",
         "installedVersion": "5.36.0-7+deb12u4",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "File::Path versions before 2.21 for Perl change the mode or owner of a ..."
       },
       {
         "id": "CVE-2026-139842",
-        "pkg": "perl-base",
+        "pkg": "perl-modules-5.36",
         "installedVersion": "5.36.0-7+deb12u4",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "File::Path versions before 2.21 for Perl allow CPU and memory exhausti ..."
       },
       {
         "id": "CVE-2026-139843",
-        "pkg": "perl-base",
+        "pkg": "perl-modules-5.36",
         "installedVersion": "5.36.0-7+deb12u4",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "File::Path versions before 2.21 for Perl allow memory exhaustion via a ..."
       },
       {
         "id": "CVE-2026-139845",
-        "pkg": "perl-base",
+        "pkg": "perl-modules-5.36",
         "installedVersion": "5.36.0-7+deb12u4",
         "fixedVersion": "None",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "title": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinit ..."
-      },
-      {
-        "id": "CVE-2026-151128",
-        "pkg": "perl-base",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Module::Load versions before 0.40 for Perl allow code injection throug ..."
-      },
-      {
-        "id": "CVE-2026-151129",
-        "pkg": "perl-base",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outsi ..."
       },
       {
         "id": "CVE-2026-148636",
@@ -10714,6 +10810,22 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to ..."
+      },
+      {
+        "id": "CVE-2026-151128",
+        "pkg": "perl-modules-5.36",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Module::Load versions before 0.40 for Perl allow code injection throug ..."
+      },
+      {
+        "id": "CVE-2026-151129",
+        "pkg": "perl-modules-5.36",
+        "installedVersion": "5.36.0-7+deb12u4",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outsi ..."
       },
       {
         "id": "CVE-2026-15534",
@@ -10754,54 +10866,6 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "http-tiny: perl: insecure TLS cert default"
-      },
-      {
-        "id": "CVE-2026-139841",
-        "pkg": "perl-modules-5.36",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "File::Path versions before 2.21 for Perl change the mode or owner of a ..."
-      },
-      {
-        "id": "CVE-2026-139842",
-        "pkg": "perl-modules-5.36",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "File::Path versions before 2.21 for Perl allow CPU and memory exhausti ..."
-      },
-      {
-        "id": "CVE-2026-139843",
-        "pkg": "perl-modules-5.36",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "File::Path versions before 2.21 for Perl allow memory exhaustion via a ..."
-      },
-      {
-        "id": "CVE-2026-139845",
-        "pkg": "perl-modules-5.36",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinit ..."
-      },
-      {
-        "id": "CVE-2026-151128",
-        "pkg": "perl-modules-5.36",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Module::Load versions before 0.40 for Perl allow code injection throug ..."
-      },
-      {
-        "id": "CVE-2026-151129",
-        "pkg": "perl-modules-5.36",
-        "installedVersion": "5.36.0-7+deb12u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outsi ..."
       },
       {
         "id": "CVE-2023-4016",
@@ -12006,7 +12070,7 @@
         "installedVersion": "7.5.4",
         "fixedVersion": "5.7.3, 6.3.2, 7.8.6",
         "severity": "MEDIUM",
-        "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+        "title": "node-semver is the semver parser for node. Prior to versions 5.7.3, 6. ..."
       },
       {
         "id": "CVE-2026-140118",

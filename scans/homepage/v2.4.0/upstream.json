@@ -1,8 +1,16 @@
 {
-  "scannedAt": "2026-12-17T07:00:52.887Z",
+  "scannedAt": "2026-12-18T06:20:25.858Z",
   "system": {
-    "total": 47,
+    "total": 62,
     "cves": [
+      {
+        "id": "CVE-2026-124747",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "HIGH",
+        "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
+      },
       {
         "id": "CVE-2026-140044",
         "pkg": "busybox",
@@ -12,12 +20,84 @@
         "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
       },
       {
+        "id": "CVE-2026-38754",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r33",
+        "severity": "HIGH",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
+      },
+      {
+        "id": "CVE-2026-38753",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r34",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function"
+      },
+      {
+        "id": "CVE-2026-38755",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in evalcommand() function"
+      },
+      {
+        "id": "CVE-2025-60876",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "LOW",
+        "title": "busybox: BusyBox wget: HTTP request-target allows header injection"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "HIGH",
+        "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
+      },
+      {
         "id": "CVE-2026-140044",
         "pkg": "busybox-binsh",
         "installedVersion": "1.37.0-r31",
         "fixedVersion": "1.37.0-r32",
         "severity": "HIGH",
         "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
+      },
+      {
+        "id": "CVE-2026-38754",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r33",
+        "severity": "HIGH",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
+      },
+      {
+        "id": "CVE-2026-38753",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r34",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function"
+      },
+      {
+        "id": "CVE-2026-38755",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in evalcommand() function"
+      },
+      {
+        "id": "CVE-2025-60876",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "LOW",
+        "title": "busybox: BusyBox wget: HTTP request-target allows header injection"
       },
       {
         "id": "CVE-2026-14456",
@@ -356,12 +436,52 @@
         "title": "musl: musl: Arbitrary code execution via integer overflow in regcomp"
       },
       {
+        "id": "CVE-2026-124747",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "HIGH",
+        "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
+      },
+      {
         "id": "CVE-2026-140044",
         "pkg": "ssl_client",
         "installedVersion": "1.37.0-r31",
         "fixedVersion": "1.37.0-r32",
         "severity": "HIGH",
         "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
+      },
+      {
+        "id": "CVE-2026-38754",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r33",
+        "severity": "HIGH",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
+      },
+      {
+        "id": "CVE-2026-38753",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r34",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function"
+      },
+      {
+        "id": "CVE-2026-38755",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in evalcommand() function"
+      },
+      {
+        "id": "CVE-2025-60876",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "LOW",
+        "title": "busybox: BusyBox wget: HTTP request-target allows header injection"
       },
       {
         "id": "CVE-2026-85091",
@@ -782,7 +902,7 @@
         "installedVersion": "7.7.4",
         "fixedVersion": "5.7.3, 6.3.2, 7.8.6",
         "severity": "MEDIUM",
-        "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+        "title": "node-semver is the semver parser for node. Prior to versions 5.7.3, 6. ..."
       },
       {
         "id": "CVE-2026-137201",
@@ -790,7 +910,7 @@
         "installedVersion": "7.8.5",
         "fixedVersion": "5.7.3, 6.3.2, 7.8.6",
         "severity": "MEDIUM",
-        "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+        "title": "node-semver is the semver parser for node. Prior to versions 5.7.3, 6. ..."
       },
       {
         "id": "GHSA-wq5f-xc86-pv6w",

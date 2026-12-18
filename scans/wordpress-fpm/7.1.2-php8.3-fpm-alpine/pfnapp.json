@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-17T06:52:53.499Z",
+  "scannedAt": "2026-12-18T06:14:18.306Z",
   "system": {
-    "total": 131,
+    "total": 155,
     "cves": [
       {
         "id": "CVE-2026-111497",
@@ -12,6 +12,14 @@
         "title": "brotli: Out-of-Bounds Write in Google Brotli Decoder"
       },
       {
+        "id": "CVE-2026-124747",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "HIGH",
+        "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
+      },
+      {
         "id": "CVE-2026-140044",
         "pkg": "busybox",
         "installedVersion": "1.37.0-r31",
@@ -20,12 +28,156 @@
         "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
       },
       {
+        "id": "CVE-2026-38754",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r33",
+        "severity": "HIGH",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
+      },
+      {
+        "id": "CVE-2026-38753",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r34",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function"
+      },
+      {
+        "id": "CVE-2026-38755",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in evalcommand() function"
+      },
+      {
+        "id": "CVE-2025-60876",
+        "pkg": "busybox",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "LOW",
+        "title": "busybox: BusyBox wget: HTTP request-target allows header injection"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "HIGH",
+        "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
+      },
+      {
         "id": "CVE-2026-140044",
         "pkg": "busybox-binsh",
         "installedVersion": "1.37.0-r31",
         "fixedVersion": "1.37.0-r32",
         "severity": "HIGH",
         "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
+      },
+      {
+        "id": "CVE-2026-38754",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r33",
+        "severity": "HIGH",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
+      },
+      {
+        "id": "CVE-2026-38753",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r34",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function"
+      },
+      {
+        "id": "CVE-2026-38755",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in evalcommand() function"
+      },
+      {
+        "id": "CVE-2025-60876",
+        "pkg": "busybox-binsh",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "LOW",
+        "title": "busybox: BusyBox wget: HTTP request-target allows header injection"
+      },
+      {
+        "id": "CVE-2026-107655",
+        "pkg": "cups-libs",
+        "installedVersion": "2.4.19-r0",
+        "fixedVersion": "2.4.21-r0",
+        "severity": "MEDIUM",
+        "title": "cups: NULL pointer dereference via embedded job ticket comments allows remote denial of service"
+      },
+      {
+        "id": "CVE-2026-107885",
+        "pkg": "cups-libs",
+        "installedVersion": "2.4.19-r0",
+        "fixedVersion": "2.4.21-r0",
+        "severity": "MEDIUM",
+        "title": "cups: cups: Denial of Service via improper job submission timeout handling"
+      },
+      {
+        "id": "CVE-2026-118978",
+        "pkg": "cups-libs",
+        "installedVersion": "2.4.19-r0",
+        "fixedVersion": "2.4.21-r0",
+        "severity": "MEDIUM",
+        "title": "cups: Denial of service through inadequate timeouts for stalled chunked HTTP requests"
+      },
+      {
+        "id": "CVE-2026-61702",
+        "pkg": "cups-libs",
+        "installedVersion": "2.4.19-r0",
+        "fixedVersion": "2.4.20-r0",
+        "severity": "MEDIUM",
+        "title": "cups: cups: Information disclosure via path traversal in banner processing"
+      },
+      {
+        "id": "CVE-2026-87875",
+        "pkg": "cups-libs",
+        "installedVersion": "2.4.19-r0",
+        "fixedVersion": "2.4.20-r0",
+        "severity": "MEDIUM",
+        "title": "cups: OpenPrinting CUPS: Heap out-of-bounds read in cupsUTF32ToUTF8() via missing source-length bound"
+      },
+      {
+        "id": "CVE-2026-105326",
+        "pkg": "cups-libs",
+        "installedVersion": "2.4.19-r0",
+        "fixedVersion": "2.4.20-r0",
+        "severity": "LOW",
+        "title": "cups: cups: argument injection in mailto notifier via notify-recipient-uri"
+      },
+      {
+        "id": "CVE-2026-55467",
+        "pkg": "cups-libs",
+        "installedVersion": "2.4.19-r0",
+        "fixedVersion": "2.4.20-r0",
+        "severity": "LOW",
+        "title": "cups: cups: Denial of Service via unsanitized fax job attributes"
+      },
+      {
+        "id": "CVE-2026-87876",
+        "pkg": "cups-libs",
+        "installedVersion": "2.4.19-r0",
+        "fixedVersion": "2.4.20-r0",
+        "severity": "LOW",
+        "title": "cups: OpenPrinting CUPS: Remaining case-insensitive username matching in scheduler side paths (CVE-2026-27447 follow-up)"
+      },
+      {
+        "id": "CVE-2025-55480",
+        "pkg": "cups-libs",
+        "installedVersion": "2.4.19-r0",
+        "fixedVersion": "2.4.20-r0",
+        "severity": "UNKNOWN",
+        "title": "Title Not Available"
       },
       {
         "id": "CVE-2026-92392",
@@ -273,7 +425,7 @@
         "installedVersion": "1.16.2-r2",
         "fixedVersion": "1.16.6-r0",
         "severity": "UNKNOWN",
-        "title": "Title Not Available"
+        "title": "CVE-2026-129257"
       },
       {
         "id": "CVE-2026-39919",
@@ -1020,12 +1172,52 @@
         "title": "sqlite: sqlite: Authorization bypass via USING clause in JOIN queries"
       },
       {
+        "id": "CVE-2026-124747",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "HIGH",
+        "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
+      },
+      {
         "id": "CVE-2026-140044",
         "pkg": "ssl_client",
         "installedVersion": "1.37.0-r31",
         "fixedVersion": "1.37.0-r32",
         "severity": "HIGH",
         "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
+      },
+      {
+        "id": "CVE-2026-38754",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r33",
+        "severity": "HIGH",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
+      },
+      {
+        "id": "CVE-2026-38753",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r34",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function"
+      },
+      {
+        "id": "CVE-2026-38755",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "MEDIUM",
+        "title": "busybox: Busybox: Denial of Service via heap overflow in evalcommand() function"
+      },
+      {
+        "id": "CVE-2025-60876",
+        "pkg": "ssl_client",
+        "installedVersion": "1.37.0-r31",
+        "fixedVersion": "1.37.0-r35",
+        "severity": "LOW",
+        "title": "busybox: BusyBox wget: HTTP request-target allows header injection"
       },
       {
         "id": "CVE-2026-4775",

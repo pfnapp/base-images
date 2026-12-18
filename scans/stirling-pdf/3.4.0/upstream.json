@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-17T06:59:34.520Z",
+  "scannedAt": "2026-12-18T06:19:12.433Z",
   "system": {
-    "total": 886,
+    "total": 883,
     "cves": [
       {
         "id": "CVE-2026-109518",
@@ -18,14 +18,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "curl: curl -OJ truncate without filename"
-      },
-      {
-        "id": "CVE-2026-124334",
-        "pkg": "curl",
-        "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "curl: SCP upload failure ignored"
       },
       {
         "id": "CVE-2026-125700",
@@ -2756,14 +2748,6 @@
         "title": "curl: curl -OJ truncate without filename"
       },
       {
-        "id": "CVE-2026-124334",
-        "pkg": "libcurl3t64-gnutls",
-        "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "curl: SCP upload failure ignored"
-      },
-      {
         "id": "CVE-2026-125700",
         "pkg": "libcurl3t64-gnutls",
         "installedVersion": "8.5.0-2ubuntu10.16",
@@ -2786,14 +2770,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "curl: curl -OJ truncate without filename"
-      },
-      {
-        "id": "CVE-2026-124334",
-        "pkg": "libcurl4t64",
-        "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "curl: SCP upload failure ignored"
       },
       {
         "id": "CVE-2026-125700",
@@ -3617,7 +3593,7 @@
         "installedVersion": "1.24.2-1ubuntu0.5",
         "fixedVersion": "1.24.2-1ubuntu0.9",
         "severity": "MEDIUM",
-        "title": "Title Not Available"
+        "title": "gstreamer1: gstreamer: denial of service through crafted MIKEY security policy data in SDP key management attributes"
       },
       {
         "id": "CVE-2026-85150",
@@ -3642,6 +3618,14 @@
         "fixedVersion": "1.24.2-1ubuntu0.2",
         "severity": "MEDIUM",
         "title": "gstreamer: gstreamer: Use-after-free in GStreamer core buffer value deserialization"
+      },
+      {
+        "id": "CVE-2026-145199",
+        "pkg": "libgstreamer1.0-0",
+        "installedVersion": "1.24.2-1ubuntu0.1",
+        "fixedVersion": "1.24.2-1ubuntu0.3",
+        "severity": "MEDIUM",
+        "title": "gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion"
       },
       {
         "id": "CVE-2026-22693",
@@ -4404,14 +4388,6 @@
         "title": "openjpeg2: openjpeg2: Denial of Service via infinite loop in OpenJPIP server"
       },
       {
-        "id": "CVE-2026-121876",
-        "pkg": "libpam-systemd",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
-      },
-      {
         "id": "CVE-2026-40228",
         "pkg": "libpam-systemd",
         "installedVersion": "255.4-1ubuntu8.18",
@@ -4481,7 +4457,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler pdfdetach 24.03.0 through 26.11.0 contains a path traversal vulnerability in utils..."
+        "title": "poppler: poppler: Arbitrary file write via path traversal in pdfdetach"
       },
       {
         "id": "CVE-2026-131843",
@@ -4489,7 +4465,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler pdftohtml through 26.11.0 contains a cross-site scripting vulnerability in HtmlLink:..."
+        "title": "poppler: poppler: Cross-site scripting via unescaped link annotation URIs in pdftohtml"
       },
       {
         "id": "CVE-2026-131844",
@@ -4497,7 +4473,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler through 26.11.0 contains an uncontrolled memory allocation vulnerability in the libcurl..."
+        "title": "poppler: poppler: Denial of service via untrusted HTTP Content-Length header"
       },
       {
         "id": "CVE-2026-131845",
@@ -4505,7 +4481,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler 21.01.0 through 26.11.0 contains a time-of-check time-of- ..."
+        "title": "poppler: poppler: Document signature spoofing via race condition in document signing"
       },
       {
         "id": "CVE-2026-131846",
@@ -4513,7 +4489,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler 0.76.1 through 26.11.0 contains a heap-based buffer overflow in SplashOutputDev:..."
+        "title": "poppler: poppler: Denial of Service via heap-based buffer overflow during image rendering"
       },
       {
         "id": "CVE-2026-131847",
@@ -4521,7 +4497,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler through 26.11.0 contains a use-after-free vulnerability i ..."
+        "title": "poppler: poppler: Denial of Service via use-after-free during signature verification"
       },
       {
         "id": "CVE-2026-93311",
@@ -5772,28 +5748,12 @@
         "title": "FFmpeg: Double-Free Vulnerability in FFmpeg TensorFlow DNN Backend"
       },
       {
-        "id": "CVE-2026-121876",
-        "pkg": "libsystemd-shared",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
-      },
-      {
         "id": "CVE-2026-40228",
         "pkg": "libsystemd-shared",
         "installedVersion": "255.4-1ubuntu8.18",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "systemd: systemd-journald: Unintended output to user terminals via logger command"
-      },
-      {
-        "id": "CVE-2026-121876",
-        "pkg": "libsystemd0",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
       },
       {
         "id": "CVE-2026-40228",
@@ -5930,14 +5890,6 @@
         "fixedVersion": "4.5.1+git230720-4ubuntu2.6",
         "severity": "MEDIUM",
         "title": "libtiff: libtiff: Arbitrary code execution or denial of service via signed integer overflow in TIFF file processing"
-      },
-      {
-        "id": "CVE-2026-121876",
-        "pkg": "libudev1",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
       },
       {
         "id": "CVE-2026-40228",
@@ -6407,7 +6359,7 @@
         "id": "CVE-2026-150246",
         "pkg": "login",
         "installedVersion": "1:4.13+dfsg1-4ubuntu3.2",
-        "fixedVersion": "None",
+        "fixedVersion": "1:4.13+dfsg1-4ubuntu3.4",
         "severity": "HIGH",
         "title": "shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root"
       },
@@ -6479,7 +6431,7 @@
         "id": "CVE-2026-150246",
         "pkg": "passwd",
         "installedVersion": "1:4.13+dfsg1-4ubuntu3.2",
-        "fixedVersion": "None",
+        "fixedVersion": "1:4.13+dfsg1-4ubuntu3.4",
         "severity": "HIGH",
         "title": "shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root"
       },
@@ -6492,12 +6444,60 @@
         "title": "shadow-utils: Default subordinate ID configuration in /etc/login.defs could lead to compromise"
       },
       {
+        "id": "CVE-2026-139841",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions before 2.21 for Perl change the mode or owner of a ..."
+      },
+      {
+        "id": "CVE-2026-139842",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions before 2.21 for Perl allow CPU and memory exhausti ..."
+      },
+      {
+        "id": "CVE-2026-139843",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions before 2.21 for Perl allow memory exhaustion via a ..."
+      },
+      {
+        "id": "CVE-2026-139845",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinit ..."
+      },
+      {
         "id": "CVE-2026-148636",
         "pkg": "perl-base",
         "installedVersion": "5.38.2-3.2ubuntu0.6",
         "fixedVersion": "5.38.2-3.2ubuntu0.8",
         "severity": "MEDIUM",
         "title": "CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to ..."
+      },
+      {
+        "id": "CVE-2026-151128",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Module::Load versions before 0.40 for Perl allow code injection throug ..."
+      },
+      {
+        "id": "CVE-2026-151129",
+        "pkg": "perl-base",
+        "installedVersion": "5.38.2-3.2ubuntu0.6",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outsi ..."
       },
       {
         "id": "CVE-2026-40558",
@@ -6521,7 +6521,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler pdfdetach 24.03.0 through 26.11.0 contains a path traversal vulnerability in utils..."
+        "title": "poppler: poppler: Arbitrary file write via path traversal in pdfdetach"
       },
       {
         "id": "CVE-2026-131843",
@@ -6529,7 +6529,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler pdftohtml through 26.11.0 contains a cross-site scripting vulnerability in HtmlLink:..."
+        "title": "poppler: poppler: Cross-site scripting via unescaped link annotation URIs in pdftohtml"
       },
       {
         "id": "CVE-2026-131844",
@@ -6537,7 +6537,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler through 26.11.0 contains an uncontrolled memory allocation vulnerability in the libcurl..."
+        "title": "poppler: poppler: Denial of service via untrusted HTTP Content-Length header"
       },
       {
         "id": "CVE-2026-131845",
@@ -6545,7 +6545,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler 21.01.0 through 26.11.0 contains a time-of-check time-of- ..."
+        "title": "poppler: poppler: Document signature spoofing via race condition in document signing"
       },
       {
         "id": "CVE-2026-131846",
@@ -6553,7 +6553,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler 0.76.1 through 26.11.0 contains a heap-based buffer overflow in SplashOutputDev:..."
+        "title": "poppler: poppler: Denial of Service via heap-based buffer overflow during image rendering"
       },
       {
         "id": "CVE-2026-131847",
@@ -6561,7 +6561,7 @@
         "installedVersion": "24.02.0-1ubuntu9.11",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "Poppler through 26.11.0 contains a use-after-free vulnerability i ..."
+        "title": "poppler: poppler: Denial of Service via use-after-free during signature verification"
       },
       {
         "id": "CVE-2026-93311",
@@ -6924,14 +6924,6 @@
         "title": "python: Python tarfile module: Security filter bypass allows arbitrary file write"
       },
       {
-        "id": "CVE-2026-121876",
-        "pkg": "systemd",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
-      },
-      {
         "id": "CVE-2026-40228",
         "pkg": "systemd",
         "installedVersion": "255.4-1ubuntu8.18",
@@ -6940,28 +6932,12 @@
         "title": "systemd: systemd-journald: Unintended output to user terminals via logger command"
       },
       {
-        "id": "CVE-2026-121876",
-        "pkg": "systemd-dev",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
-      },
-      {
         "id": "CVE-2026-40228",
         "pkg": "systemd-dev",
         "installedVersion": "255.4-1ubuntu8.18",
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "systemd: systemd-journald: Unintended output to user terminals via logger command"
-      },
-      {
-        "id": "CVE-2026-121876",
-        "pkg": "systemd-sysv",
-        "installedVersion": "255.4-1ubuntu8.18",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)"
       },
       {
         "id": "CVE-2026-40228",
