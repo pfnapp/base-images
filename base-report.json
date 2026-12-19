@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-18T06:20:38.665Z",
+  "generatedAt": "2026-12-19T06:00:43.862Z",
   "scanner": "Aqua Trivy",
   "summary": {
     "totalImages": 10,
@@ -32,11 +32,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -48,33 +48,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -92,11 +65,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -122,11 +122,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -138,33 +138,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -182,11 +155,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2028-04-30",
             "isEol": false,
@@ -212,11 +212,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -228,33 +228,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -272,11 +245,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2029-04-30",
             "isEol": false,
@@ -366,7 +366,7 @@
           ],
           "posture": "CRITICAL RISK",
           "postureBadge": "🔴",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2025-04-30",
             "isEol": false,
@@ -392,11 +392,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -408,33 +408,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -452,11 +425,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -491,11 +491,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -506,38 +506,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2026-12-31",
             "isEol": false,
@@ -563,11 +535,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -578,38 +550,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2027-12-31",
             "isEol": false,
@@ -635,11 +579,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -650,38 +594,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2028-12-31",
             "isEol": false,
@@ -707,11 +623,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -722,38 +638,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2029-12-31",
             "isEol": false,
@@ -797,7 +685,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2022-11-28",
             "isEol": true,
@@ -841,7 +729,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2025-12-31",
             "isEol": true,
@@ -894,7 +782,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": null,
             "isEol": false,
@@ -920,11 +808,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -935,38 +823,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r34",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r34",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.37.0-r34",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": null,
             "isEol": false,
@@ -1002,10 +862,10 @@
             "system": {
               "critical": 0,
               "high": 62,
-              "medium": 188,
+              "medium": 196,
               "low": 177,
               "fixable": 0,
-              "total": 446
+              "total": 450
             },
             "app": {
               "critical": 0,
@@ -1065,7 +925,7 @@
           ],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2027-10-31",
             "isEol": false,
@@ -1092,10 +952,10 @@
             "system": {
               "critical": 0,
               "high": 62,
-              "medium": 188,
+              "medium": 196,
               "low": 177,
               "fixable": 0,
-              "total": 446
+              "total": 450
             },
             "app": {
               "critical": 0,
@@ -1155,7 +1015,7 @@
           ],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2028-10-31",
             "isEol": false,
@@ -1190,11 +1050,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -1207,39 +1067,12 @@
           },
           "topCves": [
             {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r34",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r34",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.37.0-r34",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
               "id": "CVE-2026-97044",
               "pkg": "stdlib",
               "installedVersion": "v1.25.14",
               "fixedVersion": "1.26.12, 1.27.5",
               "severity": "HIGH",
-              "title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ...",
+              "title": "net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
               "layer": "app"
             },
             {
@@ -1250,11 +1083,38 @@
               "severity": "HIGH",
               "title": "A malicious backend returning a very large number of trailers could ca ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-97048",
+              "pkg": "stdlib",
+              "installedVersion": "v1.25.14",
+              "fixedVersion": "1.26.12, 1.27.5",
+              "severity": "HIGH",
+              "title": "A maliciously-crafted Content-Type or Content-Disposition header could ...",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-97049",
+              "pkg": "stdlib",
+              "installedVersion": "v1.25.14",
+              "fixedVersion": "1.26.12, 1.27.5",
+              "severity": "HIGH",
+              "title": "A Content-Disposition header containing a small field and/or file name ...",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-97053",
+              "pkg": "stdlib",
+              "installedVersion": "v1.25.14",
+              "fixedVersion": "1.26.12, 1.27.5",
+              "severity": "HIGH",
+              "title": "Under certain circumstances, an HTTPS proxy could observe the content  ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2026-08-19",
             "isEol": true,
@@ -1280,11 +1140,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -1295,38 +1155,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": null,
             "isEol": false,
@@ -1352,11 +1184,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -1367,38 +1199,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": null,
             "isEol": false,
@@ -1433,11 +1237,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -1448,38 +1252,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r34",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r34",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.37.0-r34",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2029-01-31",
             "isEol": false,
@@ -1505,11 +1281,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -1520,38 +1296,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r34",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r34",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.37.0-r34",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2031-09-30",
             "isEol": false,
@@ -1587,11 +1335,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -1603,33 +1351,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -1647,11 +1368,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -1677,11 +1425,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -1693,33 +1441,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -1737,11 +1458,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -1767,11 +1515,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -1783,33 +1531,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -1827,11 +1548,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2028-04-30",
             "isEol": false,
@@ -1921,7 +1669,7 @@
           ],
           "posture": "CRITICAL RISK",
           "postureBadge": "🔴",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2025-04-30",
             "isEol": false,
@@ -1947,11 +1695,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -1963,33 +1711,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2007,11 +1728,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -2037,11 +1785,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -2053,33 +1801,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2097,11 +1818,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -2191,7 +1939,7 @@
           ],
           "posture": "CRITICAL RISK",
           "postureBadge": "🔴",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2025-04-30",
             "isEol": false,
@@ -2217,11 +1965,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -2233,33 +1981,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2277,11 +1998,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -2360,7 +2108,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2025-12-31",
             "isEol": true,
@@ -2386,11 +2134,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -2401,38 +2149,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2026-12-31",
             "isEol": false,
@@ -2458,11 +2178,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -2473,38 +2193,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2027-12-31",
             "isEol": false,
@@ -2530,11 +2222,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -2545,38 +2237,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2028-12-31",
             "isEol": false,
@@ -2602,11 +2266,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -2617,38 +2281,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2029-12-31",
             "isEol": false,
@@ -2719,11 +2355,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -2735,33 +2371,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2779,11 +2388,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -2809,11 +2445,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -2825,33 +2461,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2869,11 +2478,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -2899,11 +2535,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -2915,33 +2551,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2959,11 +2568,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2028-04-30",
             "isEol": false,
@@ -2989,11 +2625,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -3005,33 +2641,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -3049,11 +2658,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -3079,11 +2715,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -3095,33 +2731,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -3139,11 +2748,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -3233,7 +2869,7 @@
           ],
           "posture": "CRITICAL RISK",
           "postureBadge": "🔴",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2025-04-30",
             "isEol": false,
@@ -3259,11 +2895,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -3275,33 +2911,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.37.0-r33",
-              "fixedVersion": "1.37.0-r34",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -3319,11 +2928,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -3349,11 +2985,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -3365,33 +3001,6 @@
             }
           },
           "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.38.0-r10",
-              "fixedVersion": "1.38.0-r12",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -3409,11 +3018,38 @@
               "severity": "HIGH",
               "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140229",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140230",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+              "layer": "app"
+            },
+            {
+              "id": "CVE-2026-140231",
+              "pkg": "tar",
+              "installedVersion": "7.5.22",
+              "fixedVersion": "8.0.0",
+              "severity": "HIGH",
+              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -3474,11 +3110,11 @@
           "vulnerabilities": {
             "system": {
               "critical": 0,
-              "high": 3,
-              "medium": 3,
-              "low": 3,
-              "fixable": 9,
-              "total": 9
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "fixable": 0,
+              "total": 0
             },
             "app": {
               "critical": 0,
@@ -3489,38 +3125,10 @@
               "total": 0
             }
           },
-          "topCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r23",
-              "fixedVersion": "1.37.0-r24",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r23",
-              "fixedVersion": "1.37.0-r24",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "ssl_client",
-              "installedVersion": "1.37.0-r23",
-              "fixedVersion": "1.37.0-r24",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size",
-              "layer": "system"
-            }
-          ],
+          "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-18T06:20:38.665Z",
+          "scannedAt": "2026-12-19T06:00:43.862Z",
           "eol": {
             "date": null,
             "isEol": false,

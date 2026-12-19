@@ -1,13 +1,13 @@
 {
-  "scannedAt": "2026-12-18T06:18:49.459Z",
+  "scannedAt": "2026-12-19T05:59:20.342Z",
   "system": {
-    "total": 688,
+    "total": 706,
     "cves": [
       {
         "id": "CVE-2026-111951",
         "pkg": "curl",
         "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
+        "fixedVersion": "8.5.0-2ubuntu10.17",
         "severity": "MEDIUM",
         "title": "curl: curl -OJ truncate without filename"
       },
@@ -15,7 +15,7 @@
         "id": "CVE-2026-125700",
         "pkg": "curl",
         "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
+        "fixedVersion": "8.5.0-2ubuntu10.17",
         "severity": "MEDIUM",
         "title": "curl: borrowed header list duphandle UAF"
       },
@@ -23,7 +23,7 @@
         "id": "CVE-2026-8926",
         "pkg": "curl",
         "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
+        "fixedVersion": "8.5.0-2ubuntu10.17",
         "severity": "LOW",
         "title": "curl: curl: Information disclosure via incorrect .netrc password lookup"
       },
@@ -1660,6 +1660,22 @@
         "title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ..."
       },
       {
+        "id": "CVE-2026-146837",
+        "pkg": "libc-bin",
+        "installedVersion": "2.39-0ubuntu8.12",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
+      },
+      {
+        "id": "CVE-2026-146838",
+        "pkg": "libc-bin",
+        "installedVersion": "2.39-0ubuntu8.12",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
+      },
+      {
         "id": "CVE-2026-136270",
         "pkg": "libc6",
         "installedVersion": "2.39-0ubuntu8.12",
@@ -1722,6 +1738,22 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ..."
+      },
+      {
+        "id": "CVE-2026-146837",
+        "pkg": "libc6",
+        "installedVersion": "2.39-0ubuntu8.12",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
+      },
+      {
+        "id": "CVE-2026-146838",
+        "pkg": "libc6",
+        "installedVersion": "2.39-0ubuntu8.12",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2017-7475",
@@ -1815,7 +1847,7 @@
         "id": "CVE-2026-111951",
         "pkg": "libcurl3t64-gnutls",
         "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
+        "fixedVersion": "8.5.0-2ubuntu10.17",
         "severity": "MEDIUM",
         "title": "curl: curl -OJ truncate without filename"
       },
@@ -1823,7 +1855,7 @@
         "id": "CVE-2026-125700",
         "pkg": "libcurl3t64-gnutls",
         "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
+        "fixedVersion": "8.5.0-2ubuntu10.17",
         "severity": "MEDIUM",
         "title": "curl: borrowed header list duphandle UAF"
       },
@@ -1831,7 +1863,7 @@
         "id": "CVE-2026-8926",
         "pkg": "libcurl3t64-gnutls",
         "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
+        "fixedVersion": "8.5.0-2ubuntu10.17",
         "severity": "LOW",
         "title": "curl: curl: Information disclosure via incorrect .netrc password lookup"
       },
@@ -1839,7 +1871,7 @@
         "id": "CVE-2026-111951",
         "pkg": "libcurl4t64",
         "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
+        "fixedVersion": "8.5.0-2ubuntu10.17",
         "severity": "MEDIUM",
         "title": "curl: curl -OJ truncate without filename"
       },
@@ -1847,7 +1879,7 @@
         "id": "CVE-2026-125700",
         "pkg": "libcurl4t64",
         "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
+        "fixedVersion": "8.5.0-2ubuntu10.17",
         "severity": "MEDIUM",
         "title": "curl: borrowed header list duphandle UAF"
       },
@@ -1855,7 +1887,7 @@
         "id": "CVE-2026-8926",
         "pkg": "libcurl4t64",
         "installedVersion": "8.5.0-2ubuntu10.16",
-        "fixedVersion": "None",
+        "fixedVersion": "8.5.0-2ubuntu10.17",
         "severity": "LOW",
         "title": "curl: curl: Information disclosure via incorrect .netrc password lookup"
       },
@@ -2332,6 +2364,30 @@
         "title": "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
       },
       {
+        "id": "CVE-2026-137717",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
         "id": "CVE-2026-71199",
         "pkg": "libgssapi-krb5-2",
         "installedVersion": "1.20.1-6ubuntu2.10",
@@ -2516,6 +2572,30 @@
         "title": "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
       },
       {
+        "id": "CVE-2026-137717",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
         "id": "CVE-2026-71199",
         "pkg": "libk5crypto3",
         "installedVersion": "1.20.1-6ubuntu2.10",
@@ -2660,6 +2740,30 @@
         "title": "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
       },
       {
+        "id": "CVE-2026-137717",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
         "id": "CVE-2026-71199",
         "pkg": "libkrb5-3",
         "installedVersion": "1.20.1-6ubuntu2.10",
@@ -2802,6 +2906,30 @@
         "fixedVersion": "1.20.1-6ubuntu2.12",
         "severity": "MEDIUM",
         "title": "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
+      },
+      {
+        "id": "CVE-2026-137717",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
+      },
+      {
+        "id": "CVE-2026-144714",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
       },
       {
         "id": "CVE-2026-71199",
@@ -4828,6 +4956,22 @@
         "title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ..."
       },
       {
+        "id": "CVE-2026-146837",
+        "pkg": "locales",
+        "installedVersion": "2.39-0ubuntu8.12",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
+      },
+      {
+        "id": "CVE-2026-146838",
+        "pkg": "locales",
+        "installedVersion": "2.39-0ubuntu8.12",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
+      },
+      {
         "id": "CVE-2026-150246",
         "pkg": "login",
         "installedVersion": "1:4.13+dfsg1-4ubuntu3.2",
@@ -4919,7 +5063,7 @@
         "id": "CVE-2026-139841",
         "pkg": "perl-base",
         "installedVersion": "5.38.2-3.2ubuntu0.7",
-        "fixedVersion": "None",
+        "fixedVersion": "5.38.2-3.2ubuntu0.9",
         "severity": "MEDIUM",
         "title": "File::Path versions before 2.21 for Perl change the mode or owner of a ..."
       },
@@ -4927,7 +5071,7 @@
         "id": "CVE-2026-139842",
         "pkg": "perl-base",
         "installedVersion": "5.38.2-3.2ubuntu0.7",
-        "fixedVersion": "None",
+        "fixedVersion": "5.38.2-3.2ubuntu0.9",
         "severity": "MEDIUM",
         "title": "File::Path versions before 2.21 for Perl allow CPU and memory exhausti ..."
       },
@@ -4935,7 +5079,7 @@
         "id": "CVE-2026-139843",
         "pkg": "perl-base",
         "installedVersion": "5.38.2-3.2ubuntu0.7",
-        "fixedVersion": "None",
+        "fixedVersion": "5.38.2-3.2ubuntu0.9",
         "severity": "MEDIUM",
         "title": "File::Path versions before 2.21 for Perl allow memory exhaustion via a ..."
       },
@@ -4943,7 +5087,7 @@
         "id": "CVE-2026-139845",
         "pkg": "perl-base",
         "installedVersion": "5.38.2-3.2ubuntu0.7",
-        "fixedVersion": "None",
+        "fixedVersion": "5.38.2-3.2ubuntu0.9",
         "severity": "MEDIUM",
         "title": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinit ..."
       },
@@ -4959,7 +5103,7 @@
         "id": "CVE-2026-151128",
         "pkg": "perl-base",
         "installedVersion": "5.38.2-3.2ubuntu0.7",
-        "fixedVersion": "None",
+        "fixedVersion": "5.38.2-3.2ubuntu0.9",
         "severity": "MEDIUM",
         "title": "Module::Load versions before 0.40 for Perl allow code injection throug ..."
       },
@@ -4967,7 +5111,7 @@
         "id": "CVE-2026-151129",
         "pkg": "perl-base",
         "installedVersion": "5.38.2-3.2ubuntu0.7",
-        "fixedVersion": "None",
+        "fixedVersion": "5.38.2-3.2ubuntu0.9",
         "severity": "MEDIUM",
         "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outsi ..."
       },
