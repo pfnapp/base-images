@@ -171,13 +171,18 @@
       "image": "openclaw/openclaw",
       "tag_pattern": "^[0-9]{4}\\.[0-9]+\\.[0-9]+$",
       "active_versions": [
+        "2026.12.16",
         "2026.12.15",
         "2026.12.14",
         "2026.12.13",
-        "2026.12.12",
-        "2026.12.11"
+        "2026.12.12"
       ],
       "deprecated_versions": [
+        {
+          "tag": "2026.12.11",
+          "droppedAt": "2026-12-19",
+          "advisory": "UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 2026.12.16 immediately."
+        },
         {
           "tag": "2026.12.10",
           "droppedAt": "2026-12-18",
@@ -733,13 +738,19 @@
       "image": "shlinkio/shlink",
       "tag_pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
       "active_versions": [
+        "5.2.1",
         "5.2.0",
         "5.1.9",
         "5.1.8",
-        "5.1.7",
-        "5.1.6"
+        "5.1.7"
       ],
-      "deprecated_versions": []
+      "deprecated_versions": [
+        {
+          "tag": "5.1.6",
+          "droppedAt": "2026-12-19",
+          "advisory": "UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 5.2.1 immediately."
+        }
+      ]
     },
     {
       "id": "homepage",
