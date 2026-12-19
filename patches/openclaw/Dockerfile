@@ -11,7 +11,7 @@ RUN set -eux; \
     apt-get autoremove -y; \
     rm -rf /var/lib/apt/lists/*
 
-# Replace only installed vulnerable package copies; retain the upstream dependency layout.
+# Replace vulnerable installed package copies while retaining the upstream dependency layout.
 RUN set -eux; \
     for dir in $(find /app/node_modules/.pnpm -type d -path '*/node_modules/dompurify' -prune); do \
       if grep -q '"version": "3\.4\.17"' "$dir/package.json" 2>/dev/null; then \
