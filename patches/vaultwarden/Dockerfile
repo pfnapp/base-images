@@ -1,4 +1,4 @@
-ARG TAG=1.37.5
+ARG TAG=1.38.0
 FROM docker.io/vaultwarden/server:${TAG}
 
 RUN apt-get update \
