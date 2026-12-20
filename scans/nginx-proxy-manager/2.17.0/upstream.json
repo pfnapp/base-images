@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-19T05:59:57.720Z",
+  "scannedAt": "2026-12-20T05:58:42.720Z",
   "system": {
-    "total": 4367,
+    "total": 4366,
     "cves": [
       {
         "id": "CVE-2026-137827",
@@ -10444,6 +10444,22 @@
         "title": "sqlite: sqlite: Arbitrary command execution via .recover command"
       },
       {
+        "id": "CVE-2026-154739",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries"
+      },
+      {
+        "id": "CVE-2026-154740",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5"
+      },
+      {
         "id": "CVE-2026-119371",
         "pkg": "libsqlite3-0",
         "installedVersion": "3.46.1-7+deb13u2",
@@ -10508,6 +10524,22 @@
         "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
       },
       {
+        "id": "CVE-2026-154741",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "sqlite: sqlite: information disclosure via use-after-free in FTS5"
+      },
+      {
+        "id": "CVE-2026-154742",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "sqlite: SQLite: Information disclosure via out-of-bounds read in FTS5 extension"
+      },
+      {
         "id": "CVE-2026-50812",
         "pkg": "libsqlite3-0",
         "installedVersion": "3.46.1-7+deb13u2",
@@ -10554,38 +10586,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "SQLite through 3.55.0 contains a use-after-free vulnerability in the F ..."
-      },
-      {
-        "id": "CVE-2026-154739",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.46.1-7+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow  ..."
-      },
-      {
-        "id": "CVE-2026-154740",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.46.1-7+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow  ..."
-      },
-      {
-        "id": "CVE-2026-154741",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.46.1-7+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite through 3.55.0 built with FTS5 contains a use-after-free vulner ..."
-      },
-      {
-        "id": "CVE-2026-154742",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.46.1-7+deb13u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite through 3.55.0 built with FTS5 contains a heap buffer over-read ..."
       },
       {
         "id": "CVE-2026-107496",
@@ -12588,6 +12588,14 @@
         "title": "kernel: kernel: Denial of Service via use-after-free race condition in RDMA Soft-iWARP driver"
       },
       {
+        "id": "CVE-2026-143556",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.116-1",
+        "fixedVersion": "6.12.121-1",
+        "severity": "HIGH",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
         "id": "CVE-2026-143558",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.116-1",
@@ -13618,22 +13626,6 @@
         "fixedVersion": "6.12.118-1",
         "severity": "HIGH",
         "title": "kernel: kernel: Information disclosure and denial of service via nested VLAN tag processing"
-      },
-      {
-        "id": "CVE-2026-99806",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.116-1",
-        "fixedVersion": "6.12.117-1",
-        "severity": "HIGH",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
-      },
-      {
-        "id": "CVE-2026-99807",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.116-1",
-        "fixedVersion": "6.12.117-1",
-        "severity": "HIGH",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
       },
       {
         "id": "CVE-2026-99809",
@@ -22308,14 +22300,6 @@
         "title": "kernel: kernel: Denial of service via use-after-free in RDMA client event handler initialization"
       },
       {
-        "id": "CVE-2026-143556",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.116-1",
-        "fixedVersion": "6.12.121-1",
-        "severity": "MEDIUM",
-        "title": "kernel: kernel: Denial of Service via deferred memory page reference accumulation"
-      },
-      {
         "id": "CVE-2026-143557",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.116-1",
@@ -23457,7 +23441,7 @@
         "installedVersion": "6.12.116-1",
         "fixedVersion": "6.12.121-1",
         "severity": "MEDIUM",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  f ..."
+        "title": "kernel: kernel: Denial of Service via out-of-bounds write in smscufx driver"
       },
       {
         "id": "CVE-2026-145929",
@@ -24082,14 +24066,6 @@
         "fixedVersion": "6.12.122-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Denial of Service via use-after-free in tracing subsystem"
-      },
-      {
-        "id": "CVE-2026-146060",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.116-1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "kernel: kernel: File system corruption via race condition in NTFS cluster allocation"
       },
       {
         "id": "CVE-2026-146061",
@@ -28980,12 +28956,28 @@
         "title": "kernel: kernel: Denial of Service via use-after-free in io_uring worker cancellation"
       },
       {
+        "id": "CVE-2026-99806",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.116-1",
+        "fixedVersion": "6.12.117-1",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of Service via invalid Bluetooth L2CAP mode changes"
+      },
+      {
+        "id": "CVE-2026-99807",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.116-1",
+        "fixedVersion": "6.12.117-1",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Denial of service via invalid Bluetooth L2CAP transmit window size"
+      },
+      {
         "id": "CVE-2026-99808",
         "pkg": "linux-libc-dev",
         "installedVersion": "6.12.116-1",
         "fixedVersion": "6.12.117-1",
         "severity": "MEDIUM",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+        "title": "kernel: kernel: Denial of Service via invalid Bluetooth L2CAP transmit window size"
       },
       {
         "id": "CVE-2026-99810",
@@ -28994,6 +28986,14 @@
         "fixedVersion": "6.12.121-1",
         "severity": "MEDIUM",
         "title": "kernel: kernel: Unauthorized write access to read-only device memory in VFIO"
+      },
+      {
+        "id": "CVE-2026-99811",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.116-1",
+        "fixedVersion": "6.12.121-1",
+        "severity": "MEDIUM",
+        "title": "kernel: kernel: Unauthorized write access to read-only memory via improper permission check in VFIO CDX"
       },
       {
         "id": "CVE-2026-99813",
@@ -33098,14 +33098,6 @@
         "fixedVersion": "6.12.118-1",
         "severity": "LOW",
         "title": "kernel: kernel: Denial of Service via memory leak in 9P USB gadget transport"
-      },
-      {
-        "id": "CVE-2026-99811",
-        "pkg": "linux-libc-dev",
-        "installedVersion": "6.12.116-1",
-        "fixedVersion": "6.12.121-1",
-        "severity": "LOW",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:  v ..."
       },
       {
         "id": "CVE-2026-99831",

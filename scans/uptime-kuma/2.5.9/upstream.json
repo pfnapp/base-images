@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-19T05:56:10.103Z",
+  "scannedAt": "2026-12-20T05:54:53.939Z",
   "system": {
-    "total": 3475,
+    "total": 3476,
     "cves": [
       {
         "id": "CVE-2026-59180",
@@ -20188,14 +20188,6 @@
         "title": "poppler: Poppler crash on malformed input"
       },
       {
-        "id": "CVE-2026-154195",
-        "pkg": "libcryptsetup12",
-        "installedVersion": "2:2.6.1-4~deb12u2",
-        "fixedVersion": "None",
-        "severity": "HIGH",
-        "title": "cryptsetup: cryptsetup: heap buffer overflow in OPAL activation via oversized opal_key_size"
-      },
-      {
         "id": "CVE-2026-154197",
         "pkg": "libcryptsetup12",
         "installedVersion": "2:2.6.1-4~deb12u2",
@@ -20234,6 +20226,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "cryptsetup: cryptsetup: keyring lookup ignores key owner, leaking volume key to other users"
+      },
+      {
+        "id": "CVE-2026-154195",
+        "pkg": "libcryptsetup12",
+        "installedVersion": "2:2.6.1-4~deb12u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "A flaw was found in cryptsetup. A local attacker could exploit this vu ..."
       },
       {
         "id": "CVE-2026-154196",
@@ -20903,7 +20903,7 @@
         "id": "CVE-2026-137992",
         "pkg": "libexpat1",
         "installedVersion": "2.5.0-1+deb12u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.5.0-1+deb12u6",
         "severity": "HIGH",
         "title": "expat: expat: Denial of Service via duplicate XML attribute declarations"
       },
@@ -20919,7 +20919,7 @@
         "id": "CVE-2026-124317",
         "pkg": "libexpat1",
         "installedVersion": "2.5.0-1+deb12u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.5.0-1+deb12u6",
         "severity": "MEDIUM",
         "title": "libexpat through 2.10.0 contains an out-of-bounds read vulnerability i ..."
       },
@@ -20927,7 +20927,7 @@
         "id": "CVE-2026-128241",
         "pkg": "libexpat1",
         "installedVersion": "2.5.0-1+deb12u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.5.0-1+deb12u6",
         "severity": "MEDIUM",
         "title": "expat: libexpat xmlwf through 2.10.0 Symlink Following via -d Output Directory"
       },
@@ -20935,17 +20935,9 @@
         "id": "CVE-2026-134703",
         "pkg": "libexpat1",
         "installedVersion": "2.5.0-1+deb12u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.5.0-1+deb12u6",
         "severity": "MEDIUM",
         "title": "libexpat through 2.10.0 contains an improper Unicode handling vulnerab ..."
-      },
-      {
-        "id": "CVE-2026-137951",
-        "pkg": "libexpat1",
-        "installedVersion": "2.5.0-1+deb12u5",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "libexpat 2.6.0 through 2.11.0 built with XML_GE=0 and XML_UNICODE cont ..."
       },
       {
         "id": "CVE-2026-139881",
@@ -20959,7 +20951,7 @@
         "id": "CVE-2026-141595",
         "pkg": "libexpat1",
         "installedVersion": "2.5.0-1+deb12u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.5.0-1+deb12u6",
         "severity": "MEDIUM",
         "title": "libexpat through 2.11.0 contains a denial of service vulnerability in  ..."
       },
@@ -20967,7 +20959,7 @@
         "id": "CVE-2026-141596",
         "pkg": "libexpat1",
         "installedVersion": "2.5.0-1+deb12u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.5.0-1+deb12u6",
         "severity": "MEDIUM",
         "title": "libexpat through 2.11.0 contains a NULL pointer dereference vulnerabil ..."
       },
@@ -20983,7 +20975,7 @@
         "id": "CVE-2026-41080",
         "pkg": "libexpat1",
         "installedVersion": "2.5.0-1+deb12u5",
-        "fixedVersion": "None",
+        "fixedVersion": "2.5.0-1+deb12u6",
         "severity": "LOW",
         "title": "libexpat: expat: libexpat: Denial of Service via hash flooding with crafted XML"
       },
@@ -23972,6 +23964,22 @@
         "title": "sqlite: sqlite: Arbitrary command execution via .recover command"
       },
       {
+        "id": "CVE-2026-154739",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries"
+      },
+      {
+        "id": "CVE-2026-154740",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5"
+      },
+      {
         "id": "CVE-2026-119371",
         "pkg": "libsqlite3-0",
         "installedVersion": "3.40.1-2+deb12u2",
@@ -24036,6 +24044,22 @@
         "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
       },
       {
+        "id": "CVE-2026-154741",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "sqlite: sqlite: information disclosure via use-after-free in FTS5"
+      },
+      {
+        "id": "CVE-2026-154742",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "sqlite: SQLite: Information disclosure via out-of-bounds read in FTS5 extension"
+      },
+      {
         "id": "CVE-2026-50812",
         "pkg": "libsqlite3-0",
         "installedVersion": "3.40.1-2+deb12u2",
@@ -24090,38 +24114,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "SQLite through 3.55.0 contains a use-after-free vulnerability in the F ..."
-      },
-      {
-        "id": "CVE-2026-154739",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.40.1-2+deb12u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow  ..."
-      },
-      {
-        "id": "CVE-2026-154740",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.40.1-2+deb12u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow  ..."
-      },
-      {
-        "id": "CVE-2026-154741",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.40.1-2+deb12u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite through 3.55.0 built with FTS5 contains a use-after-free vulner ..."
-      },
-      {
-        "id": "CVE-2026-154742",
-        "pkg": "libsqlite3-0",
-        "installedVersion": "3.40.1-2+deb12u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite through 3.55.0 built with FTS5 contains a heap buffer over-read ..."
       },
       {
         "id": "CVE-2026-84782",
@@ -27340,6 +27332,22 @@
         "title": "sqlite: sqlite: Arbitrary command execution via .recover command"
       },
       {
+        "id": "CVE-2026-154739",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries"
+      },
+      {
+        "id": "CVE-2026-154740",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5"
+      },
+      {
         "id": "CVE-2026-119371",
         "pkg": "sqlite3",
         "installedVersion": "3.40.1-2+deb12u2",
@@ -27404,6 +27412,22 @@
         "title": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xf ..."
       },
       {
+        "id": "CVE-2026-154741",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "sqlite: sqlite: information disclosure via use-after-free in FTS5"
+      },
+      {
+        "id": "CVE-2026-154742",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "sqlite: SQLite: Information disclosure via out-of-bounds read in FTS5 extension"
+      },
+      {
         "id": "CVE-2026-50812",
         "pkg": "sqlite3",
         "installedVersion": "3.40.1-2+deb12u2",
@@ -27460,38 +27484,6 @@
         "title": "SQLite through 3.55.0 contains a use-after-free vulnerability in the F ..."
       },
       {
-        "id": "CVE-2026-154739",
-        "pkg": "sqlite3",
-        "installedVersion": "3.40.1-2+deb12u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow  ..."
-      },
-      {
-        "id": "CVE-2026-154740",
-        "pkg": "sqlite3",
-        "installedVersion": "3.40.1-2+deb12u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow  ..."
-      },
-      {
-        "id": "CVE-2026-154741",
-        "pkg": "sqlite3",
-        "installedVersion": "3.40.1-2+deb12u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite through 3.55.0 built with FTS5 contains a use-after-free vulner ..."
-      },
-      {
-        "id": "CVE-2026-154742",
-        "pkg": "sqlite3",
-        "installedVersion": "3.40.1-2+deb12u2",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "SQLite through 3.55.0 built with FTS5 contains a heap buffer over-read ..."
-      },
-      {
         "id": "CVE-2026-150135",
         "pkg": "sudo",
         "installedVersion": "1.9.13p3-1+deb12u4",
@@ -27538,6 +27530,22 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "sudo: Sudo: Policy bypass allows unauthorized program execution via execveat"
+      },
+      {
+        "id": "CVE-2026-155918",
+        "pkg": "sudo",
+        "installedVersion": "1.9.13p3-1+deb12u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation vulnerabil ..."
+      },
+      {
+        "id": "TEMP-0000000-E665C4",
+        "pkg": "sudo",
+        "installedVersion": "1.9.13p3-1+deb12u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[Canonicalize sudoedit file names that contain \"..\".]"
       },
       {
         "id": "CVE-2026-15059",

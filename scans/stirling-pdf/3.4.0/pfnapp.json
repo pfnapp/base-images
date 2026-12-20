@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-19T05:59:40.615Z",
+  "scannedAt": "2026-12-20T05:58:25.145Z",
   "system": {
-    "total": 1138,
+    "total": 1154,
     "cves": [
       {
         "id": "CVE-2026-111951",
@@ -2369,7 +2369,7 @@
         "installedVersion": "1.83.0-2.1ubuntu3.2",
         "fixedVersion": "1.83.0-2.1ubuntu3.3",
         "severity": "MEDIUM",
-        "title": "Boost.JSON 1.75.0 through 1.92.0 contains a denial of service vul ..."
+        "title": "CVE-2026-136911 affecting package boost for versions less than 1.83.0-3"
       },
       {
         "id": "CVE-2026-136911",
@@ -2377,7 +2377,7 @@
         "installedVersion": "1.83.0-2.1ubuntu3.2",
         "fixedVersion": "1.83.0-2.1ubuntu3.3",
         "severity": "MEDIUM",
-        "title": "Boost.JSON 1.75.0 through 1.92.0 contains a denial of service vul ..."
+        "title": "CVE-2026-136911 affecting package boost for versions less than 1.83.0-3"
       },
       {
         "id": "CVE-2026-136911",
@@ -2385,7 +2385,7 @@
         "installedVersion": "1.83.0-2.1ubuntu3.2",
         "fixedVersion": "1.83.0-2.1ubuntu3.3",
         "severity": "MEDIUM",
-        "title": "Boost.JSON 1.75.0 through 1.92.0 contains a denial of service vul ..."
+        "title": "CVE-2026-136911 affecting package boost for versions less than 1.83.0-3"
       },
       {
         "id": "CVE-2026-136270",
@@ -2641,7 +2641,7 @@
         "installedVersion": "2:2.7.0-1ubuntu4.2",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "cryptsetup: cryptsetup: heap buffer overflow in OPAL activation via oversized opal_key_size"
+        "title": "A flaw was found in cryptsetup. A local attacker could exploit this vu ..."
       },
       {
         "id": "CVE-2026-154197",
@@ -3532,12 +3532,36 @@
         "title": "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
       },
       {
+        "id": "CVE-2026-131917",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
+      },
+      {
         "id": "CVE-2026-137717",
         "pkg": "libgssapi-krb5-2",
         "installedVersion": "1.20.1-6ubuntu2.10",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
       },
       {
         "id": "CVE-2026-144713",
@@ -3554,6 +3578,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
       },
       {
         "id": "CVE-2026-71199",
@@ -3788,12 +3820,36 @@
         "title": "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
       },
       {
+        "id": "CVE-2026-131917",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
+      },
+      {
         "id": "CVE-2026-137717",
         "pkg": "libk5crypto3",
         "installedVersion": "1.20.1-6ubuntu2.10",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
       },
       {
         "id": "CVE-2026-144713",
@@ -3810,6 +3866,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
       },
       {
         "id": "CVE-2026-71199",
@@ -3956,12 +4020,36 @@
         "title": "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
       },
       {
+        "id": "CVE-2026-131917",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
+      },
+      {
         "id": "CVE-2026-137717",
         "pkg": "libkrb5-3",
         "installedVersion": "1.20.1-6ubuntu2.10",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
       },
       {
         "id": "CVE-2026-144713",
@@ -3978,6 +4066,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
       },
       {
         "id": "CVE-2026-71199",
@@ -4124,12 +4220,36 @@
         "title": "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
       },
       {
+        "id": "CVE-2026-131917",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Denial of Service via password-change service ping-pong loop"
+      },
+      {
+        "id": "CVE-2026-131918",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation"
+      },
+      {
         "id": "CVE-2026-137717",
         "pkg": "libkrb5support0",
         "installedVersion": "1.20.1-6ubuntu2.10",
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
+      },
+      {
+        "id": "CVE-2026-138338",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
       },
       {
         "id": "CVE-2026-144713",
@@ -4146,6 +4266,14 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup"
+      },
+      {
+        "id": "CVE-2026-144716",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.20.1-6ubuntu2.10",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "krb5: krb5: Information disclosure via principal impersonation in iprop service"
       },
       {
         "id": "CVE-2026-71199",
