@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-20T05:54:53.939Z",
+  "scannedAt": "2026-12-21T06:53:40.817Z",
   "system": {
-    "total": 3476,
+    "total": 3509,
     "cves": [
       {
         "id": "CVE-2026-59180",
@@ -20188,6 +20188,14 @@
         "title": "poppler: Poppler crash on malformed input"
       },
       {
+        "id": "CVE-2026-154195",
+        "pkg": "libcryptsetup12",
+        "installedVersion": "2:2.6.1-4~deb12u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "cryptsetup: cryptsetup: heap buffer overflow in OPAL activation via oversized opal_key_size"
+      },
+      {
         "id": "CVE-2026-154197",
         "pkg": "libcryptsetup12",
         "installedVersion": "2:2.6.1-4~deb12u2",
@@ -20226,14 +20234,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "cryptsetup: cryptsetup: keyring lookup ignores key owner, leaking volume key to other users"
-      },
-      {
-        "id": "CVE-2026-154195",
-        "pkg": "libcryptsetup12",
-        "installedVersion": "2:2.6.1-4~deb12u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "A flaw was found in cryptsetup. A local attacker could exploit this vu ..."
       },
       {
         "id": "CVE-2026-154196",
@@ -20428,12 +20428,44 @@
         "title": "cups - regression update"
       },
       {
+        "id": "TEMP-0000000-276357",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-fw5x-gqfr-7jh7: CUPS cupsd: use-after-free when dereferencing job->filetypes from a printer-private document-format]"
+      },
+      {
+        "id": "TEMP-0000000-27C627",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-p6cf-j6h3-rcf7: CUPS cupsd vulnerable to denial of service through improper IPP attribute validation]"
+      },
+      {
+        "id": "TEMP-0000000-2D20DC",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-x75c-fjjg-wmmp: NULL dereference in ippValidateAttributes from a 22-byte malformed IPP response (no-value tag upgraded to TEXT on a continuation value)]"
+      },
+      {
         "id": "TEMP-0000000-3F659E",
         "pkg": "libcups2",
         "installedVersion": "2.4.2-3+deb12u9",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "[GHSA-gj33-wxpv-6fgg: ZDI-CAN-33033: OpenPrinting CUPS Scheduler Configuration Time-Of-Check Time-Of-Use Local Privilege Escalation Vulnerability]"
+      },
+      {
+        "id": "TEMP-0000000-49E610",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-5v9q-84cf-2ww4: CUPS Local Authentication Certificate Disclosure via Attacker-Controlled AF_UNIX Printer URI]"
       },
       {
         "id": "TEMP-0000000-51E1F8",
@@ -20444,6 +20476,14 @@
         "title": "[GHSA-fw7q-ww8w-phx8: `job-presets-supported` member values allow PPD filter injection and code execution as lp under some circumstances]"
       },
       {
+        "id": "TEMP-0000000-655A86",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-8g82-45xh-j7qh: CUPS: auth-info-required=none causes an infinite loop in save_auth_info()]"
+      },
+      {
         "id": "TEMP-0000000-71B844",
         "pkg": "libcups2",
         "installedVersion": "2.4.2-3+deb12u9",
@@ -20452,12 +20492,84 @@
         "title": "[GHSA-w9hj-hq9p-m7f6: CUPS: malformed IPP attribute names bypass CVE-2026-34980 mitigations]"
       },
       {
+        "id": "TEMP-0000000-828A9A",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-3mc2-9qgx-j5rx: CUPS cupsd: use-after-free in Set-Job-Attributes handling of job-printer-state-message]"
+      },
+      {
+        "id": "TEMP-0000000-89E5AA",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-xffw-v7h2-9vcf: cupsd: use after free of the job-sheets attribute sent in a subscription group]"
+      },
+      {
+        "id": "TEMP-0000000-A3F6F5",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-f33q-qc2j-585m: cupsd local certificates come from random(), which cupsd re-seeds with time(NULL) when a job's saved authentication data is removed (2.4.x and master without arc4random)]"
+      },
+      {
+        "id": "TEMP-0000000-B19560",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-prqr-xrqh-456q: CUPS-Get-Document ignores per-printer OpPolicy, exposing spooled job documents to unauthenticated clients]"
+      },
+      {
+        "id": "TEMP-0000000-B620E8",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-hp44-ph36-rc52: Persistent Default Printer Override via Newline Injection in CUPS Destination Names]"
+      },
+      {
+        "id": "TEMP-0000000-C1EAAB",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-56v5-mj3w-4f59: CUPS: Print-Job with many INT_MIN resolution values overflows the get_options() heap buffer in cupsd (ANT-2026-AS9CM0E9)]"
+      },
+      {
+        "id": "TEMP-0000000-E2B783",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-7p2g-2mq7-49vp: cupsd: NULL pointer dereference in Purge-Jobs when job-ids lists a job twice]"
+      },
+      {
         "id": "TEMP-0000000-EC06A3",
         "pkg": "libcups2",
         "installedVersion": "2.4.2-3+deb12u9",
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "[GHSA-7j85-5r23-xhvh: Unauthenticated read-only IPP attribute filter bypass in cupsd leads to persistent denial of service (and job-status forgery)]"
+      },
+      {
+        "id": "TEMP-0000000-F2C7AC",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-572w-qjg6-xvmj: Use After Free and Integer Overflow or Wraparound in cups]"
+      },
+      {
+        "id": "TEMP-0000000-FD0182",
+        "pkg": "libcups2",
+        "installedVersion": "2.4.2-3+deb12u9",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-8q78-mrwh-rm85: CUPS cupsd local authentication leaks the root certificate token, granting cupsd administrator privileges]"
       },
       {
         "id": "CVE-2026-10536",
@@ -24116,6 +24228,78 @@
         "title": "SQLite through 3.55.0 contains a use-after-free vulnerability in the F ..."
       },
       {
+        "id": "CVE-2026-156327",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.55.0 contains a NULL pointer dereference vulnerability ..."
+      },
+      {
+        "id": "CVE-2026-156328",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.55.0 with the R-Tree extension contains an uncontrolle ..."
+      },
+      {
+        "id": "CVE-2026-156329",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite 3.35.0 before 3.55.0 contains an uncontrolled recursion vulnera ..."
+      },
+      {
+        "id": "CVE-2026-156330",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.55.0 with FTS5 enabled contains a memory leak in sqlit ..."
+      },
+      {
+        "id": "CVE-2026-156331",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite 3.53.7 before 3.55.0 contains a memory leak in sqlite3WhereRigh ..."
+      },
+      {
+        "id": "CVE-2026-156332",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite 3.52.0 before 3.55.0 contains an integer overflow in qrfEscape( ..."
+      },
+      {
+        "id": "CVE-2026-156333",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.55.0 with FTS3 or FTS4 enabled contains a memory leak  ..."
+      },
+      {
+        "id": "CVE-2026-156334",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.55.0 with FTS3 or FTS4 enabled contains a divide by ze ..."
+      },
+      {
+        "id": "CVE-2026-156335",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.55.0 built with SQLITE_ENABLE_HIDDEN_COLUMNS contains  ..."
+      },
+      {
         "id": "CVE-2026-84782",
         "pkg": "libssl3",
         "installedVersion": "3.0.22-1~deb12u1",
@@ -27484,6 +27668,78 @@
         "title": "SQLite through 3.55.0 contains a use-after-free vulnerability in the F ..."
       },
       {
+        "id": "CVE-2026-156327",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.55.0 contains a NULL pointer dereference vulnerability ..."
+      },
+      {
+        "id": "CVE-2026-156328",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.55.0 with the R-Tree extension contains an uncontrolle ..."
+      },
+      {
+        "id": "CVE-2026-156329",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite 3.35.0 before 3.55.0 contains an uncontrolled recursion vulnera ..."
+      },
+      {
+        "id": "CVE-2026-156330",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.55.0 with FTS5 enabled contains a memory leak in sqlit ..."
+      },
+      {
+        "id": "CVE-2026-156331",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite 3.53.7 before 3.55.0 contains a memory leak in sqlite3WhereRigh ..."
+      },
+      {
+        "id": "CVE-2026-156332",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite 3.52.0 before 3.55.0 contains an integer overflow in qrfEscape( ..."
+      },
+      {
+        "id": "CVE-2026-156333",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.55.0 with FTS3 or FTS4 enabled contains a memory leak  ..."
+      },
+      {
+        "id": "CVE-2026-156334",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.55.0 with FTS3 or FTS4 enabled contains a divide by ze ..."
+      },
+      {
+        "id": "CVE-2026-156335",
+        "pkg": "sqlite3",
+        "installedVersion": "3.40.1-2+deb12u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite before 3.55.0 built with SQLITE_ENABLE_HIDDEN_COLUMNS contains  ..."
+      },
+      {
         "id": "CVE-2026-150135",
         "pkg": "sudo",
         "installedVersion": "1.9.13p3-1+deb12u4",
@@ -27530,6 +27786,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "sudo: Sudo: Policy bypass allows unauthorized program execution via execveat"
+      },
+      {
+        "id": "CVE-2026-155025",
+        "pkg": "sudo",
+        "installedVersion": "1.9.13p3-1+deb12u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Sudo 1.9.9 through 1.9.17p2 contains a double free vulnerability in th ..."
       },
       {
         "id": "CVE-2026-155918",
