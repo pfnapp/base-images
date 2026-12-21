@@ -3,5 +3,12 @@ FROM docker.io/vaultwarden/server:${TAG}
 
 RUN apt-get update \
     && apt-get full-upgrade -y --no-install-recommends \
+    && apt-get install -y --no-install-recommends --only-upgrade \
+        dpkg \
+        libgssapi-krb5-2 \
+        libk5crypto3 \
+        libkrb5-3 \
+        libkrb5support0 \
     && apt-get autoremove -y --no-install-recommends \
-    && rm -rf /var/lib/apt/lists/*
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
