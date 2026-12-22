@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-21T06:57:59.569Z",
+  "scannedAt": "2026-12-22T07:27:14.376Z",
   "system": {
     "total": 56,
     "cves": [
@@ -161,7 +161,7 @@
         "installedVersion": "1.22.3-r0",
         "fixedVersion": "1.22.5-r0",
         "severity": "UNKNOWN",
-        "title": "Title Not Available"
+        "title": "In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker ca ..."
       },
       {
         "id": "CVE-2026-121482",
@@ -569,14 +569,6 @@
         "title": "net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion"
       },
       {
-        "id": "CVE-2026-97047",
-        "pkg": "golang.org/x/net",
-        "installedVersion": "v0.60.0",
-        "fixedVersion": "0.64.0",
-        "severity": "HIGH",
-        "title": "A malicious backend returning a very large number of trailers could ca ..."
-      },
-      {
         "id": "CVE-2026-97045",
         "pkg": "golang.org/x/net",
         "installedVersion": "v0.60.0",
@@ -585,20 +577,20 @@
         "title": "golang.org/x/net/html: golang.org/x/net/html: Cross-Site Scripting via improper namespace handling during HTML rendering"
       },
       {
+        "id": "CVE-2026-97047",
+        "pkg": "golang.org/x/net",
+        "installedVersion": "v0.60.0",
+        "fixedVersion": "0.64.0",
+        "severity": "MEDIUM",
+        "title": "A malicious backend returning a very large number of trailers could ca ..."
+      },
+      {
         "id": "CVE-2026-97044",
         "pkg": "stdlib",
         "installedVersion": "v1.27.4",
         "fixedVersion": "1.26.12, 1.27.5",
         "severity": "HIGH",
         "title": "net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion"
-      },
-      {
-        "id": "CVE-2026-97047",
-        "pkg": "stdlib",
-        "installedVersion": "v1.27.4",
-        "fixedVersion": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "title": "A malicious backend returning a very large number of trailers could ca ..."
       },
       {
         "id": "CVE-2026-97048",
@@ -633,10 +625,18 @@
         "title": "Under certain circumstances, an HTTPS proxy could observe the content  ..."
       },
       {
+        "id": "CVE-2026-97047",
+        "pkg": "stdlib",
+        "installedVersion": "v1.27.4",
+        "fixedVersion": "1.26.12, 1.27.5",
+        "severity": "MEDIUM",
+        "title": "A malicious backend returning a very large number of trailers could ca ..."
+      },
+      {
         "id": "CVE-2026-149635",
         "pkg": "symfony/cache",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "7.3.0, 8.1.15, 7.1.0, 7.4.0, 8.2.2, 5.0.0, 5.2.0, 5.3.0, 5.4.0, 6.1.0, 6.2.0, 6.4.53, 7.4.27, 5.1.0, 6.3.0, 6.4.0, 7.2.0, 8.1.0, 5.4.59",
+        "fixedVersion": "7.4.0, 7.3.0, 8.1.15, 5.1.0, 5.4.0, 6.2.0, 6.3.0, 6.4.0, 7.4.27, 5.0.0, 5.2.0, 5.4.59, 8.1.0, 8.2.2, 5.3.0, 6.1.0, 6.4.53, 7.1.0, 7.2.0",
         "severity": "UNKNOWN",
         "title": "With a rediss: or valkeys: DSN and Redis Sentinel, Symfony connected t ..."
       },
@@ -644,7 +644,7 @@
         "id": "CVE-2026-149637",
         "pkg": "symfony/cache",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "7.4.27, 8.2.2, 5.2.0, 6.1.0, 6.4.53, 8.1.0, 5.0.0, 6.4.0, 5.1.0, 5.3.0, 6.3.0, 7.3.0, 8.1.15, 5.4.0, 5.4.59, 6.2.0, 7.1.0, 7.2.0, 7.4.0",
+        "fixedVersion": "5.3.0, 5.4.0, 7.2.0, 6.2.0, 6.3.0, 6.4.0, 7.3.0, 5.1.0, 5.4.59, 6.1.0, 7.1.0, 7.4.0, 8.1.15, 5.0.0, 5.2.0, 6.4.53, 7.4.27, 8.1.0, 8.2.2",
         "severity": "UNKNOWN",
         "title": "With a rediss: or valkeys: DSN and Redis Cluster, Symfony connected to ..."
       },
@@ -652,7 +652,7 @@
         "id": "CVE-2026-135803",
         "pkg": "symfony/filesystem",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "7.3.0, 7.4.0, 7.4.23, 8.1.0, 8.1.11, 5.4.56, 6.1.0, 6.2.0, 6.3.0, 6.4.0, 6.4.50, 7.1.0, 7.2.0",
+        "fixedVersion": "7.3.0, 7.4.0, 8.1.11, 5.4.56, 6.2.0, 6.4.0, 7.1.0, 7.4.23, 8.1.0, 6.1.0, 6.3.0, 6.4.50, 7.2.0",
         "severity": "UNKNOWN",
         "title": "Most methods of Symfony\\Component\\Filesystem\\Path rely on Path::split( ..."
       },
@@ -660,7 +660,7 @@
         "id": "CVE-2026-121971",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "4.4.0, 5.2.0, 5.4.56, 8.1.11, 5.0.0, 5.4.0, 7.2.0, 8.1.0, 6.1.0, 6.2.0, 6.3.0, 6.4.0, 6.4.50, 7.1.0, 5.1.0, 5.3.0, 7.3.0, 7.4.0, 7.4.23",
+        "fixedVersion": "6.4.0, 7.4.23, 8.1.0, 4.4.0, 5.1.0, 5.4.0, 5.4.56, 7.3.0, 8.1.11, 5.0.0, 6.1.0, 6.2.0, 7.4.0, 5.3.0, 6.4.50, 7.1.0, 7.2.0, 5.2.0, 6.3.0",
         "severity": "HIGH",
         "title": "The component ScopingHttpClientin Symfony HttpClientmerges the options ..."
       },
@@ -668,7 +668,7 @@
         "id": "CVE-2026-123119",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "5.0.0, 6.1.0, 6.4.50, 7.1.0, 8.1.0, 5.1.0, 5.2.0, 5.3.0, 5.4.0, 7.4.0, 8.1.11, 5.4.56, 6.2.0, 6.4.0, 7.3.0, 4.4.0, 6.3.0, 7.2.0, 7.4.23",
+        "fixedVersion": "7.3.0, 7.4.0, 4.4.0, 5.1.0, 6.2.0, 8.1.0, 8.1.11, 6.1.0, 7.2.0, 5.0.0, 5.2.0, 5.4.56, 6.4.0, 6.4.50, 7.4.23, 5.3.0, 5.4.0, 6.3.0, 7.1.0",
         "severity": "LOW",
         "title": "The Symfony HttpClient componentNoPrivateNetworkHttpClientdoes not pin ..."
       },
@@ -684,7 +684,7 @@
         "id": "CVE-2026-133757",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "5.4.57, 6.4.51, 7.2.0, 7.3.0, 7.4.0, 7.4.24, 8.1.0, 8.1.12",
+        "fixedVersion": "7.4.0, 7.4.24, 8.1.0, 8.1.12, 5.4.57, 6.4.51, 7.2.0, 7.3.0",
         "severity": "UNKNOWN",
         "title": "Since Symfony 5.4.48, 6.4.16, 7.1.9 and 7.2.0, NoPrivateNetworkHttpCli ..."
       },
@@ -692,7 +692,7 @@
         "id": "CVE-2026-133758",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "8.1.0, 8.1.12, 5.4.57, 6.4.51, 7.2.0, 7.3.0, 7.4.0, 7.4.24",
+        "fixedVersion": "7.4.24, 8.1.0, 8.1.12, 5.4.57, 6.4.51, 7.2.0, 7.3.0, 7.4.0",
         "severity": "UNKNOWN",
         "title": "Since Symfony 5.4.48, 6.4.16, 7.1.9 and 7.2.0, NoPrivateNetworkHttpCli ..."
       },
@@ -700,7 +700,7 @@
         "id": "CVE-2026-134792",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "5.1.0, 6.1.0, 7.2.0, 7.4.24, 8.1.0, 5.0.0, 5.4.0, 5.4.57, 6.4.0, 6.4.51, 7.1.0, 7.3.0, 7.4.0, 5.2.0, 8.1.12, 5.3.0, 6.2.0, 6.3.0",
+        "fixedVersion": "5.0.0, 5.1.0, 6.3.0, 7.4.0, 5.2.0, 7.1.0, 7.2.0, 8.1.0, 8.1.12, 5.4.0, 5.4.57, 6.1.0, 5.3.0, 6.2.0, 6.4.0, 6.4.51, 7.3.0, 7.4.24",
         "severity": "UNKNOWN",
         "title": "When the proxy option isn't set, HttpClient takes the proxy from envir ..."
       },
@@ -708,7 +708,7 @@
         "id": "CVE-2026-149624",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "4.0.0, 7.3.0, 7.4.27, 5.1.0, 6.4.0, 7.4.0, 8.1.15, 6.3.0, 3.0.0, 5.0.0, 5.2.0, 5.3.0, 5.4.0, 5.4.59, 6.1.0, 6.4.53, 7.1.0, 7.2.0, 8.1.0, 8.2.2, 6.2.0",
+        "fixedVersion": "8.2.2, 5.2.0, 7.1.0, 7.3.0, 7.4.0, 7.4.27, 8.1.15, 6.4.0, 4.0.0, 5.4.59, 6.3.0, 5.1.0, 5.4.0, 8.1.0, 6.4.53, 3.0.0, 5.0.0, 5.3.0, 6.1.0, 6.2.0, 7.2.0",
         "severity": "UNKNOWN",
         "title": "With the peer_fingerprint option, AmpHttpClient compares the certifica ..."
       },
@@ -716,7 +716,7 @@
         "id": "CVE-2026-149625",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "4.0.0, 5.0.0, 5.1.0, 5.4.0, 5.4.59, 6.1.0, 7.2.0, 7.4.0, 6.2.0, 6.4.0, 6.4.53, 7.4.27, 8.1.0, 3.0.0, 7.1.0, 5.2.0, 5.3.0, 6.3.0, 7.3.0, 8.1.15, 8.2.2",
+        "fixedVersion": "5.0.0, 5.1.0, 5.4.0, 5.4.59, 6.3.0, 3.0.0, 6.1.0, 6.4.53, 7.2.0, 7.4.0, 6.4.0, 4.0.0, 5.3.0, 6.2.0, 7.4.27, 8.1.15, 5.2.0, 7.1.0, 7.3.0, 8.1.0, 8.2.2",
         "severity": "UNKNOWN",
         "title": "CachingHttpClient prepares each request with the default options of th ..."
       },
@@ -724,7 +724,7 @@
         "id": "CVE-2026-149626",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "5.3.0, 6.1.0, 6.2.0, 6.3.0, 7.1.0, 7.2.0, 7.3.0, 7.4.0, 8.1.15, 5.1.0, 5.4.0, 8.2.2, 4.0.0, 5.0.0, 5.2.0, 5.4.59, 6.4.0, 6.4.53, 7.4.27, 8.1.0, 3.0.0",
+        "fixedVersion": "7.3.0, 7.4.27, 8.1.0, 4.0.0, 5.4.0, 6.4.0, 7.2.0, 3.0.0, 6.1.0, 7.4.0, 8.1.15, 8.2.2, 6.4.53, 7.1.0, 5.0.0, 5.1.0, 5.3.0, 5.4.59, 6.3.0, 5.2.0, 6.2.0",
         "severity": "UNKNOWN",
         "title": "NoPrivateNetworkHttpClient resolves the host of each request and check ..."
       },
@@ -732,7 +732,7 @@
         "id": "CVE-2026-149631",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "6.3.0, 6.4.0, 5.1.0, 7.4.0, 4.0.0, 5.4.59, 6.2.0, 6.4.51, 8.1.0, 3.0.0, 5.0.0, 5.2.0, 5.3.0, 7.2.0, 7.3.0, 7.4.24, 8.1.12, 7.1.0, 5.4.0, 6.1.0",
+        "fixedVersion": "6.1.0, 6.3.0, 6.4.51, 7.2.0, 7.3.0, 7.4.0, 5.3.0, 5.4.59, 8.1.0, 8.1.12, 5.0.0, 5.1.0, 5.2.0, 5.4.0, 7.1.0, 7.4.24, 3.0.0, 4.0.0, 6.2.0, 6.4.0",
         "severity": "UNKNOWN",
         "title": "For GET, HEAD and OPTIONS requests without a body, CachingHttpClient s ..."
       },
@@ -740,7 +740,7 @@
         "id": "CVE-2026-149634",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "6.1.0, 6.2.0, 7.3.0, 8.2.2, 4.0.0, 5.0.0, 5.4.0, 6.4.53, 5.2.0, 6.3.0, 7.1.0, 7.4.0, 7.4.27, 8.1.0, 8.1.15, 3.0.0, 5.1.0, 5.3.0, 5.4.59, 6.4.0, 7.2.0",
+        "fixedVersion": "5.0.0, 5.4.59, 6.1.0, 5.1.0, 5.3.0, 7.2.0, 7.4.27, 8.1.15, 7.1.0, 5.4.0, 6.3.0, 6.4.0, 7.3.0, 7.4.0, 8.2.2, 5.2.0, 6.2.0, 6.4.53, 8.1.0, 3.0.0, 4.0.0",
         "severity": "UNKNOWN",
         "title": "With a proxy URL that contains credentials, NativeHttpClient added a P ..."
       },
@@ -748,7 +748,7 @@
         "id": "CVE-2026-149651",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "6.4.53, 7.3.0, 7.4.0, 7.4.27, 8.1.0, 6.4.0, 7.1.0, 7.2.0, 8.1.15, 8.2.2",
+        "fixedVersion": "6.4.53, 7.1.0, 7.2.0, 7.4.27, 8.2.2, 6.4.0, 7.3.0, 7.4.0, 8.1.0, 8.1.15",
         "severity": "UNKNOWN",
         "title": "UriTemplateHttpClient expands every URL it gets as a URI template when ..."
       },
@@ -756,7 +756,7 @@
         "id": "CVE-2026-149652",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "7.2.0, 8.1.0, 8.2.2, 6.4.0, 6.4.53, 7.3.0, 7.4.0, 7.4.27, 8.1.15, 7.1.0",
+        "fixedVersion": "8.1.15, 8.2.2, 6.4.53, 7.1.0, 6.4.0, 7.2.0, 7.3.0, 7.4.0, 7.4.27, 8.1.0",
         "severity": "UNKNOWN",
         "title": "Since Symfony 6.3, an array body can contain the stream of a response, ..."
       },
@@ -764,7 +764,7 @@
         "id": "CVE-2026-151737",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "8.1.0, 8.1.15, 8.2.2, 7.3.0, 7.4.0, 7.4.27",
+        "fixedVersion": "7.3.0, 7.4.0, 7.4.27, 8.1.0, 8.1.15, 8.2.2",
         "severity": "UNKNOWN",
         "title": "Since Symfony 7.2, Psr18Client and HttplugClient stream PSR-7 request  ..."
       },
@@ -780,7 +780,7 @@
         "id": "CVE-2026-151741",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "8.2.2, 8.1.15",
+        "fixedVersion": "8.1.15, 8.2.2",
         "severity": "UNKNOWN",
         "title": "CVE-2026-151741: GuzzleHttpHandler Drops CURLOPT_PINNEDPUBLICKEY, Sending Requests Without Checking the Pinned Public Key"
       },
@@ -788,7 +788,7 @@
         "id": "CVE-2026-151745",
         "pkg": "symfony/http-client",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "7.2.0, 7.3.0, 7.4.0, 5.4.59, 6.4.53, 7.4.26, 8.1.0, 8.1.14, 8.2.1",
+        "fixedVersion": "5.4.59, 6.4.53, 7.2.0, 7.3.0, 7.4.26, 8.1.0, 7.4.0, 8.1.14, 8.2.1",
         "severity": "UNKNOWN",
         "title": "NoPrivateNetworkHttpClient follows redirects itself, so that it can ch ..."
       },
@@ -796,7 +796,7 @@
         "id": "CVE-2026-118514",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "4.0.0, 5.4.56, 6.2.0, 6.3.0, 7.1.0, 7.4.23, 5.4.0, 6.4.0, 7.2.0, 7.3.0, 7.4.0, 8.1.0, 8.1.11, 5.1.0, 5.2.0, 5.3.0, 6.4.50, 3.0.0, 5.0.0, 6.1.0",
+        "fixedVersion": "5.4.56, 6.2.0, 6.4.0, 7.4.23, 8.1.0, 7.1.0, 5.3.0, 6.4.50, 7.2.0, 3.0.0, 7.4.0, 8.1.11, 4.0.0, 5.0.0, 5.1.0, 5.4.0, 6.1.0, 6.3.0, 7.3.0, 5.2.0",
         "severity": "UNKNOWN",
         "title": "In Symfony http-foundation prior to versions 5.4.56, 6.4.50, 7.4.23, a ..."
       },
@@ -804,7 +804,7 @@
         "id": "CVE-2026-121619",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "7.3.0, 7.4.0, 7.4.23, 8.1.0, 8.1.11",
+        "fixedVersion": "7.4.23, 8.1.0, 8.1.11, 7.3.0, 7.4.0",
         "severity": "UNKNOWN",
         "title": "The \"private_ranges\" Trusted Proxies Shortcut Trusts Clients Presenting an IPv4-Mapped, 6to4, Teredo or NAT64 Address as Reverse Proxies"
       },
@@ -812,7 +812,7 @@
         "id": "CVE-2026-133748",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "6.1.0, 6.4.50, 5.0.0, 5.1.0, 5.2.0, 5.4.0, 6.2.0, 7.2.0, 8.1.11, 3.0.0, 5.3.0, 5.4.57, 6.4.0, 7.3.0, 7.4.0, 8.1.0, 4.0.0, 6.3.0, 7.1.0, 7.4.23",
+        "fixedVersion": "7.3.0, 7.4.0, 8.1.0, 4.0.0, 5.4.0, 6.3.0, 3.0.0, 5.0.0, 5.4.57, 7.1.0, 7.4.23, 8.1.11, 5.1.0, 5.2.0, 5.3.0, 6.1.0, 6.2.0, 6.4.0, 6.4.50, 7.2.0",
         "severity": "UNKNOWN",
         "title": "NoPrivateNetworkHttpClient accepts a list of subnets to block instead  ..."
       },
@@ -820,7 +820,7 @@
         "id": "CVE-2026-135801",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "8.1.11, 5.4.56, 6.4.50, 7.4.0, 7.4.23, 8.1.0",
+        "fixedVersion": "6.4.50, 7.4.0, 7.4.23, 8.1.0, 8.1.11, 5.4.56",
         "severity": "UNKNOWN",
         "title": "Since the fix for CVE-2025-64500, Request::getPathInfo() strips the sc ..."
       },
@@ -828,7 +828,7 @@
         "id": "CVE-2026-135802",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "6.3.0, 8.1.0, 4.2.0, 5.2.0, 5.3.0, 6.1.0, 2.3.0, 2.8.0, 3.3.0, 2.5.0, 2.6.0, 2.7.0, 4.0.0, 7.2.0, 2.4.0, 3.4.0, 6.2.0, 6.4.50, 7.1.0, 7.4.0, 2.2.0, 4.1.0, 4.3.0, 4.4.0, 8.1.11, 2.1.0, 3.1.0, 3.2.0, 5.1.0, 5.4.56, 7.3.0, 7.4.23, 6.4.0, 3.0.0, 5.0.0, 5.4.0",
+        "fixedVersion": "4.3.0, 2.7.0, 3.1.0, 5.4.0, 6.1.0, 6.4.0, 2.1.0, 3.0.0, 4.4.0, 5.3.0, 7.1.0, 7.2.0, 2.8.0, 6.2.0, 6.4.50, 2.2.0, 2.5.0, 3.3.0, 3.4.0, 4.1.0, 4.2.0, 5.0.0, 5.1.0, 4.0.0, 5.2.0, 7.4.0, 8.1.0, 2.3.0, 2.6.0, 3.2.0, 6.3.0, 7.4.23, 2.4.0, 5.4.56, 7.3.0, 8.1.11",
         "severity": "UNKNOWN",
         "title": "When Request::getBaseUrl() does not find the script name at the start  ..."
       },
@@ -836,7 +836,7 @@
         "id": "CVE-2026-149601",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "3.0.0, 5.2.0, 6.3.0, 7.2.0, 7.3.0, 7.4.27, 8.1.0, 8.1.15, 5.1.0, 6.1.0, 6.4.0, 6.4.53, 8.2.2, 4.0.0, 5.4.59, 7.4.0, 5.0.0, 5.3.0, 5.4.0, 6.2.0, 7.1.0",
+        "fixedVersion": "5.1.0, 6.1.0, 6.4.0, 8.1.0, 5.0.0, 5.4.0, 6.4.53, 7.3.0, 7.4.27, 5.2.0, 5.3.0, 5.4.59, 7.1.0, 7.2.0, 8.2.2, 3.0.0, 4.0.0, 6.2.0, 6.3.0, 7.4.0, 8.1.15",
         "severity": "UNKNOWN",
         "title": "RedisSessionHandler, MemcachedSessionHandler and MongoDbSessionHandler ..."
       },
@@ -844,7 +844,7 @@
         "id": "CVE-2026-149602",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "7.2.0, 5.0.0, 5.1.0, 5.2.0, 5.3.0, 5.4.0, 6.1.0, 7.3.0, 7.4.0, 6.3.0, 6.4.0, 7.1.0, 8.1.15, 5.4.59, 6.4.53, 7.4.27, 8.1.0, 8.2.2, 6.2.0",
+        "fixedVersion": "8.1.0, 5.0.0, 5.1.0, 6.1.0, 6.4.53, 7.4.27, 8.2.2, 6.2.0, 6.3.0, 6.4.0, 5.2.0, 7.1.0, 7.4.0, 8.1.15, 5.3.0, 5.4.0, 5.4.59, 7.2.0, 7.3.0",
         "severity": "UNKNOWN",
         "title": "When the Forwarded header is trusted (Request::HEADER_FORWARDED, or fo ..."
       },
@@ -852,7 +852,7 @@
         "id": "CVE-2026-149603",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "6.2.0, 6.3.0, 8.2.2, 3.0.0, 5.1.0, 5.4.59, 7.3.0, 8.1.15, 4.0.0, 5.0.0, 5.2.0, 5.3.0, 6.1.0, 7.2.0, 7.4.0, 6.4.0, 6.4.53, 7.1.0, 7.4.27, 8.1.0, 5.4.0",
+        "fixedVersion": "4.0.0, 5.2.0, 5.4.0, 5.4.59, 3.0.0, 6.4.0, 6.4.53, 7.2.0, 8.1.0, 8.1.15, 5.1.0, 5.3.0, 6.2.0, 7.3.0, 7.4.0, 7.4.27, 5.0.0, 6.1.0, 6.3.0, 7.1.0, 8.2.2",
         "severity": "UNKNOWN",
         "title": "PHP builds $_FILES from multipart requests. A crafted body can make PH ..."
       },
@@ -860,7 +860,7 @@
         "id": "CVE-2026-149622",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "3.0.0, 5.3.0, 6.2.0, 6.4.0, 7.4.0, 8.1.0, 8.1.15, 8.2.2, 5.0.0, 5.1.0, 7.4.27, 4.0.0, 5.2.0, 5.4.59, 7.1.0, 5.4.0, 6.1.0, 6.3.0, 6.4.53, 7.2.0, 7.3.0",
+        "fixedVersion": "7.4.27, 8.1.0, 8.2.2, 6.3.0, 6.4.0, 6.4.53, 5.1.0, 5.3.0, 5.4.0, 3.0.0, 5.0.0, 5.4.59, 6.1.0, 6.2.0, 7.1.0, 7.4.0, 8.1.15, 4.0.0, 5.2.0, 7.2.0, 7.3.0",
         "severity": "UNKNOWN",
         "title": "When X-Forwarded-For or Forwarded is a trusted header, Symfony reads t ..."
       },
@@ -868,7 +868,7 @@
         "id": "CVE-2026-149628",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "6.4.53, 7.1.0, 7.4.0, 8.1.15, 7.2.0, 7.3.0, 7.4.27, 8.1.0, 8.2.2",
+        "fixedVersion": "7.1.0, 7.4.0, 7.4.27, 8.1.0, 8.2.2, 6.4.53, 7.2.0, 7.3.0, 8.1.15",
         "severity": "UNKNOWN",
         "title": "UriSigner checks the hash of a URI against its query string, as parse_ ..."
       },
@@ -876,7 +876,7 @@
         "id": "CVE-2026-150267",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "5.4.0, 5.4.59, 7.4.27, 8.1.15, 5.2.0, 5.3.0, 7.1.0, 7.3.0, 8.2.2, 6.1.0, 6.2.0, 6.3.0, 6.4.53, 8.1.0, 6.4.0, 7.2.0, 7.4.0",
+        "fixedVersion": "5.4.0, 6.1.0, 7.4.27, 8.1.0, 8.1.15, 7.3.0, 7.4.0, 5.2.0, 6.2.0, 7.1.0, 5.3.0, 5.4.59, 6.3.0, 6.4.0, 6.4.53, 7.2.0, 8.2.2",
         "severity": "UNKNOWN",
         "title": "Apps can encrypt their sessions by decorating the session.marshaller s ..."
       },
@@ -884,7 +884,7 @@
         "id": "CVE-2026-151222",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "8.1.15, 5.4.0, 6.1.0, 6.2.0, 6.4.0, 7.4.27, 8.1.0, 7.4.0, 8.2.2, 5.4.59, 6.4.53, 7.3.0, 5.3.0, 6.3.0, 7.1.0, 7.2.0",
+        "fixedVersion": "5.3.0, 5.4.0, 6.3.0, 6.1.0, 7.4.27, 5.4.59, 6.2.0, 6.4.53, 7.1.0, 7.2.0, 7.4.0, 8.1.0, 6.4.0, 7.3.0, 8.1.15, 8.2.2",
         "severity": "UNKNOWN",
         "title": "HttpCache uses Request::getUri() as the key of its entries. getUri() n ..."
       },
@@ -892,7 +892,7 @@
         "id": "CVE-2026-151726",
         "pkg": "symfony/http-foundation",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "8.1.15, 5.3.0, 5.4.0, 6.2.0, 7.3.0, 7.4.27, 6.4.0, 7.2.0, 7.4.0, 8.1.0, 4.0.0, 5.0.0, 5.1.0, 5.4.59, 8.2.2, 5.2.0, 6.1.0, 6.3.0, 6.4.53, 7.1.0",
+        "fixedVersion": "8.1.0, 7.2.0, 5.4.59, 6.1.0, 6.3.0, 8.2.2, 5.1.0, 5.3.0, 5.4.0, 7.3.0, 7.4.27, 4.0.0, 5.2.0, 6.2.0, 6.4.0, 7.1.0, 8.1.15, 5.0.0, 6.4.53, 7.4.0",
         "severity": "UNKNOWN",
         "title": "PdoSessionHandler accepts a database URL, like the DATABASE_URL that D ..."
       },
@@ -900,7 +900,7 @@
         "id": "CVE-2026-123792",
         "pkg": "symfony/yaml",
         "installedVersion": "v8.1.9",
-        "fixedVersion": "8.1.11, 3.0.0, 5.2.0, 5.4.56, 6.4.0, 6.4.50, 7.2.0, 7.3.0, 5.0.0, 5.3.0, 6.3.0, 7.4.0, 5.1.0, 7.4.23, 8.1.0, 4.0.0, 5.4.0, 6.1.0, 6.2.0, 7.1.0",
+        "fixedVersion": "3.0.0, 6.1.0, 6.3.0, 6.4.50, 7.2.0, 4.0.0, 5.0.0, 5.2.0, 6.4.0, 7.1.0, 7.3.0, 8.1.11, 5.1.0, 5.3.0, 5.4.0, 6.2.0, 7.4.0, 8.1.0, 5.4.56, 7.4.23",
         "severity": "UNKNOWN",
         "title": "The Symfony Yaml componentsInlineandParser, parse some YAML documents  ..."
       }

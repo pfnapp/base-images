@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-21T06:58:15.724Z",
+  "generatedAt": "2026-12-22T07:27:39.572Z",
   "scanner": "Aqua Trivy",
   "summary": {
     "totalImages": 10,
     "totalVersions": 42,
     "criticalCount": 4,
-    "highCount": 515,
+    "highCount": 531,
     "cleanCount": 20
   },
   "baseImages": [
@@ -40,14 +40,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "4.0.0",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -83,20 +92,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -130,14 +130,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "4.0.0",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -173,20 +182,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2028-04-30",
             "isEol": false,
@@ -220,14 +220,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "4.0.0",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -263,20 +272,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2029-04-30",
             "isEol": false,
@@ -310,11 +310,11 @@
             },
             "app": {
               "critical": 1,
-              "high": 24,
-              "medium": 15,
+              "high": 26,
+              "medium": 14,
               "low": 1,
               "fixable": 41,
-              "total": 41
+              "total": 42
             }
           },
           "topCves": [
@@ -346,27 +346,27 @@
               "layer": "app"
             },
             {
-              "id": "CVE-2026-140118",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
+              "id": "CVE-2026-93750",
+              "pkg": "http-cache-semantics",
+              "installedVersion": "4.2.0",
+              "fixedVersion": "4.3.0",
               "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "title": "http-cache-semantics: http-cache-semantics: Information disclosure via improper Vary header wildcard validation",
               "layer": "app"
             },
             {
-              "id": "CVE-2026-140119",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "2.0.0",
+              "fixedVersion": "None",
               "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "title": "promzard context property names allow JavaScript code injection",
               "layer": "app"
             }
           ],
           "posture": "CRITICAL RISK",
           "postureBadge": "🔴",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2025-04-30",
             "isEol": false,
@@ -400,14 +400,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "3.0.1",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -443,20 +452,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -509,7 +509,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2026-12-31",
             "isEol": false,
@@ -553,7 +553,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2027-12-31",
             "isEol": false,
@@ -597,7 +597,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2028-12-31",
             "isEol": false,
@@ -641,7 +641,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2029-12-31",
             "isEol": false,
@@ -685,7 +685,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2022-11-28",
             "isEol": true,
@@ -729,7 +729,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2025-12-31",
             "isEol": true,
@@ -782,7 +782,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": null,
             "isEol": false,
@@ -826,7 +826,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": null,
             "isEol": false,
@@ -862,10 +862,10 @@
             "system": {
               "critical": 0,
               "high": 64,
-              "medium": 198,
-              "low": 177,
+              "medium": 201,
+              "low": 181,
               "fixable": 0,
-              "total": 459
+              "total": 465
             },
             "app": {
               "critical": 0,
@@ -925,7 +925,7 @@
           ],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2027-10-31",
             "isEol": false,
@@ -952,10 +952,10 @@
             "system": {
               "critical": 0,
               "high": 64,
-              "medium": 198,
-              "low": 177,
+              "medium": 201,
+              "low": 181,
               "fixable": 0,
-              "total": 459
+              "total": 465
             },
             "app": {
               "critical": 0,
@@ -1015,7 +1015,7 @@
           ],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2028-10-31",
             "isEol": false,
@@ -1058,8 +1058,8 @@
             },
             "app": {
               "critical": 0,
-              "high": 45,
-              "medium": 90,
+              "high": 36,
+              "medium": 99,
               "low": 9,
               "fixable": 144,
               "total": 144
@@ -1073,15 +1073,6 @@
               "fixedVersion": "1.26.12, 1.27.5",
               "severity": "HIGH",
               "title": "net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
-              "layer": "app"
-            },
-            {
-              "id": "CVE-2026-97047",
-              "pkg": "stdlib",
-              "installedVersion": "v1.25.14",
-              "fixedVersion": "1.26.12, 1.27.5",
-              "severity": "HIGH",
-              "title": "A malicious backend returning a very large number of trailers could ca ...",
               "layer": "app"
             },
             {
@@ -1110,11 +1101,20 @@
               "severity": "HIGH",
               "title": "Under certain circumstances, an HTTPS proxy could observe the content  ...",
               "layer": "app"
+            },
+            {
+              "id": "CVE-2026-97044",
+              "pkg": "stdlib",
+              "installedVersion": "v1.25.14",
+              "fixedVersion": "1.26.12, 1.27.5",
+              "severity": "HIGH",
+              "title": "net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
+              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2026-08-19",
             "isEol": true,
@@ -1158,7 +1158,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": null,
             "isEol": false,
@@ -1202,7 +1202,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": null,
             "isEol": false,
@@ -1255,7 +1255,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2029-01-31",
             "isEol": false,
@@ -1299,7 +1299,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2031-09-30",
             "isEol": false,
@@ -1343,14 +1343,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "3.0.1",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -1386,20 +1395,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -1433,14 +1433,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "4.0.0",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -1476,20 +1485,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -1523,14 +1523,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "4.0.0",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -1566,20 +1575,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2028-04-30",
             "isEol": false,
@@ -1613,11 +1613,11 @@
             },
             "app": {
               "critical": 1,
-              "high": 24,
-              "medium": 15,
+              "high": 26,
+              "medium": 14,
               "low": 1,
               "fixable": 41,
-              "total": 41
+              "total": 42
             }
           },
           "topCves": [
@@ -1649,27 +1649,27 @@
               "layer": "app"
             },
             {
-              "id": "CVE-2026-140118",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
+              "id": "CVE-2026-93750",
+              "pkg": "http-cache-semantics",
+              "installedVersion": "4.2.0",
+              "fixedVersion": "4.3.0",
               "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "title": "http-cache-semantics: http-cache-semantics: Information disclosure via improper Vary header wildcard validation",
               "layer": "app"
             },
             {
-              "id": "CVE-2026-140119",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "2.0.0",
+              "fixedVersion": "None",
               "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "title": "promzard context property names allow JavaScript code injection",
               "layer": "app"
             }
           ],
           "posture": "CRITICAL RISK",
           "postureBadge": "🔴",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2025-04-30",
             "isEol": false,
@@ -1703,14 +1703,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "3.0.1",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -1746,20 +1755,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -1793,14 +1793,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "4.0.0",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -1836,20 +1845,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -1883,11 +1883,11 @@
             },
             "app": {
               "critical": 1,
-              "high": 24,
-              "medium": 15,
+              "high": 26,
+              "medium": 14,
               "low": 1,
               "fixable": 41,
-              "total": 41
+              "total": 42
             }
           },
           "topCves": [
@@ -1919,27 +1919,27 @@
               "layer": "app"
             },
             {
-              "id": "CVE-2026-140118",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
+              "id": "CVE-2026-93750",
+              "pkg": "http-cache-semantics",
+              "installedVersion": "4.2.0",
+              "fixedVersion": "4.3.0",
               "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "title": "http-cache-semantics: http-cache-semantics: Information disclosure via improper Vary header wildcard validation",
               "layer": "app"
             },
             {
-              "id": "CVE-2026-140119",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "2.0.0",
+              "fixedVersion": "None",
               "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "title": "promzard context property names allow JavaScript code injection",
               "layer": "app"
             }
           ],
           "posture": "CRITICAL RISK",
           "postureBadge": "🔴",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2025-04-30",
             "isEol": false,
@@ -1973,14 +1973,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "3.0.1",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2016,20 +2025,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -2108,7 +2108,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2025-12-31",
             "isEol": true,
@@ -2152,7 +2152,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2026-12-31",
             "isEol": false,
@@ -2196,7 +2196,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2027-12-31",
             "isEol": false,
@@ -2240,7 +2240,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2028-12-31",
             "isEol": false,
@@ -2284,7 +2284,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2029-12-31",
             "isEol": false,
@@ -2363,14 +2363,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "3.0.1",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2406,20 +2415,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -2453,14 +2453,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "4.0.0",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2496,20 +2505,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -2543,14 +2543,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "4.0.0",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2586,20 +2595,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2028-04-30",
             "isEol": false,
@@ -2633,14 +2633,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "3.0.1",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2676,20 +2685,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -2723,14 +2723,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "4.0.0",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2766,20 +2775,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -2813,11 +2813,11 @@
             },
             "app": {
               "critical": 1,
-              "high": 24,
-              "medium": 15,
+              "high": 26,
+              "medium": 14,
               "low": 1,
               "fixable": 41,
-              "total": 41
+              "total": 42
             }
           },
           "topCves": [
@@ -2849,27 +2849,27 @@
               "layer": "app"
             },
             {
-              "id": "CVE-2026-140118",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
+              "id": "CVE-2026-93750",
+              "pkg": "http-cache-semantics",
+              "installedVersion": "4.2.0",
+              "fixedVersion": "4.3.0",
               "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "title": "http-cache-semantics: http-cache-semantics: Information disclosure via improper Vary header wildcard validation",
               "layer": "app"
             },
             {
-              "id": "CVE-2026-140119",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "2.0.0",
+              "fixedVersion": "None",
               "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
+              "title": "promzard context property names allow JavaScript code injection",
               "layer": "app"
             }
           ],
           "posture": "CRITICAL RISK",
           "postureBadge": "🔴",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2025-04-30",
             "isEol": false,
@@ -2903,14 +2903,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "3.0.1",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -2946,20 +2955,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2026-04-30",
             "isEol": false,
@@ -2993,14 +2993,23 @@
             },
             "app": {
               "critical": 0,
-              "high": 22,
-              "medium": 6,
+              "high": 23,
+              "medium": 5,
               "low": 0,
-              "fixable": 28,
+              "fixable": 27,
               "total": 28
             }
           },
           "topCves": [
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "4.0.0",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "promzard context property names allow JavaScript code injection",
+              "layer": "app"
+            },
             {
               "id": "CVE-2026-140118",
               "pkg": "tar",
@@ -3036,20 +3045,11 @@
               "severity": "HIGH",
               "title": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
               "layer": "app"
-            },
-            {
-              "id": "CVE-2026-140231",
-              "pkg": "tar",
-              "installedVersion": "7.5.22",
-              "fixedVersion": "8.0.0",
-              "severity": "HIGH",
-              "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ...",
-              "layer": "app"
             }
           ],
           "posture": "HIGH RISK",
           "postureBadge": "🟠",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": "2027-04-30",
             "isEol": false,
@@ -3128,7 +3128,7 @@
           "topCves": [],
           "posture": "COMPLIANT",
           "postureBadge": "🟢",
-          "scannedAt": "2026-12-21T06:58:15.724Z",
+          "scannedAt": "2026-12-22T07:27:39.572Z",
           "eol": {
             "date": null,
             "isEol": false,
