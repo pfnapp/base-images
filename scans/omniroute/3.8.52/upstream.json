@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-22T07:21:05.678Z",
+  "scannedAt": "2026-12-23T06:55:01.193Z",
   "system": {
-    "total": 264,
+    "total": 267,
     "cves": [
       {
         "id": "CVE-2026-109518",
@@ -292,6 +292,14 @@
         "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
+        "id": "CVE-2026-146838",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u4",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+      },
+      {
         "id": "CVE-2026-115819",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u4",
@@ -338,14 +346,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
-      },
-      {
-        "id": "CVE-2026-146838",
-        "pkg": "libc-bin",
-        "installedVersion": "2.41-12+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2026-148716",
@@ -556,6 +556,14 @@
         "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
+        "id": "CVE-2026-146838",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u4",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+      },
+      {
         "id": "CVE-2026-115819",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u4",
@@ -602,14 +610,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
-      },
-      {
-        "id": "CVE-2026-146838",
-        "pkg": "libc6",
-        "installedVersion": "2.41-12+deb13u4",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2026-148716",
@@ -1444,6 +1444,14 @@
         "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
       },
       {
+        "id": "CVE-2026-120664",
+        "pkg": "libssl3t64",
+        "installedVersion": "3.5.7-1~deb13u3",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
+      },
+      {
         "id": "CVE-2026-102010",
         "pkg": "libstdc++6",
         "installedVersion": "14.2.0-19",
@@ -1804,6 +1812,14 @@
         "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
       },
       {
+        "id": "CVE-2026-120664",
+        "pkg": "openssl",
+        "installedVersion": "3.5.7-1~deb13u3",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
+      },
+      {
         "id": "CVE-2026-107496",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u3",
@@ -1906,6 +1922,14 @@
         "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
+      },
+      {
+        "id": "CVE-2026-120664",
+        "pkg": "openssl-provider-legacy",
+        "installedVersion": "3.5.7-1~deb13u3",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
       },
       {
         "id": "CVE-2026-150246",
@@ -2118,8 +2142,16 @@
     ]
   },
   "app": {
-    "total": 58,
+    "total": 60,
     "cves": [
+      {
+        "id": "CVE-2026-144776",
+        "pkg": "es-toolkit",
+        "installedVersion": "1.49.0",
+        "fixedVersion": "1.53.1",
+        "severity": "HIGH",
+        "title": "es-toolkit: es-toolkit: Code injection via crafted string template input"
+      },
       {
         "id": "CVE-2026-110180",
         "pkg": "fast-uri",
@@ -2279,6 +2311,14 @@
         "fixedVersion": "16.4.5",
         "severity": "MEDIUM",
         "title": "next: Next.js: Information disclosure via cross-request cache deduplication race condition"
+      },
+      {
+        "id": "CVE-2026-144684",
+        "pkg": "postcss-selector-parser",
+        "installedVersion": "7.1.6",
+        "fixedVersion": "6.1.6, 7.1.8",
+        "severity": "MEDIUM",
+        "title": "postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion"
       },
       {
         "id": "CVE-2026-127109",

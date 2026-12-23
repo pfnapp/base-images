@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-22T07:24:45.424Z",
+  "scannedAt": "2026-12-23T06:57:25.901Z",
   "system": {
-    "total": 673,
+    "total": 680,
     "cves": [
       {
         "id": "CVE-2026-109518",
@@ -668,6 +668,14 @@
         "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
+        "id": "CVE-2026-146838",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u3",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+      },
+      {
         "id": "CVE-2026-115819",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u3",
@@ -714,14 +722,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
-      },
-      {
-        "id": "CVE-2026-146838",
-        "pkg": "libc-bin",
-        "installedVersion": "2.41-12+deb13u3",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2026-148716",
@@ -948,6 +948,14 @@
         "title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
       },
       {
+        "id": "CVE-2026-146838",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u3",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+      },
+      {
         "id": "CVE-2026-115819",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u3",
@@ -994,14 +1002,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
-      },
-      {
-        "id": "CVE-2026-146838",
-        "pkg": "libc6",
-        "installedVersion": "2.41-12+deb13u3",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2026-148716",
@@ -1868,6 +1868,22 @@
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
+        "id": "CVE-2026-144713",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+      },
+      {
         "id": "CVE-2026-71199",
         "pkg": "libgssapi-krb5-2",
         "installedVersion": "1.21.3-5+deb13u1",
@@ -1954,14 +1970,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
-      },
-      {
-        "id": "CVE-2026-144713",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.21.3-5+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-144714",
@@ -2108,6 +2116,22 @@
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
+        "id": "CVE-2026-144713",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+      },
+      {
         "id": "CVE-2026-71199",
         "pkg": "libk5crypto3",
         "installedVersion": "1.21.3-5+deb13u1",
@@ -2194,14 +2218,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
-      },
-      {
-        "id": "CVE-2026-144713",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.21.3-5+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-144714",
@@ -2348,6 +2364,22 @@
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
+        "id": "CVE-2026-144713",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+      },
+      {
         "id": "CVE-2026-71199",
         "pkg": "libkrb5-3",
         "installedVersion": "1.21.3-5+deb13u1",
@@ -2434,14 +2466,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
-      },
-      {
-        "id": "CVE-2026-144713",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.21.3-5+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-144714",
@@ -2588,6 +2612,22 @@
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
+        "id": "CVE-2026-144713",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u1",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+      },
+      {
         "id": "CVE-2026-71199",
         "pkg": "libkrb5support0",
         "installedVersion": "1.21.3-5+deb13u1",
@@ -2674,14 +2714,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
-      },
-      {
-        "id": "CVE-2026-144713",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.21.3-5+deb13u1",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-144714",
@@ -4148,6 +4180,14 @@
         "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
       },
       {
+        "id": "CVE-2026-120664",
+        "pkg": "libssl3t64",
+        "installedVersion": "3.5.7-1~deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
+      },
+      {
         "id": "CVE-2026-102010",
         "pkg": "libstdc++6",
         "installedVersion": "14.2.0-19",
@@ -4860,6 +4900,14 @@
         "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
       },
       {
+        "id": "CVE-2026-120664",
+        "pkg": "openssl",
+        "installedVersion": "3.5.7-1~deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
+      },
+      {
         "id": "CVE-2026-84782",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
@@ -5066,6 +5114,14 @@
         "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: OpenSSL: Message authentication bypass via zero-length AAD update"
+      },
+      {
+        "id": "CVE-2026-120664",
+        "pkg": "openssl-provider-legacy",
+        "installedVersion": "3.5.7-1~deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
       },
       {
         "id": "CVE-2026-150246",

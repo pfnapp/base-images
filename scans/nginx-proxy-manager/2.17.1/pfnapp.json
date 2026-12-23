@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-22T07:26:20.758Z",
+  "scannedAt": "2026-12-23T06:58:28.245Z",
   "system": {
-    "total": 1635,
+    "total": 2078,
     "cves": [
       {
         "id": "CVE-2001-1534",
@@ -3372,6 +3372,14 @@
         "title": "bzip2: bzip2: Denial of Service in bzip2recover via a specially crafted file"
       },
       {
+        "id": "CVE-2026-146838",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u6",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+      },
+      {
         "id": "CVE-2026-145112",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u6",
@@ -3386,14 +3394,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
-      },
-      {
-        "id": "CVE-2026-146838",
-        "pkg": "libc-bin",
-        "installedVersion": "2.41-12+deb13u6",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2026-148716",
@@ -3460,6 +3460,14 @@
         "title": "glibc: uncontrolled recursion in function check_dst_limits_calc_pos_1 in posix/regexec.c"
       },
       {
+        "id": "CVE-2026-146838",
+        "pkg": "libc-dev-bin",
+        "installedVersion": "2.41-12+deb13u6",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+      },
+      {
         "id": "CVE-2026-145112",
         "pkg": "libc-dev-bin",
         "installedVersion": "2.41-12+deb13u6",
@@ -3474,14 +3482,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
-      },
-      {
-        "id": "CVE-2026-146838",
-        "pkg": "libc-dev-bin",
-        "installedVersion": "2.41-12+deb13u6",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2026-148716",
@@ -3548,6 +3548,14 @@
         "title": "glibc: uncontrolled recursion in function check_dst_limits_calc_pos_1 in posix/regexec.c"
       },
       {
+        "id": "CVE-2026-146838",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u6",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+      },
+      {
         "id": "CVE-2026-145112",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u6",
@@ -3562,14 +3570,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
-      },
-      {
-        "id": "CVE-2026-146838",
-        "pkg": "libc6",
-        "installedVersion": "2.41-12+deb13u6",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2026-148716",
@@ -3636,6 +3636,14 @@
         "title": "glibc: uncontrolled recursion in function check_dst_limits_calc_pos_1 in posix/regexec.c"
       },
       {
+        "id": "CVE-2026-146838",
+        "pkg": "libc6-dev",
+        "installedVersion": "2.41-12+deb13u6",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+      },
+      {
         "id": "CVE-2026-145112",
         "pkg": "libc6-dev",
         "installedVersion": "2.41-12+deb13u6",
@@ -3650,14 +3658,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
-      },
-      {
-        "id": "CVE-2026-146838",
-        "pkg": "libc6-dev",
-        "installedVersion": "2.41-12+deb13u6",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2026-148716",
@@ -6180,6 +6180,22 @@
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
+        "id": "CVE-2026-144713",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+      },
+      {
         "id": "CVE-2026-107708",
         "pkg": "libgssapi-krb5-2",
         "installedVersion": "1.21.3-5+deb13u2",
@@ -6218,14 +6234,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
-      },
-      {
-        "id": "CVE-2026-144713",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-144714",
@@ -6396,6 +6404,22 @@
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
+        "id": "CVE-2026-144713",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+      },
+      {
         "id": "CVE-2026-107708",
         "pkg": "libk5crypto3",
         "installedVersion": "1.21.3-5+deb13u2",
@@ -6434,14 +6458,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
-      },
-      {
-        "id": "CVE-2026-144713",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-144714",
@@ -6492,6 +6508,22 @@
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
+        "id": "CVE-2026-144713",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+      },
+      {
         "id": "CVE-2026-107708",
         "pkg": "libkrb5-3",
         "installedVersion": "1.21.3-5+deb13u2",
@@ -6530,14 +6562,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
-      },
-      {
-        "id": "CVE-2026-144713",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-144714",
@@ -6588,6 +6612,22 @@
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
+        "id": "CVE-2026-144713",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+      },
+      {
         "id": "CVE-2026-107708",
         "pkg": "libkrb5support0",
         "installedVersion": "1.21.3-5+deb13u2",
@@ -6626,14 +6666,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
-      },
-      {
-        "id": "CVE-2026-144713",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-144714",
@@ -7129,7 +7161,7 @@
         "installedVersion": "3.13.5-2+deb13u5",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "The HTTPPasswordMgr class in the urllib.request module, along with its ..."
+        "title": "python: Python: Information disclosure due to incorrect URL scheme matching"
       },
       {
         "id": "CVE-2026-16052",
@@ -7305,7 +7337,7 @@
         "installedVersion": "3.13.5-2+deb13u5",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "The HTTPPasswordMgr class in the urllib.request module, along with its ..."
+        "title": "python: Python: Information disclosure due to incorrect URL scheme matching"
       },
       {
         "id": "CVE-2026-16052",
@@ -8346,6 +8378,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()"
+      },
+      {
+        "id": "CVE-2026-120664",
+        "pkg": "libssl3t64",
+        "installedVersion": "3.5.10-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
       },
       {
         "id": "CVE-2026-102010",
@@ -11956,6 +11996,3494 @@
         "title": "[Kernel: Unprivileged user can freeze journald]"
       },
       {
+        "id": "CVE-2026-146242",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
+      },
+      {
+        "id": "CVE-2026-146243",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  l ..."
+      },
+      {
+        "id": "CVE-2026-146244",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  k ..."
+      },
+      {
+        "id": "CVE-2026-146245",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  f ..."
+      },
+      {
+        "id": "CVE-2026-146247",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-146248",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-146249",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-146250",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-146251",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-146252",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+      },
+      {
+        "id": "CVE-2026-146253",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-146254",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146263",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146266",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146267",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146270",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146271",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146272",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146273",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  k ..."
+      },
+      {
+        "id": "CVE-2026-146275",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146276",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146277",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146278",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146279",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146280",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146282",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146283",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146284",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146288",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146289",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146291",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146292",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146294",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146295",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146296",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146297",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146298",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146299",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146300",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146301",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146302",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146303",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146311",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-146312",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-146313",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-146314",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-146315",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-146316",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-146317",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-146318",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  v ..."
+      },
+      {
+        "id": "CVE-2026-146319",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  v ..."
+      },
+      {
+        "id": "CVE-2026-146320",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146321",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146322",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146323",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146324",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146325",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146326",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146327",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146328",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146329",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146330",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146331",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146332",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146333",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146334",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146335",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146336",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146337",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146338",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146339",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146340",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146341",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146342",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146343",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146345",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  K ..."
+      },
+      {
+        "id": "CVE-2026-146346",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  K ..."
+      },
+      {
+        "id": "CVE-2026-146347",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  K ..."
+      },
+      {
+        "id": "CVE-2026-146348",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  K ..."
+      },
+      {
+        "id": "CVE-2026-146349",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  K ..."
+      },
+      {
+        "id": "CVE-2026-146350",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  I ..."
+      },
+      {
+        "id": "CVE-2026-146351",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  I ..."
+      },
+      {
+        "id": "CVE-2026-146352",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  I ..."
+      },
+      {
+        "id": "CVE-2026-146353",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  I ..."
+      },
+      {
+        "id": "CVE-2026-146354",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  I ..."
+      },
+      {
+        "id": "CVE-2026-146355",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  I ..."
+      },
+      {
+        "id": "CVE-2026-146356",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  I ..."
+      },
+      {
+        "id": "CVE-2026-146357",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  I ..."
+      },
+      {
+        "id": "CVE-2026-146359",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-146360",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-146366",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146368",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146369",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146370",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146371",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146372",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146373",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146374",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146375",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146376",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146377",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-146378",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146379",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146380",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146382",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-146383",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146384",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-146385",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-146386",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-146387",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-146388",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-146389",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-146390",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-146391",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-146392",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146393",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146394",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-146395",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-156708",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-156709",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-156712",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  f ..."
+      },
+      {
+        "id": "CVE-2026-156715",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
+      },
+      {
+        "id": "CVE-2026-156716",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
+      },
+      {
+        "id": "CVE-2026-156717",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  6 ..."
+      },
+      {
+        "id": "CVE-2026-156718",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-156719",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  r ..."
+      },
+      {
+        "id": "CVE-2026-156720",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-156721",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-156722",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-156723",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-156724",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-156725",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-156726",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-156727",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-156730",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
+      },
+      {
+        "id": "CVE-2026-156732",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156733",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156734",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
+      },
+      {
+        "id": "CVE-2026-156735",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156736",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156737",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156738",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156739",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156740",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156741",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156742",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156743",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156744",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156745",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156746",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156747",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156748",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156749",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156750",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156751",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156752",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156753",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156754",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156755",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-156756",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-157350",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-157351",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-157352",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-157353",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-157354",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-157355",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  U ..."
+      },
+      {
+        "id": "CVE-2026-157356",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  U ..."
+      },
+      {
+        "id": "CVE-2026-157357",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  v ..."
+      },
+      {
+        "id": "CVE-2026-157359",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-157362",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157363",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157365",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157366",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157367",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157368",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157370",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157371",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157372",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157373",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157374",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157376",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157377",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157378",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157379",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157380",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157382",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157383",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157384",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157385",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157387",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157388",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157391",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157392",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157396",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157399",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157400",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157403",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-157404",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-157405",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-157407",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-157408",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-157409",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-157410",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-157411",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-157412",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157413",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157416",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157417",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157418",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157419",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157420",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157425",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157426",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157427",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157428",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157430",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157431",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157432",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157433",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157434",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157436",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  h ..."
+      },
+      {
+        "id": "CVE-2026-157437",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  h ..."
+      },
+      {
+        "id": "CVE-2026-157438",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  h ..."
+      },
+      {
+        "id": "CVE-2026-157440",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157441",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157442",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
+      },
+      {
+        "id": "CVE-2026-157443",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
+      },
+      {
+        "id": "CVE-2026-157444",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
+      },
+      {
+        "id": "CVE-2026-157445",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
+      },
+      {
+        "id": "CVE-2026-157446",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
+      },
+      {
+        "id": "CVE-2026-157447",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
+      },
+      {
+        "id": "CVE-2026-157448",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
+      },
+      {
+        "id": "CVE-2026-157449",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
+      },
+      {
+        "id": "CVE-2026-157451",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  A ..."
+      },
+      {
+        "id": "CVE-2026-157452",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  A ..."
+      },
+      {
+        "id": "CVE-2026-157453",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  A ..."
+      },
+      {
+        "id": "CVE-2026-157454",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  A ..."
+      },
+      {
+        "id": "CVE-2026-157455",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  A ..."
+      },
+      {
+        "id": "CVE-2026-157456",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  A ..."
+      },
+      {
+        "id": "CVE-2026-157457",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+      },
+      {
+        "id": "CVE-2026-157458",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+      },
+      {
+        "id": "CVE-2026-157459",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-157461",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  l ..."
+      },
+      {
+        "id": "CVE-2026-157463",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157464",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157465",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157466",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157468",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157469",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+      },
+      {
+        "id": "CVE-2026-157474",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  r ..."
+      },
+      {
+        "id": "CVE-2026-157476",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157478",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157479",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157480",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157481",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157482",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157483",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157484",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157485",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157486",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157487",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  j ..."
+      },
+      {
+        "id": "CVE-2026-157488",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157489",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157490",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157491",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157492",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157493",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157494",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157495",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157498",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157499",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157500",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157501",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157502",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157503",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157504",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157505",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157506",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157507",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157508",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157509",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157510",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  j ..."
+      },
+      {
+        "id": "CVE-2026-157512",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157513",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157514",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157515",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+      },
+      {
+        "id": "CVE-2026-157517",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-157518",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-157519",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157521",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  v ..."
+      },
+      {
+        "id": "CVE-2026-157523",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157524",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157525",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  A ..."
+      },
+      {
+        "id": "CVE-2026-157526",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  v ..."
+      },
+      {
+        "id": "CVE-2026-157527",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  a ..."
+      },
+      {
+        "id": "CVE-2026-157528",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  a ..."
+      },
+      {
+        "id": "CVE-2026-157529",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  a ..."
+      },
+      {
+        "id": "CVE-2026-157530",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  a ..."
+      },
+      {
+        "id": "CVE-2026-157531",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157532",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  z ..."
+      },
+      {
+        "id": "CVE-2026-157533",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157536",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157539",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157540",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157541",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157544",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+      },
+      {
+        "id": "CVE-2026-157545",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157546",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  r ..."
+      },
+      {
+        "id": "CVE-2026-157547",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-157548",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-157549",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157550",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157551",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157552",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  v ..."
+      },
+      {
+        "id": "CVE-2026-157553",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157554",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157555",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157556",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  c ..."
+      },
+      {
+        "id": "CVE-2026-157557",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  A ..."
+      },
+      {
+        "id": "CVE-2026-157558",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+      },
+      {
+        "id": "CVE-2026-157561",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157562",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157563",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157564",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  a ..."
+      },
+      {
+        "id": "CVE-2026-157565",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157566",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157567",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+      },
+      {
+        "id": "CVE-2026-157568",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+      },
+      {
+        "id": "CVE-2026-157569",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+      },
+      {
+        "id": "CVE-2026-157572",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+      },
+      {
+        "id": "CVE-2026-157573",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+      },
+      {
+        "id": "CVE-2026-157574",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+      },
+      {
+        "id": "CVE-2026-157575",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157576",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
+      },
+      {
+        "id": "CVE-2026-157577",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157578",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157579",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157580",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+      },
+      {
+        "id": "CVE-2026-157582",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157583",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157584",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157585",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157586",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157587",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157588",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157589",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157590",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157591",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157592",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157593",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157594",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157596",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+      },
+      {
+        "id": "CVE-2026-157597",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+      },
+      {
+        "id": "CVE-2026-157598",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+      },
+      {
+        "id": "CVE-2026-157599",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+      },
+      {
+        "id": "CVE-2026-157600",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+      },
+      {
+        "id": "CVE-2026-157601",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+      },
+      {
+        "id": "CVE-2026-157602",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+      },
+      {
+        "id": "CVE-2026-157603",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+      },
+      {
+        "id": "CVE-2026-157604",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+      },
+      {
+        "id": "CVE-2026-157605",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+      },
+      {
+        "id": "CVE-2026-157606",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+      },
+      {
+        "id": "CVE-2026-157607",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  I ..."
+      },
+      {
+        "id": "CVE-2026-157608",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157609",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157611",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-157612",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+      },
+      {
+        "id": "CVE-2026-157613",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157614",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157615",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-157616",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  p ..."
+      },
+      {
+        "id": "CVE-2026-157617",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157618",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157620",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157621",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157622",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157624",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  A ..."
+      },
+      {
+        "id": "CVE-2026-157625",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-157626",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-157627",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-157628",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157629",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157630",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157631",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157632",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157633",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157634",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157635",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157636",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157637",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157638",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157639",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157640",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  g ..."
+      },
+      {
+        "id": "CVE-2026-157641",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157642",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157643",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157644",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157647",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157648",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157649",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157650",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  a ..."
+      },
+      {
+        "id": "CVE-2026-157651",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157652",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+      },
+      {
+        "id": "CVE-2026-157653",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157654",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157655",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157656",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157659",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157660",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  r ..."
+      },
+      {
+        "id": "CVE-2026-157661",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157662",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157663",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157664",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157665",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157666",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157667",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  v ..."
+      },
+      {
+        "id": "CVE-2026-157668",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+      },
+      {
+        "id": "CVE-2026-157669",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157670",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157671",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157672",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157673",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+      },
+      {
+        "id": "CVE-2026-157674",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+      },
+      {
+        "id": "CVE-2026-157675",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157676",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157677",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+      },
+      {
+        "id": "CVE-2026-157678",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  x ..."
+      },
+      {
+        "id": "CVE-2026-157680",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-157681",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-157682",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-157685",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-157689",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+      },
+      {
+        "id": "CVE-2026-157690",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+      },
+      {
+        "id": "CVE-2026-157691",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  K ..."
+      },
+      {
+        "id": "CVE-2026-157692",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
+        "id": "CVE-2026-157693",
+        "pkg": "linux-libc-dev",
+        "installedVersion": "6.12.122-1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+      },
+      {
         "id": "CVE-2026-3184",
         "pkg": "login",
         "installedVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
@@ -12044,6 +15572,14 @@
         "title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()"
       },
       {
+        "id": "CVE-2026-120664",
+        "pkg": "openssl",
+        "installedVersion": "3.5.10-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
+      },
+      {
         "id": "CVE-2026-95690",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.10-1~deb13u1",
@@ -12058,6 +15594,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()"
+      },
+      {
+        "id": "CVE-2026-120664",
+        "pkg": "openssl-provider-legacy",
+        "installedVersion": "3.5.10-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
       },
       {
         "id": "CVE-2007-5686",
@@ -12505,7 +16049,7 @@
         "installedVersion": "3.13.5-2+deb13u5",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "The HTTPPasswordMgr class in the urllib.request module, along with its ..."
+        "title": "python: Python: Information disclosure due to incorrect URL scheme matching"
       },
       {
         "id": "CVE-2026-16052",
@@ -12681,7 +16225,7 @@
         "installedVersion": "3.13.5-2+deb13u5",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "The HTTPPasswordMgr class in the urllib.request module, along with its ..."
+        "title": "python: Python: Information disclosure due to incorrect URL scheme matching"
       },
       {
         "id": "CVE-2026-16052",
@@ -12857,7 +16401,7 @@
         "installedVersion": "3.13.5-2+deb13u5",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "The HTTPPasswordMgr class in the urllib.request module, along with its ..."
+        "title": "python: Python: Information disclosure due to incorrect URL scheme matching"
       },
       {
         "id": "CVE-2026-16052",

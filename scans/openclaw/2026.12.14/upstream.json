@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-22T07:22:30.921Z",
+  "scannedAt": "2026-12-23T06:56:06.779Z",
   "system": {
-    "total": 565,
+    "total": 572,
     "cves": [
       {
         "id": "CVE-2026-54370",
@@ -708,6 +708,14 @@
         "title": "bzip2: bzip2: Denial of Service in bzip2recover via a specially crafted file"
       },
       {
+        "id": "CVE-2026-146838",
+        "pkg": "libc-bin",
+        "installedVersion": "2.41-12+deb13u6",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+      },
+      {
         "id": "CVE-2026-145112",
         "pkg": "libc-bin",
         "installedVersion": "2.41-12+deb13u6",
@@ -722,14 +730,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
-      },
-      {
-        "id": "CVE-2026-146838",
-        "pkg": "libc-bin",
-        "installedVersion": "2.41-12+deb13u6",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2026-148716",
@@ -796,6 +796,14 @@
         "title": "glibc: uncontrolled recursion in function check_dst_limits_calc_pos_1 in posix/regexec.c"
       },
       {
+        "id": "CVE-2026-146838",
+        "pkg": "libc6",
+        "installedVersion": "2.41-12+deb13u6",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+      },
+      {
         "id": "CVE-2026-145112",
         "pkg": "libc6",
         "installedVersion": "2.41-12+deb13u6",
@@ -810,14 +818,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "The catopen function in the GNU C Library version 2.0 and later accept ..."
-      },
-      {
-        "id": "CVE-2026-146838",
-        "pkg": "libc6",
-        "installedVersion": "2.41-12+deb13u6",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ..."
       },
       {
         "id": "CVE-2026-148716",
@@ -1956,6 +1956,22 @@
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
+        "id": "CVE-2026-144713",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "pkg": "libgssapi-krb5-2",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+      },
+      {
         "id": "CVE-2026-107708",
         "pkg": "libgssapi-krb5-2",
         "installedVersion": "1.21.3-5+deb13u2",
@@ -1994,14 +2010,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
-      },
-      {
-        "id": "CVE-2026-144713",
-        "pkg": "libgssapi-krb5-2",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-144714",
@@ -2052,6 +2060,22 @@
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
+        "id": "CVE-2026-144713",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "pkg": "libk5crypto3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+      },
+      {
         "id": "CVE-2026-107708",
         "pkg": "libk5crypto3",
         "installedVersion": "1.21.3-5+deb13u2",
@@ -2090,14 +2114,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
-      },
-      {
-        "id": "CVE-2026-144713",
-        "pkg": "libk5crypto3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-144714",
@@ -2148,6 +2164,22 @@
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
+        "id": "CVE-2026-144713",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "pkg": "libkrb5-3",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+      },
+      {
         "id": "CVE-2026-107708",
         "pkg": "libkrb5-3",
         "installedVersion": "1.21.3-5+deb13u2",
@@ -2186,14 +2218,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
-      },
-      {
-        "id": "CVE-2026-144713",
-        "pkg": "libkrb5-3",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-144714",
@@ -2244,6 +2268,22 @@
         "title": "krb5: krb5: Denial of Service via KDC stack exhaustion"
       },
       {
+        "id": "CVE-2026-144713",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "pkg": "libkrb5support0",
+        "installedVersion": "1.21.3-5+deb13u2",
+        "fixedVersion": "None",
+        "severity": "HIGH",
+        "title": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+      },
+      {
         "id": "CVE-2026-107708",
         "pkg": "libkrb5support0",
         "installedVersion": "1.21.3-5+deb13u2",
@@ -2282,14 +2322,6 @@
         "fixedVersion": "None",
         "severity": "MEDIUM",
         "title": "krb5: krb5: Account lockout bypass via multiple PA-DATA elements"
-      },
-      {
-        "id": "CVE-2026-144713",
-        "pkg": "libkrb5support0",
-        "installedVersion": "1.21.3-5+deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ..."
       },
       {
         "id": "CVE-2026-144714",
@@ -2697,7 +2729,7 @@
         "installedVersion": "3.13.5-2+deb13u5",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "The HTTPPasswordMgr class in the urllib.request module, along with its ..."
+        "title": "python: Python: Information disclosure due to incorrect URL scheme matching"
       },
       {
         "id": "CVE-2026-16052",
@@ -2873,7 +2905,7 @@
         "installedVersion": "3.13.5-2+deb13u5",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "The HTTPPasswordMgr class in the urllib.request module, along with its ..."
+        "title": "python: Python: Information disclosure due to incorrect URL scheme matching"
       },
       {
         "id": "CVE-2026-16052",
@@ -3298,6 +3330,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()"
+      },
+      {
+        "id": "CVE-2026-120664",
+        "pkg": "libssl3t64",
+        "installedVersion": "3.5.10-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
       },
       {
         "id": "CVE-2026-102010",
@@ -3804,6 +3844,14 @@
         "title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()"
       },
       {
+        "id": "CVE-2026-120664",
+        "pkg": "openssl",
+        "installedVersion": "3.5.10-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
+      },
+      {
         "id": "CVE-2026-95690",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.10-1~deb13u1",
@@ -3818,6 +3866,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()"
+      },
+      {
+        "id": "CVE-2026-120664",
+        "pkg": "openssl-provider-legacy",
+        "installedVersion": "3.5.10-1~deb13u1",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
       },
       {
         "id": "CVE-2007-5686",
@@ -4201,7 +4257,7 @@
         "installedVersion": "3.13.5-2+deb13u5",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "The HTTPPasswordMgr class in the urllib.request module, along with its ..."
+        "title": "python: Python: Information disclosure due to incorrect URL scheme matching"
       },
       {
         "id": "CVE-2026-16052",
@@ -4377,7 +4433,7 @@
         "installedVersion": "3.13.5-2+deb13u5",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "The HTTPPasswordMgr class in the urllib.request module, along with its ..."
+        "title": "python: Python: Information disclosure due to incorrect URL scheme matching"
       },
       {
         "id": "CVE-2026-16052",
@@ -4526,7 +4582,7 @@
     ]
   },
   "app": {
-    "total": 94,
+    "total": 108,
     "cves": [
       {
         "id": "CVE-2026-141399",
@@ -4551,6 +4607,102 @@
         "fixedVersion": "8.1.0",
         "severity": "MEDIUM",
         "title": "css-what is a CSS selector parser. From 3.0.0 until 8.1.0, application ..."
+      },
+      {
+        "id": "CVE-2026-145164",
+        "pkg": "domutils",
+        "installedVersion": "3.2.2",
+        "fixedVersion": "4.1.0",
+        "severity": "HIGH",
+        "title": "domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability ..."
+      },
+      {
+        "id": "CVE-2026-145165",
+        "pkg": "domutils",
+        "installedVersion": "3.2.2",
+        "fixedVersion": "4.1.0",
+        "severity": "HIGH",
+        "title": "domutils 1.3.0 before 4.1.0 contains an inefficient algorithm in remov ..."
+      },
+      {
+        "id": "CVE-2026-145158",
+        "pkg": "domutils",
+        "installedVersion": "3.2.2",
+        "fixedVersion": "4.1.0",
+        "severity": "MEDIUM",
+        "title": "domutils 1.5.0 before 4.1.0 contains a denial of service vulnerability ..."
+      },
+      {
+        "id": "CVE-2026-145166",
+        "pkg": "domutils",
+        "installedVersion": "3.2.2",
+        "fixedVersion": "4.1.0",
+        "severity": "MEDIUM",
+        "title": "domutils 1.0.0 before 4.1.0 contains an uncontrolled recursion vulnera ..."
+      },
+      {
+        "id": "CVE-2026-145167",
+        "pkg": "domutils",
+        "installedVersion": "3.2.2",
+        "fixedVersion": "4.1.0",
+        "severity": "MEDIUM",
+        "title": "domutils 1.1.0 before 4.1.0 contains an uncontrolled recursion vulnera ..."
+      },
+      {
+        "id": "CVE-2026-145168",
+        "pkg": "domutils",
+        "installedVersion": "3.2.2",
+        "fixedVersion": "4.1.0",
+        "severity": "MEDIUM",
+        "title": "domutils 3.1.0 before 4.1.0 contains a quadratic-time denial of servic ..."
+      },
+      {
+        "id": "CVE-2026-145164",
+        "pkg": "domutils",
+        "installedVersion": "4.0.2",
+        "fixedVersion": "4.1.0",
+        "severity": "HIGH",
+        "title": "domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability ..."
+      },
+      {
+        "id": "CVE-2026-145165",
+        "pkg": "domutils",
+        "installedVersion": "4.0.2",
+        "fixedVersion": "4.1.0",
+        "severity": "HIGH",
+        "title": "domutils 1.3.0 before 4.1.0 contains an inefficient algorithm in remov ..."
+      },
+      {
+        "id": "CVE-2026-145158",
+        "pkg": "domutils",
+        "installedVersion": "4.0.2",
+        "fixedVersion": "4.1.0",
+        "severity": "MEDIUM",
+        "title": "domutils 1.5.0 before 4.1.0 contains a denial of service vulnerability ..."
+      },
+      {
+        "id": "CVE-2026-145166",
+        "pkg": "domutils",
+        "installedVersion": "4.0.2",
+        "fixedVersion": "4.1.0",
+        "severity": "MEDIUM",
+        "title": "domutils 1.0.0 before 4.1.0 contains an uncontrolled recursion vulnera ..."
+      },
+      {
+        "id": "CVE-2026-145167",
+        "pkg": "domutils",
+        "installedVersion": "4.0.2",
+        "fixedVersion": "4.1.0",
+        "severity": "MEDIUM",
+        "title": "domutils 1.1.0 before 4.1.0 contains an uncontrolled recursion vulnera ..."
+      },
+      {
+        "id": "CVE-2026-145168",
+        "pkg": "domutils",
+        "installedVersion": "4.0.2",
+        "fixedVersion": "4.1.0",
+        "severity": "MEDIUM",
+        "title": "domutils 3.1.0 before 4.1.0 contains a quadratic-time denial of servic ..."
       },
       {
         "id": "CVE-2026-118773",
@@ -4615,6 +4767,14 @@
         "fixedVersion": "4.13.16",
         "severity": "LOW",
         "title": "hono: hono: Cross-site scripting via improper tag sanitization in CSS helper"
+      },
+      {
+        "id": "CVE-2026-154431",
+        "pkg": "hono",
+        "installedVersion": "4.13.13",
+        "fixedVersion": "4.13.26",
+        "severity": "LOW",
+        "title": "Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer"
       },
       {
         "id": "CVE-2026-111997",
@@ -4687,6 +4847,14 @@
         "fixedVersion": "8.1.1",
         "severity": "HIGH",
         "title": "parse5: parse5: Denial of Service via malformed Unicode surrogate input"
+      },
+      {
+        "id": "CVE-2026-144684",
+        "pkg": "postcss-selector-parser",
+        "installedVersion": "7.1.6",
+        "fixedVersion": "6.1.6, 7.1.8",
+        "severity": "MEDIUM",
+        "title": "postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion"
       },
       {
         "id": "CVE-2026-127109",
