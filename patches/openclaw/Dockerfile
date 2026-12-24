@@ -7,6 +7,7 @@ RUN set -eux; \
     apt-get update; \
     apt-mark manual ca-certificates 2>/dev/null || true; \
     apt-get dist-upgrade -y --no-install-recommends; \
+    apt-get install -y --only-upgrade --no-install-recommends dpkg libc6 libc-bin libexpat1 libgssapi-krb5-2 2>/dev/null || true; \
     apt-get purge -y --auto-remove git git-man; \
     apt-get autoremove -y; \
     rm -rf /var/lib/apt/lists/*
@@ -61,6 +62,26 @@ RUN set -eux; \
         rm -rf "$dir"/*; \
         cp -r /tmp/undici/package/* "$dir"/; \
         rm -rf /tmp/undici; \
+      fi; \
+    done; \
+    for dir in $(find /app/node_modules/.pnpm -type d -path '*/node_modules/domutils' -prune); do \
+      if grep -qE '"version": "(3\.2\.2|4\.0\.2)"' "$dir/package.json" 2>/dev/null; then \
+        mkdir -p /tmp/domutils; \
+        npm pack domutils@4.1.0 --pack-destination /tmp/domutils; \
+        tar -xzf /tmp/domutils/domutils-*.tgz -C /tmp/domutils; \
+        rm -rf "$dir"/*; \
+        cp -r /tmp/domutils/package/* "$dir"/; \
+        rm -rf /tmp/domutils; \
+      fi; \
+    done; \
+    for dir in $(find /app/node_modules/.pnpm -type d -path '*/node_modules/parse5' -prune); do \
+      if grep -q '"version": "8\.0\.1"' "$dir/package.json" 2>/dev/null; then \
+        mkdir -p /tmp/parse5; \
+        npm pack parse5@8.1.1 --pack-destination /tmp/parse5; \
+        tar -xzf /tmp/parse5/parse5-*.tgz -C /tmp/parse5; \
+        rm -rf "$dir"/*; \
+        cp -r /tmp/parse5/package/* "$dir"/; \
+        rm -rf /tmp/parse5; \
       fi; \
     done; \
     chown -R node:node /app/node_modules 2>/dev/null || true; \
