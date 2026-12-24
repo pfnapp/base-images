@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-23T06:53:47.224Z",
+  "scannedAt": "2026-12-24T07:02:34.223Z",
   "system": {
-    "total": 1595,
+    "total": 1603,
     "cves": [
       {
         "id": "CVE-2026-59180",
@@ -3724,6 +3724,14 @@
         "title": "dbus: Stack out-of-bounds write in dbus _dbus_poll() select() fallback when file descriptor exceeds FD_SETSIZE"
       },
       {
+        "id": "CVE-2026-129257",
+        "pkg": "dbus",
+        "installedVersion": "1.14.10-1~deb12u1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "dbus: File descriptor leak via SCM_RIGHTS in dbus-daemon credential reading on HAVE_CMSGCRED builds allows local denial of service"
+      },
+      {
         "id": "TEMP-1153844-83400A",
         "pkg": "dbus",
         "installedVersion": "1.14.10-1~deb12u1",
@@ -3780,6 +3788,14 @@
         "title": "dbus: Stack out-of-bounds write in dbus _dbus_poll() select() fallback when file descriptor exceeds FD_SETSIZE"
       },
       {
+        "id": "CVE-2026-129257",
+        "pkg": "dbus-bin",
+        "installedVersion": "1.14.10-1~deb12u1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "dbus: File descriptor leak via SCM_RIGHTS in dbus-daemon credential reading on HAVE_CMSGCRED builds allows local denial of service"
+      },
+      {
         "id": "TEMP-1153844-83400A",
         "pkg": "dbus-bin",
         "installedVersion": "1.14.10-1~deb12u1",
@@ -3836,6 +3852,14 @@
         "title": "dbus: Stack out-of-bounds write in dbus _dbus_poll() select() fallback when file descriptor exceeds FD_SETSIZE"
       },
       {
+        "id": "CVE-2026-129257",
+        "pkg": "dbus-daemon",
+        "installedVersion": "1.14.10-1~deb12u1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "dbus: File descriptor leak via SCM_RIGHTS in dbus-daemon credential reading on HAVE_CMSGCRED builds allows local denial of service"
+      },
+      {
         "id": "TEMP-1153844-83400A",
         "pkg": "dbus-daemon",
         "installedVersion": "1.14.10-1~deb12u1",
@@ -3892,6 +3916,14 @@
         "title": "dbus: Stack out-of-bounds write in dbus _dbus_poll() select() fallback when file descriptor exceeds FD_SETSIZE"
       },
       {
+        "id": "CVE-2026-129257",
+        "pkg": "dbus-session-bus-common",
+        "installedVersion": "1.14.10-1~deb12u1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "dbus: File descriptor leak via SCM_RIGHTS in dbus-daemon credential reading on HAVE_CMSGCRED builds allows local denial of service"
+      },
+      {
         "id": "TEMP-1153844-83400A",
         "pkg": "dbus-session-bus-common",
         "installedVersion": "1.14.10-1~deb12u1",
@@ -3948,6 +3980,14 @@
         "title": "dbus: Stack out-of-bounds write in dbus _dbus_poll() select() fallback when file descriptor exceeds FD_SETSIZE"
       },
       {
+        "id": "CVE-2026-129257",
+        "pkg": "dbus-system-bus-common",
+        "installedVersion": "1.14.10-1~deb12u1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "dbus: File descriptor leak via SCM_RIGHTS in dbus-daemon credential reading on HAVE_CMSGCRED builds allows local denial of service"
+      },
+      {
         "id": "TEMP-1153844-83400A",
         "pkg": "dbus-system-bus-common",
         "installedVersion": "1.14.10-1~deb12u1",
@@ -4002,6 +4042,14 @@
         "fixedVersion": "None",
         "severity": "LOW",
         "title": "dbus: Stack out-of-bounds write in dbus _dbus_poll() select() fallback when file descriptor exceeds FD_SETSIZE"
+      },
+      {
+        "id": "CVE-2026-129257",
+        "pkg": "dbus-user-session",
+        "installedVersion": "1.14.10-1~deb12u1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "dbus: File descriptor leak via SCM_RIGHTS in dbus-daemon credential reading on HAVE_CMSGCRED builds allows local denial of service"
       },
       {
         "id": "TEMP-1153844-83400A",
@@ -6036,6 +6084,14 @@
         "title": "dbus: Stack out-of-bounds write in dbus _dbus_poll() select() fallback when file descriptor exceeds FD_SETSIZE"
       },
       {
+        "id": "CVE-2026-129257",
+        "pkg": "libdbus-1-3",
+        "installedVersion": "1.14.10-1~deb12u1",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "dbus: File descriptor leak via SCM_RIGHTS in dbus-daemon credential reading on HAVE_CMSGCRED builds allows local denial of service"
+      },
+      {
         "id": "TEMP-1153844-83400A",
         "pkg": "libdbus-1-3",
         "installedVersion": "1.14.10-1~deb12u1",
@@ -6249,7 +6305,7 @@
         "installedVersion": "1.4.2+ds-2",
         "fixedVersion": "None",
         "severity": "LOW",
-        "title": "Xiph.Org libFLAC 1.5.0 contains a memory leak in FLAC__stream_encoder_ ..."
+        "title": "flac: flac: Denial of Service via memory leak in stream encoder"
       },
       {
         "id": "CVE-2026-95512",
@@ -6538,6 +6594,14 @@
         "fixedVersion": "None",
         "severity": "HIGH",
         "title": "glib: path traversal in glib/gio/gdbusauthmechanismsha1.c via keyring_lookup_entry and mechanism_client_data_receive"
+      },
+      {
+        "id": "CVE-2026-113626",
+        "pkg": "libglib2.0-0",
+        "installedVersion": "2.74.6-2+deb12u9",
+        "fixedVersion": "None",
+        "severity": "MEDIUM",
+        "title": "glib2: glib2: Information disclosure via temporary file creation race condition"
       },
       {
         "id": "CVE-2026-139844",
@@ -10097,7 +10161,7 @@
         "installedVersion": "2.9.14+dfsg-1.3~deb12u6",
         "fixedVersion": "None",
         "severity": "MEDIUM",
-        "title": "GNOME libxml2 through 2.15.4 contains a NULL pointer dereference vulne ..."
+        "title": "libxml2: libxml2: Denial of Service via parser context reuse"
       },
       {
         "id": "CVE-2026-76781",
@@ -12766,7 +12830,7 @@
     ]
   },
   "app": {
-    "total": 69,
+    "total": 70,
     "cves": [
       {
         "id": "CVE-2026-3449",
@@ -12775,6 +12839,14 @@
         "fixedVersion": "3.0.1, 2.0.1",
         "severity": "LOW",
         "title": "@tootallnate/once: @tootallnate/once: Denial of Service due to incorrect control flow scoping with AbortSignal"
+      },
+      {
+        "id": "CVE-2026-144616",
+        "pkg": "axios",
+        "installedVersion": "1.21.1",
+        "fixedVersion": "0.36.0, 1.22.0",
+        "severity": "MEDIUM",
+        "title": "Axios before 0.36.0 and 1.x before 1.22.0 contains an allowAbsoluteUrl ..."
       },
       {
         "id": "CVE-2026-137199",
