@@ -1,4 +1,4 @@
-ARG TAG=3.8.55
+ARG TAG=3.8.56
 FROM docker.io/diegosouzapw/omniroute:${TAG}
 
 USER root
