@@ -2,7 +2,7 @@
 
 > Automated audit of upstream application templates evaluating non-root execution, privilege posture, and CVE metrics.
 > **Policy:** Active Support Window = **Latest 5 Versions (N-4)**. Older versions are automatically marked **DEPRECATED**.
-> **Last Scan:** 2026-12-26T06:58:21.223Z | **Scanner:** Aqua Trivy
+> **Last Scan:** 2026-12-27T06:51:17.844Z | **Scanner:** Aqua Trivy
 
 ### 📊 Governance Summary
 
@@ -27,7 +27,7 @@
 |  |  | `7.1.4-php8.3-fpm-alpine` | 🟢 **SUPPORTED** | ⚠️ YES | 1/12/46/26 | 0/0/0/0 | 1/8/22/8 | 0/0/0/0 | 0/-4 | 🟡 NON-COMPLIANT (ROOT) |
 |  |  | `7.1.3-php8.3-fpm-alpine` | 🟠 **AGING** | ⚠️ YES | 2/14/56/70 | 0/0/0/0 | 1/12/47/26 | 0/0/0/0 | -1/-2 | 🟡 NON-COMPLIANT (ROOT) |
 |  |  | `7.1.2-php8.3-fpm-alpine` | 🔴 **EOL SOON** | ⚠️ YES | 2/20/63/71 | 0/0/0/0 | 2/20/62/71 | 0/0/0/0 | 0/0 | 🟡 NON-COMPLIANT (ROOT) |
-| **Uptime Kuma** | _Monitoring & Status_ | `2.5.13` | 🟢 **LATEST** | ⚠️ YES | 11/1118/961/601 | 9/118/127/10 | 5/141/449/366 | 1/27/17/2 | -6/-977 | 🔴 APP CRITICAL RISK |
+| **Uptime Kuma** | _Monitoring & Status_ | `2.5.13` | 🟢 **LATEST** | ⚠️ YES | 11/1118/961/601 | 9/118/127/10 | 3/105/443/362 | 1/27/17/2 | -8/-1013 | 🔴 APP CRITICAL RISK |
 |  |  | `2.5.12` | 🟢 **SUPPORTED** | ⚠️ YES | 11/1118/961/601 | 9/119/130/10 | 7/507/639/393 | 2/45/21/2 | -4/-611 | 🔴 APP CRITICAL RISK |
 |  |  | `2.5.11` | 🟢 **SUPPORTED** | ⚠️ YES | 11/1118/961/601 | 9/122/132/10 | 11/1118/961/601 | 2/47/23/2 | 0/0 | 🔴 APP CRITICAL RISK |
 |  |  | `2.5.10` | 🟠 **AGING** | ⚠️ YES | 11/1118/961/601 | 7/124/131/10 | ⏳ | ⏳ | ⏳ | 🔴 APP CRITICAL RISK |
@@ -42,11 +42,11 @@
 |  |  | `3.8.54` | 🟢 **SUPPORTED** | ✅ NO | 0/11/148/94 | 0/26/17/1 | 0/10/104/75 | 0/3/11/1 | 0/-1 | 🟠 APP HIGH RISK |
 |  |  | `3.8.53` | 🟠 **AGING** | ✅ NO | 0/12/149/94 | 0/26/17/1 | 0/11/148/94 | 0/3/11/1 | 0/-1 | 🟠 APP HIGH RISK |
 |  |  | `3.8.52` | 🔴 **EOL SOON** | ✅ NO | 0/14/149/94 | 2/28/27/3 | 0/14/149/94 | 2/3/13/3 | 0/0 | 🔴 APP CRITICAL RISK |
-| **OpenClaw 2** | _AI Agents & Automation_ | `2026.12.20` | 🟢 **LATEST** | ✅ NO | 0/19/298/245 | 0/73/30/2 | 0/19/292/239 | 0/29/23/2 | 0/0 | 🟠 APP HIGH RISK |
+| **OpenClaw 2** | _AI Agents & Automation_ | `2026.12.21` | 🟢 **LATEST** | ✅ NO | 0/19/298/245 | 0/73/30/2 | 0/19/292/239 | 0/29/23/2 | 0/0 | 🟠 APP HIGH RISK |
+|  |  | `2026.12.20` | 🟢 **SUPPORTED** | ✅ NO | 0/19/298/245 | 0/73/30/2 | 0/19/292/239 | 0/29/23/2 | 0/0 | 🟠 APP HIGH RISK |
 |  |  | `2026.12.19` | 🟢 **SUPPORTED** | ✅ NO | 0/19/298/245 | 0/73/30/2 | 0/19/292/239 | 0/29/23/2 | 0/0 | 🟠 APP HIGH RISK |
-|  |  | `2026.12.18` | 🟢 **SUPPORTED** | ✅ NO | 0/19/298/245 | 0/73/30/2 | 0/19/292/239 | 0/29/23/2 | 0/0 | 🟠 APP HIGH RISK |
-|  |  | `2026.12.17` | 🟠 **AGING** | ✅ NO | 0/19/298/245 | 0/73/30/2 | 0/19/292/239 | 0/29/23/2 | 0/0 | 🟠 APP HIGH RISK |
-|  |  | `2026.12.16` | 🔴 **EOL SOON** | ✅ NO | 0/19/298/245 | 0/73/30/2 | 0/19/292/239 | 0/29/23/2 | 0/0 | 🟠 APP HIGH RISK |
+|  |  | `2026.12.18` | 🟠 **AGING** | ✅ NO | 0/19/298/245 | 0/73/30/2 | 0/19/292/239 | 0/29/23/2 | 0/0 | 🟠 APP HIGH RISK |
+|  |  | `2026.12.17` | 🔴 **EOL SOON** | ✅ NO | 0/19/298/245 | 0/73/30/2 | 0/19/292/239 | 0/29/23/2 | 0/0 | 🟠 APP HIGH RISK |
 | **n8n** | _AI Agents & Automation_ | `3.8.2` | 🟢 **LATEST** | ✅ NO | 0/3/6/3 | 0/6/9/1 | 0/1/16/13 | 3/65/75/5 | 0/-2 | 🟠 APP HIGH RISK |
 |  |  | `3.8.1` | 🟢 **SUPPORTED** | ✅ NO | 0/3/6/3 | 0/6/9/1 | 0/1/16/13 | 3/65/75/5 | 0/-2 | 🟠 APP HIGH RISK |
 |  |  | `3.8.0` | 🟢 **SUPPORTED** | ✅ NO | 0/3/6/3 | 0/6/9/1 | 0/1/16/13 | 3/65/75/5 | 0/-2 | 🟠 APP HIGH RISK |
@@ -114,6 +114,7 @@
 | **9Router** | `0.5.75` | 2026-10-15 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 0.5.104 immediately. |
 | **OmniRoute** | `3.8.51` | 2026-12-24 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 3.8.56 immediately. |
 | **OmniRoute** | `3.8.50` | 2026-12-06 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 3.8.55 immediately. |
+| **OpenClaw 2** | `2026.12.16` | 2026-12-26 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 2026.12.21 immediately. |
 | **OpenClaw 2** | `2026.12.15` | 2026-12-24 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 2026.12.20 immediately. |
 | **OpenClaw 2** | `2026.12.14` | 2026-12-24 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 2026.12.19 immediately. |
 | **OpenClaw 2** | `2026.12.13` | 2026-12-22 | ⛔ **UNSUPPORTED**: UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 2026.12.18 immediately. |
@@ -290,7 +291,7 @@ _No Critical or High app-level vulnerabilities detected._
 
 | Layer | Critical Δ | High Δ | Medium Δ | Low Δ | Total Δ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| System | -6 | -977 | -512 | -235 | -1743 |
+| System | -8 | -1013 | -518 | -239 | -1795 |
 | App | -8 | -91 | — | — | -218 |
 
 </details>
@@ -349,9 +350,9 @@ _No Critical or High system-level vulnerabilities detected._
 </details>
 
 <details>
-<summary><b>OpenClaw 2 (<code>2026.12.20</code>) — App: 0 Critical, 73 High | System: 0 Critical, 19 High</b></summary>
+<summary><b>OpenClaw 2 (<code>2026.12.21</code>) — App: 0 Critical, 73 High | System: 0 Critical, 19 High</b></summary>
 
-- **Full Reference:** `openclaw/openclaw:2026.12.20`
+- **Full Reference:** `openclaw/openclaw:2026.12.21`
 - **Root Status:** ✅ Runs non-root (`node`)
 - **Posture:** 🟠 APP HIGH RISK
 
