@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-29T07:56:18.123Z",
+  "scannedAt": "2026-12-30T07:41:11.526Z",
   "system": {
     "total": 12,
     "cves": [
@@ -102,8 +102,16 @@
     ]
   },
   "app": {
-    "total": 16,
+    "total": 19,
     "cves": [
+      {
+        "id": "CVE-2026-101915",
+        "pkg": "@grpc/grpc-js",
+        "installedVersion": "1.14.5",
+        "fixedVersion": "1.13.7, 1.14.6",
+        "severity": "LOW",
+        "title": "@grpc/grpc-js: The server transmits some error messages thrown by method handlers to the client in status messages"
+      },
       {
         "id": "CVE-2026-137058",
         "pkg": "cron-parser",
@@ -231,6 +239,22 @@
         "fixedVersion": "None",
         "severity": "HIGH",
         "title": "promzard context property names allow JavaScript code injection"
+      },
+      {
+        "id": "CVE-2026-162009",
+        "pkg": "tar",
+        "installedVersion": "8.1.6",
+        "fixedVersion": "8.1.9",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 8.0.0 ..."
+      },
+      {
+        "id": "CVE-2026-162009",
+        "pkg": "tar",
+        "installedVersion": "8.1.6",
+        "fixedVersion": "8.1.9",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 8.0.0 ..."
       }
     ]
   }

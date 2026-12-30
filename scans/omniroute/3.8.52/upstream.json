@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-29T07:55:13.972Z",
+  "scannedAt": "2026-12-30T07:39:40.265Z",
   "system": {
-    "total": 289,
+    "total": 291,
     "cves": [
       {
         "id": "CVE-2026-109518",
@@ -1500,20 +1500,28 @@
         "title": "SQLite before 3.55.0 built with FTS5 contains an out-of-bounds read vu ..."
       },
       {
+        "id": "CVE-2026-161338",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite through 3.55.0 contains a use-after-free and heap buffer overfl ..."
+      },
+      {
+        "id": "CVE-2026-161339",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite through 3.55.0 contains a use-after-free vulnerability in the F ..."
+      },
+      {
         "id": "CVE-2026-107496",
         "pkg": "libssl3t64",
         "installedVersion": "3.5.7-1~deb13u3",
         "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
-      },
-      {
-        "id": "CVE-2026-120664",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.7-1~deb13u3",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
       },
       {
         "id": "CVE-2026-121482",
@@ -1570,6 +1578,14 @@
         "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120664",
+        "pkg": "libssl3t64",
+        "installedVersion": "3.5.7-1~deb13u3",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: openssl: Denial of Service via inefficient path validation of malformed IPAddrBlocks extensions"
       },
       {
         "id": "CVE-2026-120666",
@@ -1876,14 +1892,6 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
-        "id": "CVE-2026-120664",
-        "pkg": "openssl",
-        "installedVersion": "3.5.7-1~deb13u3",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
-      },
-      {
         "id": "CVE-2026-121482",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u3",
@@ -1938,6 +1946,14 @@
         "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120664",
+        "pkg": "openssl",
+        "installedVersion": "3.5.7-1~deb13u3",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: openssl: Denial of Service via inefficient path validation of malformed IPAddrBlocks extensions"
       },
       {
         "id": "CVE-2026-120666",
@@ -1988,14 +2004,6 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
-        "id": "CVE-2026-120664",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.7-1~deb13u3",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
-      },
-      {
         "id": "CVE-2026-121482",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u3",
@@ -2050,6 +2058,14 @@
         "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120664",
+        "pkg": "openssl-provider-legacy",
+        "installedVersion": "3.5.7-1~deb13u3",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: openssl: Denial of Service via inefficient path validation of malformed IPAddrBlocks extensions"
       },
       {
         "id": "CVE-2026-120666",
@@ -2318,7 +2334,7 @@
     ]
   },
   "app": {
-    "total": 60,
+    "total": 70,
     "cves": [
       {
         "id": "CVE-2026-144776",
@@ -2735,6 +2751,86 @@
         "fixedVersion": "8.0.0",
         "severity": "MEDIUM",
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+      },
+      {
+        "id": "CVE-2026-161993",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.0",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 4.4.1 ..."
+      },
+      {
+        "id": "CVE-2026-162093",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.1.4",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+      },
+      {
+        "id": "CVE-2026-162097",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.5",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162099",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.5",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162100",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.5",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162101",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.4",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162102",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.0.3",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162021",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.1.6",
+        "severity": "LOW",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162094",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.1.3",
+        "severity": "LOW",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162095",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.1.1",
+        "severity": "LOW",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
       },
       {
         "id": "CVE-2026-109924",

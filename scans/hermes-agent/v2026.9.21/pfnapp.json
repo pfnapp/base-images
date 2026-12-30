@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-29T07:57:07.824Z",
+  "scannedAt": "2026-12-30T07:42:07.981Z",
   "system": {
-    "total": 3447,
+    "total": 3482,
     "cves": [
       {
         "id": "CVE-2026-109518",
@@ -14920,8 +14920,8 @@
         "pkg": "libdbus-1-3",
         "installedVersion": "1.16.2-2",
         "fixedVersion": "1.16.6-0+deb13u1",
-        "severity": "LOW",
-        "title": "dbus: File descriptor leak via SCM_RIGHTS in dbus-daemon credential reading on HAVE_CMSGCRED builds allows local denial of service"
+        "severity": "UNKNOWN",
+        "title": "A flaw was found in dbus. A local attacker can cause a denial of servi ..."
       },
       {
         "id": "TEMP-1153844-83400A",
@@ -19988,6 +19988,14 @@
         "title": "python: Python pkgutil.get_data(): Path Traversal via improper resource argument validation"
       },
       {
+        "id": "TEMP-0000000-1399CF",
+        "pkg": "librabbitmq4",
+        "installedVersion": "0.15.0-1+deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "[GHSA-5fp7-wg2f-hhgp: Remote client-side memory exhaustion via unvalidated AMQP frame channels and ignored frame types]"
+      },
+      {
         "id": "TEMP-0000000-7AE022",
         "pkg": "librabbitmq4",
         "installedVersion": "0.15.0-1+deb13u2",
@@ -20556,6 +20564,22 @@
         "title": "SQLite before 3.55.0 built with FTS5 contains an out-of-bounds read vu ..."
       },
       {
+        "id": "CVE-2026-161338",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite through 3.55.0 contains a use-after-free and heap buffer overfl ..."
+      },
+      {
+        "id": "CVE-2026-161339",
+        "pkg": "libsqlite3-0",
+        "installedVersion": "3.46.1-7+deb13u2",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "SQLite through 3.55.0 contains a use-after-free vulnerability in the F ..."
+      },
+      {
         "id": "TEMP-1159383-A1979E",
         "pkg": "libsrt1.5-gnutls",
         "installedVersion": "1.5.4-1+deb13u1",
@@ -20578,14 +20602,6 @@
         "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
-      },
-      {
-        "id": "CVE-2026-120664",
-        "pkg": "libssl3t64",
-        "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
       },
       {
         "id": "CVE-2026-121482",
@@ -20722,6 +20738,14 @@
         "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120664",
+        "pkg": "libssl3t64",
+        "installedVersion": "3.5.7-1~deb13u2",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: openssl: Denial of Service via inefficient path validation of malformed IPAddrBlocks extensions"
       },
       {
         "id": "CVE-2026-120666",
@@ -25700,6 +25724,14 @@
         "title": "openssh: OpenSSH: Password authentication bypass via password hash misinterpretation"
       },
       {
+        "id": "CVE-2026-161186",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "ssh in OpenSSH before 10.7 allows host impersonation because of an ina ..."
+      },
+      {
         "id": "CVE-2026-55654",
         "pkg": "openssh-client",
         "installedVersion": "1:10.0p1-7+deb13u4",
@@ -25730,14 +25762,6 @@
         "fixedVersion": "None",
         "severity": "UNKNOWN",
         "title": "sshd in OpenSSH before 10.7 sometimes allows ticket substitution attac ..."
-      },
-      {
-        "id": "CVE-2026-161186",
-        "pkg": "openssh-client",
-        "installedVersion": "1:10.0p1-7+deb13u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "ssh in OpenSSH before 10.7 allows host impersonation because of an ina ..."
       },
       {
         "id": "CVE-2026-161187",
@@ -25836,14 +25860,6 @@
         "title": "sshd in OpenSSH before 10.7 can write bsdauth keyboard-interactive res ..."
       },
       {
-        "id": "CVE-2026-161209",
-        "pkg": "openssh-client",
-        "installedVersion": "1:10.0p1-7+deb13u4",
-        "fixedVersion": "None",
-        "severity": "UNKNOWN",
-        "title": "sshd in OpenSSH before 10.7, when PAM is not used and the password dat ..."
-      },
-      {
         "id": "CVE-2026-161210",
         "pkg": "openssh-client",
         "installedVersion": "1:10.0p1-7+deb13u4",
@@ -25876,6 +25892,270 @@
         "title": "ssh in OpenSSH before 10.7 does not properly honor certain revocation  ..."
       },
       {
+        "id": "CVE-2026-161215",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh in OpenSSH before 10.7 allows use of UpdateHostKeys to update a co ..."
+      },
+      {
+        "id": "CVE-2026-161217",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh in OpenSSH before 10.7 mishandles SSHFP lookup when a key type lac ..."
+      },
+      {
+        "id": "CVE-2026-161218",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh in OpenSSH before 10.7 proceeds unsafely in certain StrictHostKeyC ..."
+      },
+      {
+        "id": "CVE-2026-161229",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh in OpenSSH before 10.7, in certain ambiguous configurations, can e ..."
+      },
+      {
+        "id": "CVE-2026-161230",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh in OpenSSH before 10.7 allows forwarding permissions to persist af ..."
+      },
+      {
+        "id": "CVE-2026-161231",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "AddKeysToAgent in ssh in OpenSSH before 10.7 can overwrite key data fo ..."
+      },
+      {
+        "id": "CVE-2026-161234",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "xauth in ssh in OpenSSH before 10.7 can sometimes exhibit fail-open be ..."
+      },
+      {
+        "id": "CVE-2026-161235",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh in OpenSSH before 10.7 allows use of unexpected hostname case to e ..."
+      },
+      {
+        "id": "CVE-2026-161236",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "OpenSSH before 10.7 can insert unexpected characters, for example newl ..."
+      },
+      {
+        "id": "CVE-2026-161238",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "scp in OpenSSH before 10.7 mishandles ~user expansion and related esca ..."
+      },
+      {
+        "id": "CVE-2026-161239",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "scp in OpenSSH before 10.7, when -O is used, sometimes does not keep p ..."
+      },
+      {
+        "id": "CVE-2026-161240",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "scp in OpenSSH before 10.7 mishandles recursive filename filtering at  ..."
+      },
+      {
+        "id": "CVE-2026-161242",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "makeargv in sftp in OpenSSH before 10.7, when tab completion is used,  ..."
+      },
+      {
+        "id": "CVE-2026-161243",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "sftp in OpenSSH before 10.7 omits escaping of certain characters such  ..."
+      },
+      {
+        "id": "CVE-2026-161244",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In sftp in OpenSSH before 10.7, process_get is passed the server-expan ..."
+      },
+      {
+        "id": "CVE-2026-161245",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In OpenSSH before 10.7, scp and sftp allow the server to specify wheth ..."
+      },
+      {
+        "id": "CVE-2026-161246",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In OpenSSH before 10.7, scp and sftp can use weak directory permission ..."
+      },
+      {
+        "id": "CVE-2026-161247",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In OpenSSH before 10.7, a recursive upload (with scp or sftp) can expe ..."
+      },
+      {
+        "id": "CVE-2026-161248",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "In OpenSSH before 10.7, scp and sftp, when -p is used, can produce wor ..."
+      },
+      {
+        "id": "CVE-2026-161249",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh-agent in OpenSSH before 10.7 can lose destination constraints when ..."
+      },
+      {
+        "id": "CVE-2026-161250",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh-agent in OpenSSH before 10.7 incorrectly allows destination constr ..."
+      },
+      {
+        "id": "CVE-2026-161251",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh-agent in OpenSSH before 10.7 does not have a check, before each re ..."
+      },
+      {
+        "id": "CVE-2026-161252",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh-add in OpenSSH before 10.7 fails to consider revocation during loa ..."
+      },
+      {
+        "id": "CVE-2026-161253",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh-keygen in OpenSSH before 10.7 mishandles principal data in certain ..."
+      },
+      {
+        "id": "CVE-2026-161255",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh-keygen in OpenSSH before 10.7 has a chmod race condition related t ..."
+      },
+      {
+        "id": "CVE-2026-161256",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh-keygen in OpenSSH before 10.7 has a chmod race condition related t ..."
+      },
+      {
+        "id": "CVE-2026-161257",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh-keygen in OpenSSH before 10.7 proceeds to use a FIDO resident key  ..."
+      },
+      {
+        "id": "CVE-2026-161258",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh-keysign in OpenSSH before 10.7 does not ensure that the local addr ..."
+      },
+      {
+        "id": "CVE-2026-161260",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh-keysign in OpenSSH before 10.7 incorrectly proceeds with use of a  ..."
+      },
+      {
+        "id": "CVE-2026-161261",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "ssh-keysign in OpenSSH before 10.7 can mishandle HostbasedAuthenticati ..."
+      },
+      {
+        "id": "CVE-2026-161263",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "sshd in OpenSSH before 10.7 does not constrain (e.g., as a function of ..."
+      },
+      {
+        "id": "CVE-2026-161266",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "sshd in OpenSSH before 10.7, when comparing a count value to the MaxAu ..."
+      },
+      {
+        "id": "CVE-2026-161271",
+        "pkg": "openssh-client",
+        "installedVersion": "1:10.0p1-7+deb13u4",
+        "fixedVersion": "None",
+        "severity": "UNKNOWN",
+        "title": "sshd in OpenSSH before 10.7 does not properly set a rate limit for pot ..."
+      },
+      {
         "id": "CVE-2026-84782",
         "pkg": "openssl",
         "installedVersion": "3.5.7-1~deb13u2",
@@ -25890,14 +26170,6 @@
         "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "MEDIUM",
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
-      },
-      {
-        "id": "CVE-2026-120664",
-        "pkg": "openssl",
-        "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
       },
       {
         "id": "CVE-2026-121482",
@@ -26034,6 +26306,14 @@
         "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120664",
+        "pkg": "openssl",
+        "installedVersion": "3.5.7-1~deb13u2",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: openssl: Denial of Service via inefficient path validation of malformed IPAddrBlocks extensions"
       },
       {
         "id": "CVE-2026-120666",
@@ -26108,14 +26388,6 @@
         "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption"
       },
       {
-        "id": "CVE-2026-120664",
-        "pkg": "openssl-provider-legacy",
-        "installedVersion": "3.5.7-1~deb13u2",
-        "fixedVersion": "None",
-        "severity": "MEDIUM",
-        "title": "Issue summary: Verifying a certificate chain whose leaf carries an inv ..."
-      },
-      {
         "id": "CVE-2026-121482",
         "pkg": "openssl-provider-legacy",
         "installedVersion": "3.5.7-1~deb13u2",
@@ -26250,6 +26522,14 @@
         "fixedVersion": "3.5.10-1~deb13u1",
         "severity": "LOW",
         "title": "openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex"
+      },
+      {
+        "id": "CVE-2026-120664",
+        "pkg": "openssl-provider-legacy",
+        "installedVersion": "3.5.7-1~deb13u2",
+        "fixedVersion": "None",
+        "severity": "LOW",
+        "title": "openssl: openssl: Denial of Service via inefficient path validation of malformed IPAddrBlocks extensions"
       },
       {
         "id": "CVE-2026-120666",
@@ -27582,7 +27862,7 @@
     ]
   },
   "app": {
-    "total": 283,
+    "total": 293,
     "cves": [
       {
         "id": "CVE-2026-101916",
@@ -27596,7 +27876,7 @@
         "id": "CVE-2026-101915",
         "pkg": "@grpc/grpc-js",
         "installedVersion": "1.14.4",
-        "fixedVersion": "1.13.6, 1.14.5",
+        "fixedVersion": "1.13.7, 1.14.6",
         "severity": "LOW",
         "title": "@grpc/grpc-js: The server transmits some error messages thrown by method handlers to the client in status messages"
       },
@@ -28289,6 +28569,62 @@
         "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
       },
       {
+        "id": "CVE-2026-161993",
+        "pkg": "tar",
+        "installedVersion": "7.5.16",
+        "fixedVersion": "8.0.0",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 4.4.1 ..."
+      },
+      {
+        "id": "CVE-2026-162093",
+        "pkg": "tar",
+        "installedVersion": "7.5.16",
+        "fixedVersion": "8.1.4",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+      },
+      {
+        "id": "CVE-2026-162097",
+        "pkg": "tar",
+        "installedVersion": "7.5.16",
+        "fixedVersion": "8.0.5",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162099",
+        "pkg": "tar",
+        "installedVersion": "7.5.16",
+        "fixedVersion": "8.0.5",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162100",
+        "pkg": "tar",
+        "installedVersion": "7.5.16",
+        "fixedVersion": "8.0.5",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162101",
+        "pkg": "tar",
+        "installedVersion": "7.5.16",
+        "fixedVersion": "8.0.4",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162102",
+        "pkg": "tar",
+        "installedVersion": "7.5.16",
+        "fixedVersion": "8.0.3",
+        "severity": "MEDIUM",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
         "id": "CVE-2026-59871",
         "pkg": "tar",
         "installedVersion": "7.5.16",
@@ -28303,6 +28639,30 @@
         "fixedVersion": "7.5.17",
         "severity": "MEDIUM",
         "title": "node-tar: node-tar: Denial of Service via crafted archive with NUL bytes in metadata"
+      },
+      {
+        "id": "CVE-2026-162021",
+        "pkg": "tar",
+        "installedVersion": "7.5.16",
+        "fixedVersion": "8.1.6",
+        "severity": "LOW",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162094",
+        "pkg": "tar",
+        "installedVersion": "7.5.16",
+        "fixedVersion": "8.1.3",
+        "severity": "LOW",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+      },
+      {
+        "id": "CVE-2026-162095",
+        "pkg": "tar",
+        "installedVersion": "7.5.16",
+        "fixedVersion": "8.1.1",
+        "severity": "LOW",
+        "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
       },
       {
         "id": "CVE-2026-12151",

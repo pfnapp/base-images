@@ -1,12 +1,20 @@
 {
-  "scannedAt": "2026-12-29T07:58:55.146Z",
+  "scannedAt": "2026-12-30T07:44:20.329Z",
   "system": {
     "total": 0,
     "cves": []
   },
   "app": {
-    "total": 9,
+    "total": 17,
     "cves": [
+      {
+        "id": "GHSA-c9gr-gmg4-2vqv",
+        "pkg": "github.com/andybalholm/brotli",
+        "installedVersion": "v1.2.1",
+        "fixedVersion": "1.2.7",
+        "severity": "LOW",
+        "title": "github.com/andybalholm/brotli has a panic when decoding malformed brotli-compressed data"
+      },
       {
         "id": "CVE-2026-45045",
         "pkg": "github.com/gofiber/fiber/v2",
@@ -24,6 +32,14 @@
         "title": "github.com/rabbitmq/amqp091-go: amqp091-go: Denial of Service via excessive memory allocation during frame parsing"
       },
       {
+        "id": "CVE-2026-162188",
+        "pkg": "go.opentelemetry.io/otel/exporters/otlp/otlptrace",
+        "installedVersion": "v1.44.0",
+        "fixedVersion": "1.48.0",
+        "severity": "MEDIUM",
+        "title": "OpenTelemetry-Go: Malformed HTTP input can cause loss of unrelated spans in an OTLP export batch"
+      },
+      {
         "id": "CVE-2026-81870",
         "pkg": "go.opentelemetry.io/otel/exporters/otlp/otlptrace",
         "installedVersion": "v1.44.0",
@@ -32,12 +48,60 @@
         "title": "github.com/open-telemetry/opentelemetry-go: OpenTelemetry-Go: Information disclosure via exporter configuration logging"
       },
       {
+        "id": "CVE-2026-162186",
+        "pkg": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc",
+        "installedVersion": "v1.44.0",
+        "fixedVersion": "1.48.0",
+        "severity": "MEDIUM",
+        "title": "OpenTelemetry-Go: OTLP retry budget bypass on saturated throttle can block exports"
+      },
+      {
+        "id": "CVE-2026-162188",
+        "pkg": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc",
+        "installedVersion": "v1.44.0",
+        "fixedVersion": "1.48.0",
+        "severity": "MEDIUM",
+        "title": "OpenTelemetry-Go: Malformed HTTP input can cause loss of unrelated spans in an OTLP export batch"
+      },
+      {
+        "id": "CVE-2026-162195",
+        "pkg": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc",
+        "installedVersion": "v1.44.0",
+        "fixedVersion": "1.48.0",
+        "severity": "MEDIUM",
+        "title": "OpenTelemetry Go: Malformed OTLP exporter headers can disclose credentials in application logs"
+      },
+      {
         "id": "CVE-2026-81870",
         "pkg": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc",
         "installedVersion": "v1.44.0",
         "fixedVersion": "1.45.0",
         "severity": "LOW",
         "title": "github.com/open-telemetry/opentelemetry-go: OpenTelemetry-Go: Information disclosure via exporter configuration logging"
+      },
+      {
+        "id": "CVE-2026-162186",
+        "pkg": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp",
+        "installedVersion": "v1.44.0",
+        "fixedVersion": "1.48.0",
+        "severity": "MEDIUM",
+        "title": "OpenTelemetry-Go: OTLP retry budget bypass on saturated throttle can block exports"
+      },
+      {
+        "id": "CVE-2026-162188",
+        "pkg": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp",
+        "installedVersion": "v1.44.0",
+        "fixedVersion": "1.48.0",
+        "severity": "MEDIUM",
+        "title": "OpenTelemetry-Go: Malformed HTTP input can cause loss of unrelated spans in an OTLP export batch"
+      },
+      {
+        "id": "CVE-2026-162195",
+        "pkg": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp",
+        "installedVersion": "v1.44.0",
+        "fixedVersion": "1.48.0",
+        "severity": "MEDIUM",
+        "title": "OpenTelemetry Go: Malformed OTLP exporter headers can disclose credentials in application logs"
       },
       {
         "id": "CVE-2026-81870",
