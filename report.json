@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0.0",
   "summary": {
-    "generatedAt": "2026-12-31T10:53:37.532Z",
+    "generatedAt": "2026-12-31T10:54:19.750Z",
     "scanner": "Aqua Trivy",
     "supportWindowPolicy": "N-4 (Max 5 active versions)",
     "totalApplications": 17,
     "totalMonitoredVersions": 65,
     "runAsRootCount": 44,
     "criticalVulnerabilityCount": 113,
-    "highVulnerabilityCount": 1958,
+    "highVulnerabilityCount": 1945,
     "pfnappScannedCount": 55,
     "totalCveReduction": 8040
   },
@@ -59511,9 +59511,152 @@
       "registry": "docker.io",
       "monitoredVersions": [
         {
+          "tag": "0.6.13",
+          "fullRef": "decolua/9router:0.6.13",
+          "rank": 1,
+          "lifecycleStatus": "LATEST",
+          "lifecycleBadge": "🟢",
+          "lifecycleAdvice": "Recommended active release",
+          "security": {
+            "runAsRoot": true,
+            "configuredUser": "root",
+            "uidLabel": "0 (root)"
+          },
+          "vulnerabilities": {
+            "upstream": {
+              "system": {
+                "critical": 0,
+                "high": 3,
+                "medium": 6,
+                "low": 3,
+                "fixable": 0,
+                "total": 12
+              },
+              "app": {
+                "critical": 1,
+                "high": 26,
+                "medium": 24,
+                "low": 6,
+                "fixable": 0,
+                "total": 57
+              }
+            },
+            "pfnapp": {
+              "scanned": true,
+              "system": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "fixable": 0,
+                "total": 0,
+                "topCves": [],
+                "allCves": []
+              },
+              "app": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "fixable": 0,
+                "total": 0,
+                "topCves": [],
+                "allCves": []
+              }
+            },
+            "reduction": {
+              "system": {
+                "critical": 0,
+                "high": -3,
+                "medium": -6,
+                "low": -3,
+                "total": -12
+              },
+              "app": {
+                "critical": -1,
+                "high": -26,
+                "medium": -24,
+                "low": -6,
+                "total": -57
+              }
+            }
+          },
+          "topAppCves": [
+            {
+              "id": "CVE-2026-137199",
+              "pkg": "cross-spawn",
+              "installedVersion": "7.0.6",
+              "fixedVersion": "7.1.0, 6.0.7",
+              "severity": "CRITICAL",
+              "title": "CVE-2026-137199"
+            },
+            {
+              "id": "CVE-2026-137197",
+              "pkg": "cross-spawn",
+              "installedVersion": "7.0.6",
+              "fixedVersion": "7.1.1, 6.0.8",
+              "severity": "HIGH",
+              "title": "CVE-2026-137197"
+            },
+            {
+              "id": "CVE-2026-137198",
+              "pkg": "cross-spawn",
+              "installedVersion": "7.0.6",
+              "fixedVersion": "7.1.0, 6.0.7",
+              "severity": "HIGH",
+              "title": "CVE-2026-137198"
+            },
+            {
+              "id": "CVE-2026-93750",
+              "pkg": "http-cache-semantics",
+              "installedVersion": "4.2.0",
+              "fixedVersion": "4.3.0",
+              "severity": "HIGH",
+              "title": "CVE-2026-93750"
+            },
+            {
+              "id": "CVE-2026-127109",
+              "pkg": "promzard",
+              "installedVersion": "2.0.0",
+              "fixedVersion": "None",
+              "severity": "HIGH",
+              "title": "CVE-2026-127109"
+            }
+          ],
+          "topSystemCves": [
+            {
+              "id": "CVE-2026-124747",
+              "pkg": "busybox",
+              "installedVersion": "1.38.0-r9",
+              "fixedVersion": "1.38.0-r12",
+              "severity": "HIGH",
+              "title": "CVE-2026-124747"
+            },
+            {
+              "id": "CVE-2026-124747",
+              "pkg": "busybox-binsh",
+              "installedVersion": "1.38.0-r9",
+              "fixedVersion": "1.38.0-r12",
+              "severity": "HIGH",
+              "title": "CVE-2026-124747"
+            },
+            {
+              "id": "CVE-2026-124747",
+              "pkg": "ssl_client",
+              "installedVersion": "1.38.0-r9",
+              "fixedVersion": "1.38.0-r12",
+              "severity": "HIGH",
+              "title": "CVE-2026-124747"
+            }
+          ],
+          "posture": "APP CRITICAL RISK",
+          "postureBadge": "🔴",
+          "scannedAt": "2026-12-31T10:54:19.750Z"
+        },
+        {
           "tag": "0.6.5",
           "fullRef": "decolua/9router:0.6.5",
-          "rank": 1,
+          "rank": 2,
           "lifecycleStatus": "LATEST",
           "lifecycleBadge": "🟢",
           "lifecycleAdvice": "Recommended active release",
@@ -59808,7 +59951,7 @@
         {
           "tag": "0.6.3",
           "fullRef": "decolua/9router:0.6.3",
-          "rank": 2,
+          "rank": 3,
           "lifecycleStatus": "SUPPORTED",
           "lifecycleBadge": "🟢",
           "lifecycleAdvice": "Actively maintained",
@@ -60233,7 +60376,7 @@
         {
           "tag": "0.6.2",
           "fullRef": "decolua/9router:0.6.2",
-          "rank": 3,
+          "rank": 4,
           "lifecycleStatus": "SUPPORTED",
           "lifecycleBadge": "🟢",
           "lifecycleAdvice": "Actively maintained",
@@ -60834,7 +60977,7 @@
         {
           "tag": "0.6.1",
           "fullRef": "decolua/9router:0.6.1",
-          "rank": 4,
+          "rank": 5,
           "lifecycleStatus": "AGING",
           "lifecycleBadge": "🟠",
           "lifecycleAdvice": "Plan upgrade to latest",
@@ -61431,666 +61574,14 @@
           "posture": "APP CRITICAL RISK",
           "postureBadge": "🔴",
           "scannedAt": "2026-12-31T07:41:13.914Z"
-        },
-        {
-          "tag": "0.5.131",
-          "fullRef": "decolua/9router:0.5.131",
-          "rank": 5,
-          "lifecycleStatus": "EOL SOON",
-          "lifecycleBadge": "🔴",
-          "lifecycleAdvice": "Next upstream release will deprecate this version",
-          "security": {
-            "runAsRoot": true,
-            "configuredUser": "root",
-            "uidLabel": "0 (root)"
-          },
-          "vulnerabilities": {
-            "upstream": {
-              "system": {
-                "critical": 1,
-                "high": 10,
-                "medium": 22,
-                "low": 14,
-                "fixable": 47,
-                "total": 47
-              },
-              "app": {
-                "critical": 1,
-                "high": 39,
-                "medium": 33,
-                "low": 12,
-                "fixable": 84,
-                "total": 85
-              }
-            },
-            "pfnapp": {
-              "scanned": true,
-              "system": {
-                "critical": 1,
-                "high": 7,
-                "medium": 11,
-                "low": 4,
-                "fixable": 23,
-                "total": 23,
-                "topCves": [
-                  {
-                    "id": "CVE-2026-124747",
-                    "pkg": "busybox",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r35",
-                    "severity": "HIGH",
-                    "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
-                  },
-                  {
-                    "id": "CVE-2026-38754",
-                    "pkg": "busybox",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r33",
-                    "severity": "HIGH",
-                    "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
-                  },
-                  {
-                    "id": "CVE-2026-124747",
-                    "pkg": "busybox-binsh",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r35",
-                    "severity": "HIGH",
-                    "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
-                  },
-                  {
-                    "id": "CVE-2026-38754",
-                    "pkg": "busybox-binsh",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r33",
-                    "severity": "HIGH",
-                    "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
-                  },
-                  {
-                    "id": "CVE-2026-143951",
-                    "pkg": "dbus-libs",
-                    "installedVersion": "1.16.2-r2",
-                    "fixedVersion": "1.16.6-r0",
-                    "severity": "HIGH",
-                    "title": "dbus: dbus: privilege escalation via forged replies in libdbus"
-                  }
-                ],
-                "allCves": [
-                  {
-                    "id": "CVE-2026-124747",
-                    "pkg": "busybox",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r35",
-                    "severity": "HIGH",
-                    "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
-                  },
-                  {
-                    "id": "CVE-2026-38754",
-                    "pkg": "busybox",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r33",
-                    "severity": "HIGH",
-                    "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
-                  },
-                  {
-                    "id": "CVE-2026-38753",
-                    "pkg": "busybox",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r34",
-                    "severity": "MEDIUM",
-                    "title": "busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function"
-                  },
-                  {
-                    "id": "CVE-2026-38755",
-                    "pkg": "busybox",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r35",
-                    "severity": "MEDIUM",
-                    "title": "busybox: Busybox: Denial of Service via heap overflow in evalcommand() function"
-                  },
-                  {
-                    "id": "CVE-2025-60876",
-                    "pkg": "busybox",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r35",
-                    "severity": "LOW",
-                    "title": "busybox: BusyBox wget: HTTP request-target allows header injection"
-                  },
-                  {
-                    "id": "CVE-2026-124747",
-                    "pkg": "busybox-binsh",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r35",
-                    "severity": "HIGH",
-                    "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
-                  },
-                  {
-                    "id": "CVE-2026-38754",
-                    "pkg": "busybox-binsh",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r33",
-                    "severity": "HIGH",
-                    "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
-                  },
-                  {
-                    "id": "CVE-2026-38753",
-                    "pkg": "busybox-binsh",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r34",
-                    "severity": "MEDIUM",
-                    "title": "busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function"
-                  },
-                  {
-                    "id": "CVE-2026-38755",
-                    "pkg": "busybox-binsh",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r35",
-                    "severity": "MEDIUM",
-                    "title": "busybox: Busybox: Denial of Service via heap overflow in evalcommand() function"
-                  },
-                  {
-                    "id": "CVE-2025-60876",
-                    "pkg": "busybox-binsh",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r35",
-                    "severity": "LOW",
-                    "title": "busybox: BusyBox wget: HTTP request-target allows header injection"
-                  },
-                  {
-                    "id": "CVE-2026-143951",
-                    "pkg": "dbus-libs",
-                    "installedVersion": "1.16.2-r2",
-                    "fixedVersion": "1.16.6-r0",
-                    "severity": "HIGH",
-                    "title": "dbus: dbus: privilege escalation via forged replies in libdbus"
-                  },
-                  {
-                    "id": "CVE-2026-120749",
-                    "pkg": "dbus-libs",
-                    "installedVersion": "1.16.2-r2",
-                    "fixedVersion": "1.16.6-r0",
-                    "severity": "MEDIUM",
-                    "title": "dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus"
-                  },
-                  {
-                    "id": "CVE-2026-128885",
-                    "pkg": "dbus-libs",
-                    "installedVersion": "1.16.2-r2",
-                    "fixedVersion": "1.16.6-r0",
-                    "severity": "MEDIUM",
-                    "title": "dbus: Stack out-of-bounds write in dbus _dbus_poll() select() fallback when file descriptor exceeds FD_SETSIZE"
-                  },
-                  {
-                    "id": "CVE-2026-128886",
-                    "pkg": "dbus-libs",
-                    "installedVersion": "1.16.2-r2",
-                    "fixedVersion": "1.16.6-r0",
-                    "severity": "MEDIUM",
-                    "title": "dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path"
-                  },
-                  {
-                    "id": "CVE-2026-128987",
-                    "pkg": "dbus-libs",
-                    "installedVersion": "1.16.2-r2",
-                    "fixedVersion": "1.16.6-r0",
-                    "severity": "MEDIUM",
-                    "title": "dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations"
-                  },
-                  {
-                    "id": "CVE-2026-143952",
-                    "pkg": "dbus-libs",
-                    "installedVersion": "1.16.2-r2",
-                    "fixedVersion": "1.16.6-r0",
-                    "severity": "MEDIUM",
-                    "title": "dbus: dbus: dbus-daemon denial of service via forged replies"
-                  },
-                  {
-                    "id": "CVE-2026-129257",
-                    "pkg": "dbus-libs",
-                    "installedVersion": "1.16.2-r2",
-                    "fixedVersion": "1.16.6-r0",
-                    "severity": "LOW",
-                    "title": "dbus: File descriptor leak via SCM_RIGHTS in dbus-daemon credential reading on HAVE_CMSGCRED builds allows local denial of service"
-                  },
-                  {
-                    "id": "CVE-2026-58016",
-                    "pkg": "glib",
-                    "installedVersion": "2.88.4-r0",
-                    "fixedVersion": "2.88.4-r1",
-                    "severity": "CRITICAL",
-                    "title": "glib: integer underflow in gio/gdbusintrospection.c via \"g_dbus_node_info_new_for_xml\""
-                  },
-                  {
-                    "id": "CVE-2026-124747",
-                    "pkg": "ssl_client",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r35",
-                    "severity": "HIGH",
-                    "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
-                  },
-                  {
-                    "id": "CVE-2026-38754",
-                    "pkg": "ssl_client",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r33",
-                    "severity": "HIGH",
-                    "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
-                  },
-                  {
-                    "id": "CVE-2026-38753",
-                    "pkg": "ssl_client",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r34",
-                    "severity": "MEDIUM",
-                    "title": "busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function"
-                  },
-                  {
-                    "id": "CVE-2026-38755",
-                    "pkg": "ssl_client",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r35",
-                    "severity": "MEDIUM",
-                    "title": "busybox: Busybox: Denial of Service via heap overflow in evalcommand() function"
-                  },
-                  {
-                    "id": "CVE-2025-60876",
-                    "pkg": "ssl_client",
-                    "installedVersion": "1.37.0-r32",
-                    "fixedVersion": "1.37.0-r35",
-                    "severity": "LOW",
-                    "title": "busybox: BusyBox wget: HTTP request-target allows header injection"
-                  }
-                ]
-              },
-              "app": {
-                "critical": 0,
-                "high": 13,
-                "medium": 9,
-                "low": 7,
-                "fixable": 29,
-                "total": 29,
-                "topCves": [
-                  {
-                    "id": "CVE-2026-159083",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.5.0",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-159117",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.5.0",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161164",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.6",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161284",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.6",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161286",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.6",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  }
-                ],
-                "allCves": [
-                  {
-                    "id": "CVE-2026-159083",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.5.0",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-159117",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.5.0",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161164",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.6",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161284",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.6",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161286",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.6",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161288",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161290",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161291",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161292",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161304",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161318",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161319",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161320",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "HIGH",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-159116",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.5.0",
-                    "severity": "MEDIUM",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-159119",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.6",
-                    "severity": "MEDIUM",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161283",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.6",
-                    "severity": "MEDIUM",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161285",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.6",
-                    "severity": "MEDIUM",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161312",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "MEDIUM",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161314",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "MEDIUM",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161315",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "MEDIUM",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161316",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "MEDIUM",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161317",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "MEDIUM",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-159084",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.5.0",
-                    "severity": "LOW",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-159085",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.5.0",
-                    "severity": "LOW",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-159115",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.5.0",
-                    "severity": "LOW",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-159118",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.6",
-                    "severity": "LOW",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161305",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "LOW",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161306",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "LOW",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  },
-                  {
-                    "id": "CVE-2026-161308",
-                    "pkg": "node-forge",
-                    "installedVersion": "1.4.4",
-                    "fixedVersion": "1.4.5",
-                    "severity": "LOW",
-                    "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-                  }
-                ]
-              }
-            },
-            "reduction": {
-              "system": {
-                "critical": 0,
-                "high": -3,
-                "medium": -11,
-                "low": -10,
-                "total": -24
-              },
-              "app": {
-                "critical": -1,
-                "high": -26,
-                "total": -56
-              }
-            }
-          },
-          "topAppCves": [
-            {
-              "id": "CVE-2026-137199",
-              "pkg": "cross-spawn",
-              "installedVersion": "7.0.6",
-              "fixedVersion": "7.1.0, 6.0.7",
-              "severity": "CRITICAL",
-              "title": "cross-spawn: cross-spawn: Command injection on Windows when spawning batch files"
-            },
-            {
-              "id": "CVE-2026-137197",
-              "pkg": "cross-spawn",
-              "installedVersion": "7.0.6",
-              "fixedVersion": "7.1.1, 6.0.8",
-              "severity": "HIGH",
-              "title": "cross-spawn: cross-spawn: arbitrary command execution via improper argument escaping on Windows"
-            },
-            {
-              "id": "CVE-2026-137198",
-              "pkg": "cross-spawn",
-              "installedVersion": "7.0.6",
-              "fixedVersion": "7.1.0, 6.0.7",
-              "severity": "HIGH",
-              "title": "cross-spawn: cross-spawn: Command argument injection via improper backslash escaping"
-            },
-            {
-              "id": "CVE-2026-93750",
-              "pkg": "http-cache-semantics",
-              "installedVersion": "4.2.0",
-              "fixedVersion": "4.3.0",
-              "severity": "HIGH",
-              "title": "http-cache-semantics: http-cache-semantics: Information disclosure via improper Vary header wildcard validation"
-            },
-            {
-              "id": "CVE-2026-159083",
-              "pkg": "node-forge",
-              "installedVersion": "1.4.4",
-              "fixedVersion": "1.5.0",
-              "severity": "HIGH",
-              "title": "Forge, also called node-forge, is a native implementation of Transport ..."
-            }
-          ],
-          "topSystemCves": [
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r31",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
-            },
-            {
-              "id": "CVE-2026-140044",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r31",
-              "fixedVersion": "1.37.0-r32",
-              "severity": "HIGH",
-              "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
-            },
-            {
-              "id": "CVE-2026-38754",
-              "pkg": "busybox",
-              "installedVersion": "1.37.0-r31",
-              "fixedVersion": "1.37.0-r33",
-              "severity": "HIGH",
-              "title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function"
-            },
-            {
-              "id": "CVE-2026-124747",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r31",
-              "fixedVersion": "1.37.0-r35",
-              "severity": "HIGH",
-              "title": "busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size"
-            },
-            {
-              "id": "CVE-2026-140044",
-              "pkg": "busybox-binsh",
-              "installedVersion": "1.37.0-r31",
-              "fixedVersion": "1.37.0-r32",
-              "severity": "HIGH",
-              "title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
-            }
-          ],
-          "posture": "APP CRITICAL RISK",
-          "postureBadge": "🔴",
-          "scannedAt": "2026-12-31T07:41:13.914Z"
         }
       ],
       "deprecatedVersions": [
+        {
+          "tag": "0.5.131",
+          "droppedAt": "2026-12-31",
+          "advisory": "UNSUPPORTED: Version fell outside the 5-release support window. Upgrade to 0.6.13 immediately."
+        },
         {
           "tag": "0.5.128",
           "droppedAt": "2026-12-22",
