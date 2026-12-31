@@ -1,4 +1,4 @@
-ARG TAG=2026.12.24
+ARG TAG=2026.12.25
 FROM openclaw/openclaw:${TAG}
 
 USER root
