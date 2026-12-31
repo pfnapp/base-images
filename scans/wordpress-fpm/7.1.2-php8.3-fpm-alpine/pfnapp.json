@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-30T07:37:13.775Z",
+  "scannedAt": "2026-12-31T07:41:35.496Z",
   "system": {
-    "total": 156,
+    "total": 158,
     "cves": [
       {
         "id": "CVE-2026-111497",
@@ -424,8 +424,8 @@
         "pkg": "dbus-libs",
         "installedVersion": "1.16.2-r2",
         "fixedVersion": "1.16.6-r0",
-        "severity": "UNKNOWN",
-        "title": "A flaw was found in dbus. A local attacker can cause a denial of servi ..."
+        "severity": "LOW",
+        "title": "dbus: File descriptor leak via SCM_RIGHTS in dbus-daemon credential reading on HAVE_CMSGCRED builds allows local denial of service"
       },
       {
         "id": "CVE-2026-39919",
@@ -1122,6 +1122,22 @@
         "fixedVersion": "3.54.1-r1",
         "severity": "HIGH",
         "title": "sqlite: sqlite: Arbitrary command execution via .recover command"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "pkg": "sqlite-libs",
+        "installedVersion": "3.53.4-r0",
+        "fixedVersion": "3.54.1-r2",
+        "severity": "HIGH",
+        "title": "sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries"
+      },
+      {
+        "id": "CVE-2026-154740",
+        "pkg": "sqlite-libs",
+        "installedVersion": "3.53.4-r0",
+        "fixedVersion": "3.54.1-r2",
+        "severity": "HIGH",
+        "title": "sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5"
       },
       {
         "id": "CVE-2026-119371",

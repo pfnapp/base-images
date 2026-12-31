@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-30T07:38:41.716Z",
+  "scannedAt": "2026-12-31T07:42:45.201Z",
   "system": {
     "total": 47,
     "cves": [
@@ -152,8 +152,8 @@
         "pkg": "dbus-libs",
         "installedVersion": "1.16.2-r2",
         "fixedVersion": "1.16.6-r0",
-        "severity": "UNKNOWN",
-        "title": "A flaw was found in dbus. A local attacker can cause a denial of servi ..."
+        "severity": "LOW",
+        "title": "dbus: File descriptor leak via SCM_RIGHTS in dbus-daemon credential reading on HAVE_CMSGCRED builds allows local denial of service"
       },
       {
         "id": "CVE-2026-58016",
@@ -382,7 +382,7 @@
     ]
   },
   "app": {
-    "total": 77,
+    "total": 85,
     "cves": [
       {
         "id": "CVE-2026-48758",
@@ -439,6 +439,14 @@
         "fixedVersion": "14.0.2, 13.0.7",
         "severity": "MEDIUM",
         "title": "glob: glob: Denial of Service (DoS) via incomplete traversal cancellation"
+      },
+      {
+        "id": "CVE-2026-162270",
+        "pkg": "glob",
+        "installedVersion": "10.5.0",
+        "fixedVersion": "15.0.5",
+        "severity": "MEDIUM",
+        "title": "glob: glob: Incorrect directory enumeration via unescaped special characters in directory names"
       },
       {
         "id": "CVE-2026-93750",
@@ -505,6 +513,14 @@
         "title": "minimatch is a minimal matching utility for converting glob expression ..."
       },
       {
+        "id": "CVE-2026-159083",
+        "pkg": "node-forge",
+        "installedVersion": "1.4.4",
+        "fixedVersion": "1.5.0",
+        "severity": "HIGH",
+        "title": "Forge, also called node-forge, is a native implementation of Transport ..."
+      },
+      {
         "id": "CVE-2026-159117",
         "pkg": "node-forge",
         "installedVersion": "1.4.4",
@@ -514,6 +530,22 @@
       },
       {
         "id": "CVE-2026-161164",
+        "pkg": "node-forge",
+        "installedVersion": "1.4.4",
+        "fixedVersion": "1.4.6",
+        "severity": "HIGH",
+        "title": "Forge, also called node-forge, is a native implementation of Transport ..."
+      },
+      {
+        "id": "CVE-2026-161284",
+        "pkg": "node-forge",
+        "installedVersion": "1.4.4",
+        "fixedVersion": "1.4.6",
+        "severity": "HIGH",
+        "title": "Forge, also called node-forge, is a native implementation of Transport ..."
+      },
+      {
+        "id": "CVE-2026-161286",
         "pkg": "node-forge",
         "installedVersion": "1.4.4",
         "fixedVersion": "1.4.6",
@@ -601,6 +633,22 @@
         "title": "Forge, also called node-forge, is a native implementation of Transport ..."
       },
       {
+        "id": "CVE-2026-161283",
+        "pkg": "node-forge",
+        "installedVersion": "1.4.4",
+        "fixedVersion": "1.4.6",
+        "severity": "MEDIUM",
+        "title": "Forge, also called node-forge, is a native implementation of Transport ..."
+      },
+      {
+        "id": "CVE-2026-161285",
+        "pkg": "node-forge",
+        "installedVersion": "1.4.4",
+        "fixedVersion": "1.4.6",
+        "severity": "MEDIUM",
+        "title": "Forge, also called node-forge, is a native implementation of Transport ..."
+      },
+      {
         "id": "CVE-2026-161312",
         "pkg": "node-forge",
         "installedVersion": "1.4.4",
@@ -642,6 +690,14 @@
       },
       {
         "id": "CVE-2026-159084",
+        "pkg": "node-forge",
+        "installedVersion": "1.4.4",
+        "fixedVersion": "1.5.0",
+        "severity": "LOW",
+        "title": "Forge, also called node-forge, is a native implementation of Transport ..."
+      },
+      {
+        "id": "CVE-2026-159085",
         "pkg": "node-forge",
         "installedVersion": "1.4.4",
         "fixedVersion": "1.5.0",
@@ -974,6 +1030,14 @@
         "installedVersion": "7.5.22",
         "fixedVersion": "8.0.3",
         "severity": "MEDIUM",
+        "title": "tar: node-tar: Unintended file extraction via malformed archive header parsing"
+      },
+      {
+        "id": "CVE-2026-161970",
+        "pkg": "tar",
+        "installedVersion": "7.5.22",
+        "fixedVersion": "8.2.1",
+        "severity": "LOW",
         "title": "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
       },
       {
