@@ -45,7 +45,7 @@ RUN grep -a -o -Pz '(?s)-----BEGIN CERTIFICATE-----.*?-----END CERTIFICATE-----'
     grep -q -- '-----END PRIVATE KEY-----' shared_key.pem && \
     rm -f /tmp/upstream-dozzle
 
-ARG X_NET_VERSION=v0.62.0
+ARG X_NET_VERSION=v0.64.0
 RUN go get "golang.org/x/net@${X_NET_VERSION}" && go mod download
 
 COPY --from=assets /build/dist ./dist
