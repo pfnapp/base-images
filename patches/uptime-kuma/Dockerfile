@@ -10,16 +10,18 @@ FROM upstream
 COPY --from=healthcheck-builder /src/healthcheck /app/extra/healthcheck
 RUN apt-get update && \
     apt-get dist-upgrade -y --no-install-recommends && \
-    apt-get purge -y --auto-remove gawk && \
+    apt-get purge -y --auto-remove gawk chromium chromium-common && \
     apt-get install -y --no-install-recommends --only-upgrade cloudflared && \
     rm -rf /var/lib/apt/lists/* && \
+    rm -rf /usr/lib/chromium /usr/lib/chromium-browser && \
     cd /app && \
     node -e 'const fs=require("fs"); const pkg=JSON.parse(fs.readFileSync("package.json")); \
       pkg.dependencies = { ...pkg.dependencies, \
         "@azure/msal-node":"^7.1.0", \
         "@grpc/grpc-js":"^1.14.5", \
         "axios":"^1.20.0", \
-        "tar":"^7.5.21", \
+        "mongodb":"^7.8.0", \
+        "tar":"^8.0.0", \
         "jsonata":"^2.2.1", \
         "protobufjs":"^7.5.5", \
         "ws":"^8.21.0", \
@@ -38,6 +40,8 @@ RUN apt-get update && \
         "jsonata":"^2.2.1", \
         "lodash":"^4.18.0", \
         "minimatch":"^9.0.6", \
+        "mongodb":"^7.8.0", \
+        "tar":"^8.0.0", \
         "undici":"^6.29.1" }; \
       fs.writeFileSync("package.json", JSON.stringify(pkg, null, 2))' && \
     npm install --omit=dev --no-audit --no-fund && \
